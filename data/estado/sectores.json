@@ -1,6 +1,12 @@
 {
- "ultima_ejecucion": "2026-11-28T01:39:06Z",
- "duracion_seg": 492.2,
- "errores": 0,
- "muestra_errores": []
+ "ultima_ejecucion": "2026-11-28T23:58:05Z",
+ "duracion_seg": 518.1,
+ "errores": 1,
+ "muestra_errores": [
+  {
+   "url": "https://news.google.com/rss/search?q=%28belleza+OR+cosm%C3%A9ticos+OR+skincare%29+when%3A1d&hl=es-419&gl=CL&ceid=CL%3Aes-419",
+   "error": "HTTP Error 429: Too Many Requests",
+   "hora": "2026-11-28T23:58:05Z"
+  }
+ ]
 }
