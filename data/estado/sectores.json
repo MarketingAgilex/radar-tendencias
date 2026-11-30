@@ -1,6 +1,12 @@
 {
- "ultima_ejecucion": "2026-11-29T20:52:00Z",
- "duracion_seg": 455.1,
- "errores": 0,
- "muestra_errores": []
+ "ultima_ejecucion": "2026-11-30T08:56:53Z",
+ "duracion_seg": 530.8,
+ "errores": 1,
+ "muestra_errores": [
+  {
+   "url": "https://news.google.com/rss/search?q=%28beb%C3%A9s+OR+ni%C3%B1os+OR+maternidad%29+when%3A1d&hl=es-419&gl=AR&ceid=AR%3Aes-419",
+   "error": "HTTP Error 429: Too Many Requests",
+   "hora": "2026-11-30T08:56:53Z"
+  }
+ ]
 }
