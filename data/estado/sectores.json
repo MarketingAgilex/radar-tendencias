@@ -1,12 +1,6 @@
 {
- "ultima_ejecucion": "2026-12-07T08:53:35Z",
- "duracion_seg": 497.4,
- "errores": 1,
- "muestra_errores": [
-  {
-   "url": "https://news.google.com/rss/search?q=%28koffie+OR+cacao+OR+chocolade%29+when%3A1d&hl=nl&gl=NL&ceid=NL%3Anl",
-   "error": "HTTP Error 429: Too Many Requests",
-   "hora": "2026-12-07T08:53:35Z"
-  }
- ]
+ "ultima_ejecucion": "2026-12-08T02:32:17Z",
+ "duracion_seg": 513.5,
+ "errores": 0,
+ "muestra_errores": []
 }
