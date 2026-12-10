@@ -1,211 +1,187 @@
 {
- "actualizado": "2026-12-08T21:55:59Z",
+ "actualizado": "2026-12-10T00:53:00Z",
  "paises": {
   "CO": {
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "articulos": [
     {
      "articulo": "Día de las velitas",
      "proyecto": "es.wikipedia",
-     "vistas": 5800,
+     "vistas": 8600,
      "url": "https://es.wikipedia.org/wiki/D%C3%ADa_de_las_velitas"
+    },
+    {
+     "articulo": "Gloria Polanco",
+     "proyecto": "es.wikipedia",
+     "vistas": 6800,
+     "url": "https://es.wikipedia.org/wiki/Gloria_Polanco"
     },
     {
      "articulo": "Marvel Moreno",
      "proyecto": "es.wikipedia",
-     "vistas": 4500,
+     "vistas": 3800,
      "url": "https://es.wikipedia.org/wiki/Marvel_Moreno"
-    },
-    {
-     "articulo": "Lucas González Vélez",
-     "proyecto": "es.wikipedia",
-     "vistas": 3700,
-     "url": "https://es.wikipedia.org/wiki/Lucas_Gonz%C3%A1lez_V%C3%A9lez"
-    },
-    {
-     "articulo": "En diciembre llegaban las brisas",
-     "proyecto": "es.wikipedia",
-     "vistas": 3300,
-     "url": "https://es.wikipedia.org/wiki/En_diciembre_llegaban_las_brisas"
-    },
-    {
-     "articulo": "Eder Chaux",
-     "proyecto": "es.wikipedia",
-     "vistas": 3200,
-     "url": "https://es.wikipedia.org/wiki/Eder_Chaux"
-    },
-    {
-     "articulo": "ChatGPT",
-     "proyecto": "en.wikipedia",
-     "vistas": 1800,
-     "url": "https://en.wikipedia.org/wiki/ChatGPT"
-    },
-    {
-     "articulo": "Torneo Finalización 2026 (Colombia)",
-     "proyecto": "es.wikipedia",
-     "vistas": 1700,
-     "url": "https://es.wikipedia.org/wiki/Torneo_Finalizaci%C3%B3n_2026_%28Colombia%29"
     },
     {
      "articulo": "Inmaculada Concepción",
      "proyecto": "es.wikipedia",
-     "vistas": 1400,
+     "vistas": 2800,
      "url": "https://es.wikipedia.org/wiki/Inmaculada_Concepci%C3%B3n"
     },
     {
-     "articulo": "Alfredo Morelos",
+     "articulo": "En diciembre llegaban las brisas",
      "proyecto": "es.wikipedia",
-     "vistas": 1400,
-     "url": "https://es.wikipedia.org/wiki/Alfredo_Morelos"
+     "vistas": 2700,
+     "url": "https://es.wikipedia.org/wiki/En_diciembre_llegaban_las_brisas"
     },
     {
-     "articulo": "Nelson Deossa",
+     "articulo": "Fredy Montero",
+     "proyecto": "es.wikipedia",
+     "vistas": 1600,
+     "url": "https://es.wikipedia.org/wiki/Fredy_Montero"
+    },
+    {
+     "articulo": "Rodolfo Aicardi",
+     "proyecto": "es.wikipedia",
+     "vistas": 1600,
+     "url": "https://es.wikipedia.org/wiki/Rodolfo_Aicardi"
+    },
+    {
+     "articulo": "Lucas González Vélez",
+     "proyecto": "es.wikipedia",
+     "vistas": 1500,
+     "url": "https://es.wikipedia.org/wiki/Lucas_Gonz%C3%A1lez_V%C3%A9lez"
+    },
+    {
+     "articulo": "Fiesta de la Inmaculada Concepción",
+     "proyecto": "es.wikipedia",
+     "vistas": 1400,
+     "url": "https://es.wikipedia.org/wiki/Fiesta_de_la_Inmaculada_Concepci%C3%B3n"
+    },
+    {
+     "articulo": "John Leguizamo",
      "proyecto": "es.wikipedia",
      "vistas": 1300,
-     "url": "https://es.wikipedia.org/wiki/Nelson_Deossa"
+     "url": "https://es.wikipedia.org/wiki/John_Leguizamo"
+    },
+    {
+     "articulo": "Jaime Lozada",
+     "proyecto": "es.wikipedia",
+     "vistas": 1300,
+     "url": "https://es.wikipedia.org/wiki/Jaime_Lozada"
     }
    ]
   },
   "MX": {
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "articulos": [
     {
      "articulo": "Delia Casanova",
      "proyecto": "es.wikipedia",
-     "vistas": 13700,
+     "vistas": 7100,
      "url": "https://es.wikipedia.org/wiki/Delia_Casanova"
     },
     {
-     "articulo": "Gabriel Milito",
+     "articulo": "Frank Miller",
      "proyecto": "es.wikipedia",
-     "vistas": 4800,
-     "url": "https://es.wikipedia.org/wiki/Gabriel_Milito"
+     "vistas": 4200,
+     "url": "https://es.wikipedia.org/wiki/Frank_Miller"
     },
     {
-     "articulo": "Primera División de México",
-     "proyecto": "es.wikipedia",
-     "vistas": 4400,
-     "url": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico"
+     "articulo": "Primitive accumulation",
+     "proyecto": "en.wikipedia",
+     "vistas": 3900,
+     "url": "https://en.wikipedia.org/wiki/Primitive_accumulation"
     },
     {
      "articulo": "ChatGPT",
      "proyecto": "es.wikipedia",
-     "vistas": 3700,
+     "vistas": 3900,
      "url": "https://es.wikipedia.org/wiki/ChatGPT"
+    },
+    {
+     "articulo": "Inmaculada Concepción",
+     "proyecto": "es.wikipedia",
+     "vistas": 2800,
+     "url": "https://es.wikipedia.org/wiki/Inmaculada_Concepci%C3%B3n"
+    },
+    {
+     "articulo": "SexMex",
+     "proyecto": "es.wikipedia",
+     "vistas": 2800,
+     "url": "https://es.wikipedia.org/wiki/SexMex"
+    },
+    {
+     "articulo": "Bruno Mars",
+     "proyecto": "es.wikipedia",
+     "vistas": 2400,
+     "url": "https://es.wikipedia.org/wiki/Bruno_Mars"
     },
     {
      "articulo": "N221/222次列车",
      "proyecto": "zh.wikipedia",
-     "vistas": 3500,
+     "vistas": 2300,
      "url": "https://zh.wikipedia.org/wiki/N221/222%E6%AC%A1%E5%88%97%E8%BD%A6"
     },
     {
-     "articulo": "Joel Huiqui",
-     "proyecto": "es.wikipedia",
-     "vistas": 3400,
-     "url": "https://es.wikipedia.org/wiki/Joel_Huiqui"
-    },
-    {
-     "articulo": "Stefan Medina",
-     "proyecto": "es.wikipedia",
-     "vistas": 2800,
-     "url": "https://es.wikipedia.org/wiki/Stefan_Medina"
-    },
-    {
-     "articulo": "Club de Fútbol Cruz Azul",
-     "proyecto": "es.wikipedia",
-     "vistas": 2800,
-     "url": "https://es.wikipedia.org/wiki/Club_de_F%C3%BAtbol_Cruz_Azul"
-    },
-    {
-     "articulo": "Club Deportivo Guadalajara (México)",
-     "proyecto": "es.wikipedia",
-     "vistas": 2600,
-     "url": "https://es.wikipedia.org/wiki/Club_Deportivo_Guadalajara_%28M%C3%A9xico%29"
-    },
-    {
-     "articulo": "Matías Almeyda",
-     "proyecto": "es.wikipedia",
-     "vistas": 2500,
-     "url": "https://es.wikipedia.org/wiki/Mat%C3%ADas_Almeyda"
-    },
-    {
-     "articulo": "Aldo de Nigris",
-     "proyecto": "es.wikipedia",
-     "vistas": 2500,
-     "url": "https://es.wikipedia.org/wiki/Aldo_de_Nigris"
-    },
-    {
-     "articulo": "María Sorté",
-     "proyecto": "es.wikipedia",
-     "vistas": 2400,
-     "url": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Sort%C3%A9"
-    },
-    {
-     "articulo": "José Rocchi",
-     "proyecto": "es.wikipedia",
-     "vistas": 2400,
-     "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Rocchi"
-    },
-    {
-     "articulo": "Torneo Apertura 2026 (México)",
-     "proyecto": "es.wikipedia",
-     "vistas": 2300,
-     "url": "https://es.wikipedia.org/wiki/Torneo_Apertura_2026_%28M%C3%A9xico%29"
-    },
-    {
-     "articulo": "Lucas Ocampos",
+     "articulo": "Día de las velitas",
      "proyecto": "es.wikipedia",
      "vistas": 2100,
-     "url": "https://es.wikipedia.org/wiki/Lucas_Ocampos"
-    },
-    {
-     "articulo": "PlentyOfFish",
-     "proyecto": "zh.wikipedia",
-     "vistas": 2100,
-     "url": "https://zh.wikipedia.org/wiki/PlentyOfFish"
-    },
-    {
-     "articulo": "Nidal Malik Hasan",
-     "proyecto": "es.wikipedia",
-     "vistas": 2100,
-     "url": "https://es.wikipedia.org/wiki/Nidal_Malik_Hasan"
-    },
-    {
-     "articulo": "Torneo Clausura 2026 (México)",
-     "proyecto": "es.wikipedia",
-     "vistas": 2000,
-     "url": "https://es.wikipedia.org/wiki/Torneo_Clausura_2026_%28M%C3%A9xico%29"
-    },
-    {
-     "articulo": "¿Quién es la máscara? (programa de televisión mexicano)",
-     "proyecto": "es.wikipedia",
-     "vistas": 2000,
-     "url": "https://es.wikipedia.org/wiki/%C2%BFQui%C3%A9n_es_la_m%C3%A1scara%3F_%28programa_de_televisi%C3%B3n_mexicano%29"
-    },
-    {
-     "articulo": "Elaine Haro",
-     "proyecto": "es.wikipedia",
-     "vistas": 1900,
-     "url": "https://es.wikipedia.org/wiki/Elaine_Haro"
+     "url": "https://es.wikipedia.org/wiki/D%C3%ADa_de_las_velitas"
     },
     {
      "articulo": "Tabla periódica de los elementos",
      "proyecto": "es.wikipedia",
-     "vistas": 1800,
+     "vistas": 2000,
      "url": "https://es.wikipedia.org/wiki/Tabla_peri%C3%B3dica_de_los_elementos"
     },
     {
-     "articulo": "Elizabeth Holmes",
-     "proyecto": "es.wikipedia",
-     "vistas": 1800,
-     "url": "https://es.wikipedia.org/wiki/Elizabeth_Holmes"
+     "articulo": "PlentyOfFish",
+     "proyecto": "zh.wikipedia",
+     "vistas": 1900,
+     "url": "https://zh.wikipedia.org/wiki/PlentyOfFish"
     },
     {
-     "articulo": "Subcomandante Marcos",
+     "articulo": "Joel Huiqui",
+     "proyecto": "es.wikipedia",
+     "vistas": 1900,
+     "url": "https://es.wikipedia.org/wiki/Joel_Huiqui"
+    },
+    {
+     "articulo": "Frank Miller",
+     "proyecto": "en.wikipedia",
+     "vistas": 1900,
+     "url": "https://en.wikipedia.org/wiki/Frank_Miller"
+    },
+    {
+     "articulo": "Shu Qi",
      "proyecto": "es.wikipedia",
      "vistas": 1800,
-     "url": "https://es.wikipedia.org/wiki/Subcomandante_Marcos"
+     "url": "https://es.wikipedia.org/wiki/Shu_Qi"
+    },
+    {
+     "articulo": "Primera División de México",
+     "proyecto": "es.wikipedia",
+     "vistas": 1800,
+     "url": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico"
+    },
+    {
+     "articulo": "Genaro García Luna",
+     "proyecto": "es.wikipedia",
+     "vistas": 1800,
+     "url": "https://es.wikipedia.org/wiki/Genaro_Garc%C3%ADa_Luna"
+    },
+    {
+     "articulo": "Fernando Diniz",
+     "proyecto": "es.wikipedia",
+     "vistas": 1700,
+     "url": "https://es.wikipedia.org/wiki/Fernando_Diniz"
+    },
+    {
+     "articulo": "Farrah Fawcett",
+     "proyecto": "es.wikipedia",
+     "vistas": 1700,
+     "url": "https://es.wikipedia.org/wiki/Farrah_Fawcett"
     },
     {
      "articulo": "Zhangjiajie",
@@ -214,40 +190,70 @@
      "url": "https://en.wikipedia.org/wiki/Zhangjiajie"
     },
     {
-     "articulo": "Omar García Harfuch",
+     "articulo": "Nuestra Señora de Juquila",
      "proyecto": "es.wikipedia",
-     "vistas": 1700,
-     "url": "https://es.wikipedia.org/wiki/Omar_Garc%C3%ADa_Harfuch"
+     "vistas": 1600,
+     "url": "https://es.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_de_Juquila"
+    },
+    {
+     "articulo": "Club de Fútbol Cruz Azul",
+     "proyecto": "es.wikipedia",
+     "vistas": 1600,
+     "url": "https://es.wikipedia.org/wiki/Club_de_F%C3%BAtbol_Cruz_Azul"
+    },
+    {
+     "articulo": "Arroba (símbolo)",
+     "proyecto": "es.wikipedia",
+     "vistas": 1500,
+     "url": "https://es.wikipedia.org/wiki/Arroba_%28s%C3%ADmbolo%29"
+    },
+    {
+     "articulo": "Subcomandante Marcos",
+     "proyecto": "es.wikipedia",
+     "vistas": 1400,
+     "url": "https://es.wikipedia.org/wiki/Subcomandante_Marcos"
+    },
+    {
+     "articulo": "Jun Maeda",
+     "proyecto": "es.wikipedia",
+     "vistas": 1400,
+     "url": "https://es.wikipedia.org/wiki/Jun_Maeda"
+    },
+    {
+     "articulo": "Michelle Núñez Ponce",
+     "proyecto": "es.wikipedia",
+     "vistas": 1400,
+     "url": "https://es.wikipedia.org/wiki/Michelle_N%C3%BA%C3%B1ez_Ponce"
+    },
+    {
+     "articulo": "Isabel de Baviera",
+     "proyecto": "es.wikipedia",
+     "vistas": 1400,
+     "url": "https://es.wikipedia.org/wiki/Isabel_de_Baviera"
+    },
+    {
+     "articulo": "Fiesta de la Inmaculada Concepción",
+     "proyecto": "es.wikipedia",
+     "vistas": 1300,
+     "url": "https://es.wikipedia.org/wiki/Fiesta_de_la_Inmaculada_Concepci%C3%B3n"
+    },
+    {
+     "articulo": "Mathías Laborda",
+     "proyecto": "es.wikipedia",
+     "vistas": 1300,
+     "url": "https://es.wikipedia.org/wiki/Math%C3%ADas_Laborda"
+    },
+    {
+     "articulo": "Maximiliano de México",
+     "proyecto": "es.wikipedia",
+     "vistas": 1300,
+     "url": "https://es.wikipedia.org/wiki/Maximiliano_de_M%C3%A9xico"
     },
     {
      "articulo": "ChatGPT",
      "proyecto": "en.wikipedia",
-     "vistas": 1700,
+     "vistas": 1300,
      "url": "https://en.wikipedia.org/wiki/ChatGPT"
-    },
-    {
-     "articulo": "Puedes verlo todo",
-     "proyecto": "es.wikipedia",
-     "vistas": 1700,
-     "url": "https://es.wikipedia.org/wiki/Puedes_verlo_todo"
-    },
-    {
-     "articulo": "Orbelín Pineda",
-     "proyecto": "es.wikipedia",
-     "vistas": 1700,
-     "url": "https://es.wikipedia.org/wiki/Orbel%C3%ADn_Pineda"
-    },
-    {
-     "articulo": "Marlyne Barrett",
-     "proyecto": "es.wikipedia",
-     "vistas": 1700,
-     "url": "https://es.wikipedia.org/wiki/Marlyne_Barrett"
-    },
-    {
-     "articulo": "Ansel Adams",
-     "proyecto": "en.wikipedia",
-     "vistas": 1700,
-     "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
     }
    ]
   },
@@ -263,306 +269,312 @@
    ]
   },
   "US": {
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "articulos": [
     {
-     "articulo": "Tommy DeVito (American football)",
+     "articulo": "Primitive accumulation",
      "proyecto": "en.wikipedia",
-     "vistas": 116900,
-     "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_%28American_football%29"
+     "vistas": 188300,
+     "url": "https://en.wikipedia.org/wiki/Primitive_accumulation"
+    },
+    {
+     "articulo": "Alexandria Ocasio-Cortez",
+     "proyecto": "en.wikipedia",
+     "vistas": 136400,
+     "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez"
+    },
+    {
+     "articulo": "Frank Miller",
+     "proyecto": "en.wikipedia",
+     "vistas": 121400,
+     "url": "https://en.wikipedia.org/wiki/Frank_Miller"
     },
     {
      "articulo": "メインページ",
      "proyecto": "ja.wikipedia",
-     "vistas": 108500,
+     "vistas": 114000,
      "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8"
     },
     {
      "articulo": "Killing of Jacky Jie Cai Liang",
      "proyecto": "en.wikipedia",
-     "vistas": 103900,
+     "vistas": 106500,
      "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
-    },
-    {
-     "articulo": "N221/222次列车",
-     "proyecto": "zh.wikipedia",
-     "vistas": 78400,
-     "url": "https://zh.wikipedia.org/wiki/N221/222%E6%AC%A1%E5%88%97%E8%BD%A6"
-    },
-    {
-     "articulo": "Nidal Hasan",
-     "proyecto": "en.wikipedia",
-     "vistas": 74700,
-     "url": "https://en.wikipedia.org/wiki/Nidal_Hasan"
     },
     {
      "articulo": "Jeff Bezos",
      "proyecto": "en.wikipedia",
-     "vistas": 73300,
+     "vistas": 82600,
      "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
     },
     {
-     "articulo": "Deaths in 2026",
-     "proyecto": "en.wikipedia",
-     "vistas": 69200,
-     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
-    },
-    {
-     "articulo": "Mason Rudolph (American football)",
-     "proyecto": "en.wikipedia",
-     "vistas": 68900,
-     "url": "https://en.wikipedia.org/wiki/Mason_Rudolph_%28American_football%29"
-    },
-    {
-     "articulo": "Jontay Porter",
-     "proyecto": "en.wikipedia",
-     "vistas": 67900,
-     "url": "https://en.wikipedia.org/wiki/Jontay_Porter"
-    },
-    {
-     "articulo": "Kalen DeBoer",
-     "proyecto": "en.wikipedia",
-     "vistas": 60900,
-     "url": "https://en.wikipedia.org/wiki/Kalen_DeBoer"
-    },
-    {
-     "articulo": "Kedon Slovis",
-     "proyecto": "en.wikipedia",
-     "vistas": 59600,
-     "url": "https://en.wikipedia.org/wiki/Kedon_Slovis"
+     "articulo": "N221/222次列车",
+     "proyecto": "zh.wikipedia",
+     "vistas": 82400,
+     "url": "https://zh.wikipedia.org/wiki/N221/222%E6%AC%A1%E5%88%97%E8%BD%A6"
     },
     {
      "articulo": "PlentyOfFish",
      "proyecto": "zh.wikipedia",
-     "vistas": 51200,
+     "vistas": 71200,
      "url": "https://zh.wikipedia.org/wiki/PlentyOfFish"
-    },
-    {
-     "articulo": "Marlyne Barrett",
-     "proyecto": "en.wikipedia",
-     "vistas": 51000,
-     "url": "https://en.wikipedia.org/wiki/Marlyne_Barrett"
-    },
-    {
-     "articulo": "Chuck Schumer",
-     "proyecto": "en.wikipedia",
-     "vistas": 49200,
-     "url": "https://en.wikipedia.org/wiki/Chuck_Schumer"
-    },
-    {
-     "articulo": "Amanda Seyfried",
-     "proyecto": "en.wikipedia",
-     "vistas": 49000,
-     "url": "https://en.wikipedia.org/wiki/Amanda_Seyfried"
-    },
-    {
-     "articulo": "MediaWiki",
-     "proyecto": "mediawiki",
-     "vistas": 45300,
-     "url": "https://mediawiki.org/wiki/MediaWiki"
-    },
-    {
-     "articulo": "Missionary position",
-     "proyecto": "en.wikipedia",
-     "vistas": 40100,
-     "url": "https://en.wikipedia.org/wiki/Missionary_position"
-    },
-    {
-     "articulo": "Attack on Pearl Harbor",
-     "proyecto": "en.wikipedia",
-     "vistas": 38700,
-     "url": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor"
-    },
-    {
-     "articulo": ".xyz",
-     "proyecto": "en.wikipedia",
-     "vistas": 37600,
-     "url": "https://en.wikipedia.org/wiki/.xyz"
-    },
-    {
-     "articulo": "张国清",
-     "proyecto": "zh.wikipedia",
-     "vistas": 37400,
-     "url": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%9B%BD%E6%B8%85"
-    },
-    {
-     "articulo": "Warren Buffett",
-     "proyecto": "en.wikipedia",
-     "vistas": 35600,
-     "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
-    },
-    {
-     "articulo": "Michael Caine",
-     "proyecto": "en.wikipedia",
-     "vistas": 34200,
-     "url": "https://en.wikipedia.org/wiki/Michael_Caine"
-    },
-    {
-     "articulo": "Mike McDaniel",
-     "proyecto": "en.wikipedia",
-     "vistas": 34000,
-     "url": "https://en.wikipedia.org/wiki/Mike_McDaniel"
-    },
-    {
-     "articulo": "Gadi Eisenkot",
-     "proyecto": "en.wikipedia",
-     "vistas": 33200,
-     "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
-    },
-    {
-     "articulo": "Wikimedia APIs",
-     "proyecto": "mediawiki",
-     "vistas": 32200,
-     "url": "https://mediawiki.org/wiki/Wikimedia_APIs"
-    },
-    {
-     "articulo": "Home",
-     "proyecto": "foundation.wikimedia",
-     "vistas": 32200,
-     "url": "https://foundation.wikimedia.org/wiki/Home"
-    },
-    {
-     "articulo": "National Pearl Harbor Remembrance Day",
-     "proyecto": "en.wikipedia",
-     "vistas": 32200,
-     "url": "https://en.wikipedia.org/wiki/National_Pearl_Harbor_Remembrance_Day"
-    },
-    {
-     "articulo": "Brock Purdy",
-     "proyecto": "en.wikipedia",
-     "vistas": 32100,
-     "url": "https://en.wikipedia.org/wiki/Brock_Purdy"
-    },
-    {
-     "articulo": "Forside",
-     "proyecto": "no.wikipedia",
-     "vistas": 32100,
-     "url": "https://no.wikipedia.org/wiki/Forside"
-    },
-    {
-     "articulo": "Chevy Chase",
-     "proyecto": "en.wikipedia",
-     "vistas": 31900,
-     "url": "https://en.wikipedia.org/wiki/Chevy_Chase"
-    }
-   ]
-  },
-  "CA": {
-   "fecha": "2026-12-07",
-   "articulos": [
-    {
-     "articulo": "Killing of Jacky Jie Cai Liang",
-     "proyecto": "en.wikipedia",
-     "vistas": 13100,
-     "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
     },
     {
      "articulo": "Deaths in 2026",
      "proyecto": "en.wikipedia",
-     "vistas": 10200,
+     "vistas": 70200,
      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
     },
     {
-     "articulo": "Marlyne Barrett",
+     "articulo": "MediaWiki",
+     "proyecto": "mediawiki",
+     "vistas": 45000,
+     "url": "https://mediawiki.org/wiki/MediaWiki"
+    },
+    {
+     "articulo": "Ruby Franke",
      "proyecto": "en.wikipedia",
-     "vistas": 9300,
-     "url": "https://en.wikipedia.org/wiki/Marlyne_Barrett"
+     "vistas": 40200,
+     "url": "https://en.wikipedia.org/wiki/Ruby_Franke"
+    },
+    {
+     "articulo": "Home",
+     "proyecto": "foundation.wikimedia",
+     "vistas": 39100,
+     "url": "https://foundation.wikimedia.org/wiki/Home"
+    },
+    {
+     "articulo": "Forside",
+     "proyecto": "no.wikipedia",
+     "vistas": 38900,
+     "url": "https://no.wikipedia.org/wiki/Forside"
+    },
+    {
+     "articulo": "Wikimedia APIs",
+     "proyecto": "mediawiki",
+     "vistas": 38300,
+     "url": "https://mediawiki.org/wiki/Wikimedia_APIs"
+    },
+    {
+     "articulo": "Príomhleathanach",
+     "proyecto": "ga.wikipedia",
+     "vistas": 38100,
+     "url": "https://ga.wikipedia.org/wiki/Pr%C3%ADomhleathanach"
+    },
+    {
+     "articulo": "Presley Gerber",
+     "proyecto": "en.wikipedia",
+     "vistas": 35500,
+     "url": "https://en.wikipedia.org/wiki/Presley_Gerber"
+    },
+    {
+     "articulo": ".xyz",
+     "proyecto": "en.wikipedia",
+     "vistas": 33100,
+     "url": "https://en.wikipedia.org/wiki/.xyz"
+    },
+    {
+     "articulo": "Zach Charbonnet",
+     "proyecto": "en.wikipedia",
+     "vistas": 33100,
+     "url": "https://en.wikipedia.org/wiki/Zach_Charbonnet"
+    },
+    {
+     "articulo": "任志强批评党媒姓党事件",
+     "proyecto": "zh.wikipedia",
+     "vistas": 32100,
+     "url": "https://zh.wikipedia.org/wiki/%E4%BB%BB%E5%BF%97%E5%BC%BA%E6%89%B9%E8%AF%84%E5%85%9A%E5%AA%92%E5%A7%93%E5%85%9A%E4%BA%8B%E4%BB%B6"
+    },
+    {
+     "articulo": "Chuck Schumer",
+     "proyecto": "en.wikipedia",
+     "vistas": 31900,
+     "url": "https://en.wikipedia.org/wiki/Chuck_Schumer"
+    },
+    {
+     "articulo": "2025 Pahalgam attack",
+     "proyecto": "en.wikipedia",
+     "vistas": 31300,
+     "url": "https://en.wikipedia.org/wiki/2025_Pahalgam_attack"
     },
     {
      "articulo": "Nidal Hasan",
      "proyecto": "en.wikipedia",
-     "vistas": 9300,
+     "vistas": 30400,
      "url": "https://en.wikipedia.org/wiki/Nidal_Hasan"
     },
     {
-     "articulo": "École Polytechnique massacre",
+     "articulo": "2028 United States Senate election in New York",
      "proyecto": "en.wikipedia",
-     "vistas": 6700,
-     "url": "https://en.wikipedia.org/wiki/%C3%89cole_Polytechnique_massacre"
+     "vistas": 29100,
+     "url": "https://en.wikipedia.org/wiki/2028_United_States_Senate_election_in_New_York"
+    },
+    {
+     "articulo": "Jake Dickert",
+     "proyecto": "en.wikipedia",
+     "vistas": 29100,
+     "url": "https://en.wikipedia.org/wiki/Jake_Dickert"
+    },
+    {
+     "articulo": "John Tuggle",
+     "proyecto": "en.wikipedia",
+     "vistas": 28600,
+     "url": "https://en.wikipedia.org/wiki/John_Tuggle"
+    },
+    {
+     "articulo": "I, Robot (film)",
+     "proyecto": "en.wikipedia",
+     "vistas": 28400,
+     "url": "https://en.wikipedia.org/wiki/I%2C_Robot_%28film%29"
+    },
+    {
+     "articulo": "魔星傳奇",
+     "proyecto": "zh.wikipedia",
+     "vistas": 28400,
+     "url": "https://zh.wikipedia.org/wiki/%E9%AD%94%E6%98%9F%E5%82%B3%E5%A5%87"
+    },
+    {
+     "articulo": "JSON-LD",
+     "proyecto": "en.wikipedia",
+     "vistas": 27200,
+     "url": "https://en.wikipedia.org/wiki/JSON-LD"
+    },
+    {
+     "articulo": "Ed O'Neill",
+     "proyecto": "en.wikipedia",
+     "vistas": 26800,
+     "url": "https://en.wikipedia.org/wiki/Ed_O%27Neill"
+    },
+    {
+     "articulo": "Mike McDaniel",
+     "proyecto": "en.wikipedia",
+     "vistas": 26800,
+     "url": "https://en.wikipedia.org/wiki/Mike_McDaniel"
+    }
+   ]
+  },
+  "CA": {
+   "fecha": "2026-12-08",
+   "articulos": [
+    {
+     "articulo": "Primitive accumulation",
+     "proyecto": "en.wikipedia",
+     "vistas": 19100,
+     "url": "https://en.wikipedia.org/wiki/Primitive_accumulation"
+    },
+    {
+     "articulo": "Frank Miller",
+     "proyecto": "en.wikipedia",
+     "vistas": 17800,
+     "url": "https://en.wikipedia.org/wiki/Frank_Miller"
+    },
+    {
+     "articulo": "Killing of Jacky Jie Cai Liang",
+     "proyecto": "en.wikipedia",
+     "vistas": 14000,
+     "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+    },
+    {
+     "articulo": "Alexandria Ocasio-Cortez",
+     "proyecto": "en.wikipedia",
+     "vistas": 10600,
+     "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez"
+    },
+    {
+     "articulo": "Deaths in 2026",
+     "proyecto": "en.wikipedia",
+     "vistas": 10300,
+     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+    },
+    {
+     "articulo": "Nimâ Machouf",
+     "proyecto": "en.wikipedia",
+     "vistas": 10300,
+     "url": "https://en.wikipedia.org/wiki/Nim%C3%A2_Machouf"
+    },
+    {
+     "articulo": "By-elections to the 45th Canadian Parliament",
+     "proyecto": "en.wikipedia",
+     "vistas": 9400,
+     "url": "https://en.wikipedia.org/wiki/By-elections_to_the_45th_Canadian_Parliament"
+    },
+    {
+     "articulo": "Presley Gerber",
+     "proyecto": "en.wikipedia",
+     "vistas": 8900,
+     "url": "https://en.wikipedia.org/wiki/Presley_Gerber"
+    },
+    {
+     "articulo": "Laurier—Sainte-Marie",
+     "proyecto": "en.wikipedia",
+     "vistas": 7900,
+     "url": "https://en.wikipedia.org/wiki/Laurier%E2%80%94Sainte-Marie"
+    },
+    {
+     "articulo": "Laurier—Sainte-Marie",
+     "proyecto": "fr.wikipedia",
+     "vistas": 7600,
+     "url": "https://fr.wikipedia.org/wiki/Laurier%E2%80%94Sainte-Marie"
+    },
+    {
+     "articulo": "Nimâ Machouf",
+     "proyecto": "fr.wikipedia",
+     "vistas": 6300,
+     "url": "https://fr.wikipedia.org/wiki/Nim%C3%A2_Machouf"
+    },
+    {
+     "articulo": "Ruby Franke",
+     "proyecto": "en.wikipedia",
+     "vistas": 5600,
+     "url": "https://en.wikipedia.org/wiki/Ruby_Franke"
+    },
+    {
+     "articulo": "Brantford—Brant South",
+     "proyecto": "en.wikipedia",
+     "vistas": 5300,
+     "url": "https://en.wikipedia.org/wiki/Brantford%E2%80%94Brant_South"
+    },
+    {
+     "articulo": "Yorkton—Melville",
+     "proyecto": "en.wikipedia",
+     "vistas": 5000,
+     "url": "https://en.wikipedia.org/wiki/Yorkton%E2%80%94Melville"
+    },
+    {
+     "articulo": "2026 Brantford—Brant South federal by-election",
+     "proyecto": "en.wikipedia",
+     "vistas": 4900,
+     "url": "https://en.wikipedia.org/wiki/2026_Brantford%E2%80%94Brant_South_federal_by-election"
+    },
+    {
+     "articulo": "House of Commons of Canada",
+     "proyecto": "en.wikipedia",
+     "vistas": 4600,
+     "url": "https://en.wikipedia.org/wiki/House_of_Commons_of_Canada"
     },
     {
      "articulo": "Elizabeth Holmes",
      "proyecto": "en.wikipedia",
-     "vistas": 6000,
+     "vistas": 4600,
      "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes"
     },
     {
-     "articulo": "Talk (musician)",
+     "articulo": "Lindsay Ell",
      "proyecto": "en.wikipedia",
-     "vistas": 5800,
-     "url": "https://en.wikipedia.org/wiki/Talk_%28musician%29"
+     "vistas": 4400,
+     "url": "https://en.wikipedia.org/wiki/Lindsay_Ell"
     },
     {
-     "articulo": "Marc Lépine",
-     "proyecto": "en.wikipedia",
-     "vistas": 5700,
-     "url": "https://en.wikipedia.org/wiki/Marc_L%C3%A9pine"
-    },
-    {
-     "articulo": "Amanda Seyfried",
-     "proyecto": "en.wikipedia",
-     "vistas": 5600,
-     "url": "https://en.wikipedia.org/wiki/Amanda_Seyfried"
-    },
-    {
-     "articulo": "Gadi Eisenkot",
-     "proyecto": "en.wikipedia",
-     "vistas": 5500,
-     "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
-    },
-    {
-     "articulo": "Tommy DeVito (American football)",
-     "proyecto": "en.wikipedia",
-     "vistas": 5500,
-     "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_%28American_football%29"
-    },
-    {
-     "articulo": "Terracotta Army",
-     "proyecto": "en.wikipedia",
-     "vistas": 5300,
-     "url": "https://en.wikipedia.org/wiki/Terracotta_Army"
-    },
-    {
-     "articulo": "Chevy Chase",
-     "proyecto": "en.wikipedia",
-     "vistas": 5100,
-     "url": "https://en.wikipedia.org/wiki/Chevy_Chase"
-    },
-    {
-     "articulo": "Warren Buffett",
-     "proyecto": "en.wikipedia",
-     "vistas": 5100,
-     "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
-    },
-    {
-     "articulo": "Jontay Porter",
-     "proyecto": "en.wikipedia",
-     "vistas": 5100,
-     "url": "https://en.wikipedia.org/wiki/Jontay_Porter"
-    },
-    {
-     "articulo": "Michael Caine",
-     "proyecto": "en.wikipedia",
-     "vistas": 5000,
-     "url": "https://en.wikipedia.org/wiki/Michael_Caine"
-    },
-    {
-     "articulo": "You Can See Everything",
-     "proyecto": "en.wikipedia",
-     "vistas": 4800,
-     "url": "https://en.wikipedia.org/wiki/You_Can_See_Everything"
-    },
-    {
-     "articulo": "Kevin Godley",
-     "proyecto": "en.wikipedia",
-     "vistas": 4800,
-     "url": "https://en.wikipedia.org/wiki/Kevin_Godley"
-    },
-    {
-     "articulo": "Missionary position",
+     "articulo": "2025 Canadian federal election",
      "proyecto": "en.wikipedia",
      "vistas": 4300,
-     "url": "https://en.wikipedia.org/wiki/Missionary_position"
+     "url": "https://en.wikipedia.org/wiki/2025_Canadian_federal_election"
+    },
+    {
+     "articulo": "Sarah McLachlan",
+     "proyecto": "en.wikipedia",
+     "vistas": 4200,
+     "url": "https://en.wikipedia.org/wiki/Sarah_McLachlan"
     },
     {
      "articulo": "Zach Galifianakis",
@@ -571,873 +583,693 @@
      "url": "https://en.wikipedia.org/wiki/Zach_Galifianakis"
     },
     {
-     "articulo": "Marlyne Barrett",
-     "proyecto": "fr.wikipedia",
+     "articulo": "Jun Maeda",
+     "proyecto": "en.wikipedia",
      "vistas": 4100,
-     "url": "https://fr.wikipedia.org/wiki/Marlyne_Barrett"
+     "url": "https://en.wikipedia.org/wiki/Jun_Maeda"
     },
     {
-     "articulo": "张国清",
-     "proyecto": "zh.wikipedia",
-     "vistas": 4000,
-     "url": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%9B%BD%E6%B8%85"
+     "articulo": "Pierre Céré",
+     "proyecto": "fr.wikipedia",
+     "vistas": 3900,
+     "url": "https://fr.wikipedia.org/wiki/Pierre_C%C3%A9r%C3%A9"
     },
     {
-     "articulo": "Emma Corrin",
+     "articulo": "Bryan Adams",
      "proyecto": "en.wikipedia",
      "vistas": 3900,
-     "url": "https://en.wikipedia.org/wiki/Emma_Corrin"
-    },
-    {
-     "articulo": "La bola negra",
-     "proyecto": "en.wikipedia",
-     "vistas": 3700,
-     "url": "https://en.wikipedia.org/wiki/La_bola_negra"
-    },
-    {
-     "articulo": "Marc Lépine",
-     "proyecto": "fr.wikipedia",
-     "vistas": 3700,
-     "url": "https://fr.wikipedia.org/wiki/Marc_L%C3%A9pine"
-    },
-    {
-     "articulo": "Jeremy Renner",
-     "proyecto": "en.wikipedia",
-     "vistas": 3500,
-     "url": "https://en.wikipedia.org/wiki/Jeremy_Renner"
-    },
-    {
-     "articulo": "Jo Bachay Hain Sang Samait Lo",
-     "proyecto": "en.wikipedia",
-     "vistas": 3400,
-     "url": "https://en.wikipedia.org/wiki/Jo_Bachay_Hain_Sang_Samait_Lo"
-    },
-    {
-     "articulo": "Eetha",
-     "proyecto": "en.wikipedia",
-     "vistas": 3400,
-     "url": "https://en.wikipedia.org/wiki/Eetha"
-    },
-    {
-     "articulo": "Audrey de Montigny",
-     "proyecto": "fr.wikipedia",
-     "vistas": 3400,
-     "url": "https://fr.wikipedia.org/wiki/Audrey_de_Montigny"
-    },
-    {
-     "articulo": "From (TV series)",
-     "proyecto": "en.wikipedia",
-     "vistas": 3400,
-     "url": "https://en.wikipedia.org/wiki/From_%28TV_series%29"
-    }
-   ]
-  },
-  "PE": {
-   "fecha": "2026-12-07",
-   "articulos": [
-    {
-     "articulo": "N221/222次列车",
-     "proyecto": "zh.wikipedia",
-     "vistas": 2300,
-     "url": "https://zh.wikipedia.org/wiki/N221/222%E6%AC%A1%E5%88%97%E8%BD%A6"
-    },
-    {
-     "articulo": "Liga3 2026 (Perú)",
-     "proyecto": "es.wikipedia",
-     "vistas": 1700,
-     "url": "https://es.wikipedia.org/wiki/Liga3_2026_%28Per%C3%BA%29"
-    },
-    {
-     "articulo": "ChatGPT",
-     "proyecto": "en.wikipedia",
-     "vistas": 1700,
-     "url": "https://en.wikipedia.org/wiki/ChatGPT"
-    },
-    {
-     "articulo": "Liga2 2026 (Perú)",
-     "proyecto": "es.wikipedia",
-     "vistas": 1600,
-     "url": "https://es.wikipedia.org/wiki/Liga2_2026_%28Per%C3%BA%29"
-    },
-    {
-     "articulo": "Copa Libertadores 2027",
-     "proyecto": "es.wikipedia",
-     "vistas": 1600,
-     "url": "https://es.wikipedia.org/wiki/Copa_Libertadores_2027"
-    },
-    {
-     "articulo": "PlentyOfFish",
-     "proyecto": "zh.wikipedia",
-     "vistas": 1400,
-     "url": "https://zh.wikipedia.org/wiki/PlentyOfFish"
-    }
-   ]
-  },
-  "CL": {
-   "fecha": "2026-12-07",
-   "articulos": [
-    {
-     "articulo": "Iván Poduje",
-     "proyecto": "es.wikipedia",
-     "vistas": 7100,
-     "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Poduje"
-    },
-    {
-     "articulo": "Guillermo Rolando",
-     "proyecto": "es.wikipedia",
-     "vistas": 2200,
-     "url": "https://es.wikipedia.org/wiki/Guillermo_Rolando"
-    },
-    {
-     "articulo": "Liga de Primera 2026",
-     "proyecto": "es.wikipedia",
-     "vistas": 2000,
-     "url": "https://es.wikipedia.org/wiki/Liga_de_Primera_2026"
-    },
-    {
-     "articulo": "Miguel Ángel Poduje",
-     "proyecto": "es.wikipedia",
-     "vistas": 2000,
-     "url": "https://es.wikipedia.org/wiki/Miguel_%C3%81ngel_Poduje"
-    },
-    {
-     "articulo": "Liga de Ascenso de Chile 2026",
-     "proyecto": "es.wikipedia",
-     "vistas": 1500,
-     "url": "https://es.wikipedia.org/wiki/Liga_de_Ascenso_de_Chile_2026"
-    }
-   ]
-  },
-  "AR": {
-   "fecha": "2026-12-07",
-   "articulos": [
-    {
-     "articulo": "Axel Werner",
-     "proyecto": "es.wikipedia",
-     "vistas": 14600,
-     "url": "https://es.wikipedia.org/wiki/Axel_Werner"
-    },
-    {
-     "articulo": "Ángel Correa",
-     "proyecto": "es.wikipedia",
-     "vistas": 12700,
-     "url": "https://es.wikipedia.org/wiki/%C3%81ngel_Correa"
-    },
-    {
-     "articulo": "Aníbal Gordon",
-     "proyecto": "es.wikipedia",
-     "vistas": 5500,
-     "url": "https://es.wikipedia.org/wiki/An%C3%ADbal_Gordon"
-    },
-    {
-     "articulo": "Rodolfo Arruabarrena",
-     "proyecto": "es.wikipedia",
-     "vistas": 3600,
-     "url": "https://es.wikipedia.org/wiki/Rodolfo_Arruabarrena"
-    },
-    {
-     "articulo": "Copa Mundial de Fútbol Sub-17 de 2026",
-     "proyecto": "es.wikipedia",
-     "vistas": 3500,
-     "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_Sub-17_de_2026"
-    },
-    {
-     "articulo": "Copa Mundial de Fútbol Sub-17",
-     "proyecto": "es.wikipedia",
-     "vistas": 3000,
-     "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_Sub-17"
-    },
-    {
-     "articulo": "Jorge Almirón",
-     "proyecto": "es.wikipedia",
-     "vistas": 3000,
-     "url": "https://es.wikipedia.org/wiki/Jorge_Almir%C3%B3n"
-    },
-    {
-     "articulo": "Jadson Viera Castro",
-     "proyecto": "es.wikipedia",
-     "vistas": 2300,
-     "url": "https://es.wikipedia.org/wiki/Jadson_Viera_Castro"
-    },
-    {
-     "articulo": "Ángel Di María",
-     "proyecto": "es.wikipedia",
-     "vistas": 2000,
-     "url": "https://es.wikipedia.org/wiki/%C3%81ngel_Di_Mar%C3%ADa"
-    },
-    {
-     "articulo": "N221/222次列车",
-     "proyecto": "zh.wikipedia",
-     "vistas": 2000,
-     "url": "https://zh.wikipedia.org/wiki/N221/222%E6%AC%A1%E5%88%97%E8%BD%A6"
-    },
-    {
-     "articulo": "Milo J",
-     "proyecto": "es.wikipedia",
-     "vistas": 1900,
-     "url": "https://es.wikipedia.org/wiki/Milo_J"
-    },
-    {
-     "articulo": "Estadio Único Diego Armando Maradona",
-     "proyecto": "es.wikipedia",
-     "vistas": 1900,
-     "url": "https://es.wikipedia.org/wiki/Estadio_%C3%9Anico_Diego_Armando_Maradona"
-    },
-    {
-     "articulo": "Bart Johnson",
-     "proyecto": "es.wikipedia",
-     "vistas": 1800,
-     "url": "https://es.wikipedia.org/wiki/Bart_Johnson"
-    },
-    {
-     "articulo": "Club Atlético Boca Juniors",
-     "proyecto": "es.wikipedia",
-     "vistas": 1800,
-     "url": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Boca_Juniors"
-    },
-    {
-     "articulo": "Julián Fernández (futbolista nacido en 2004)",
-     "proyecto": "es.wikipedia",
-     "vistas": 1800,
-     "url": "https://es.wikipedia.org/wiki/Juli%C3%A1n_Fern%C3%A1ndez_%28futbolista_nacido_en_2004%29"
-    },
-    {
-     "articulo": "Leandro Paredes",
-     "proyecto": "es.wikipedia",
-     "vistas": 1700,
-     "url": "https://es.wikipedia.org/wiki/Leandro_Paredes"
-    },
-    {
-     "articulo": "Copa Libertadores 2027",
-     "proyecto": "es.wikipedia",
-     "vistas": 1600,
-     "url": "https://es.wikipedia.org/wiki/Copa_Libertadores_2027"
-    },
-    {
-     "articulo": "Enner Valencia",
-     "proyecto": "es.wikipedia",
-     "vistas": 1600,
-     "url": "https://es.wikipedia.org/wiki/Enner_Valencia"
-    },
-    {
-     "articulo": "Ignacio Lago",
-     "proyecto": "es.wikipedia",
-     "vistas": 1600,
-     "url": "https://es.wikipedia.org/wiki/Ignacio_Lago"
-    },
-    {
-     "articulo": "Puedes verlo todo",
-     "proyecto": "es.wikipedia",
-     "vistas": 1500,
-     "url": "https://es.wikipedia.org/wiki/Puedes_verlo_todo"
-    },
-    {
-     "articulo": "Club Atlético Rosario Central",
-     "proyecto": "es.wikipedia",
-     "vistas": 1500,
-     "url": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Rosario_Central"
-    },
-    {
-     "articulo": "Santiago Montiel",
-     "proyecto": "es.wikipedia",
-     "vistas": 1500,
-     "url": "https://es.wikipedia.org/wiki/Santiago_Montiel"
-    },
-    {
-     "articulo": "Gadi Eisenkot",
-     "proyecto": "es.wikipedia",
-     "vistas": 1500,
-     "url": "https://es.wikipedia.org/wiki/Gadi_Eisenkot"
-    },
-    {
-     "articulo": "Club Atlético River Plate",
-     "proyecto": "es.wikipedia",
-     "vistas": 1300,
-     "url": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate"
-    },
-    {
-     "articulo": "Enzo Copetti",
-     "proyecto": "es.wikipedia",
-     "vistas": 1300,
-     "url": "https://es.wikipedia.org/wiki/Enzo_Copetti"
-    },
-    {
-     "articulo": "Leonardo Ponzio",
-     "proyecto": "es.wikipedia",
-     "vistas": 1300,
-     "url": "https://es.wikipedia.org/wiki/Leonardo_Ponzio"
-    },
-    {
-     "articulo": "Mauro Zárate",
-     "proyecto": "es.wikipedia",
-     "vistas": 1300,
-     "url": "https://es.wikipedia.org/wiki/Mauro_Z%C3%A1rate"
-    },
-    {
-     "articulo": "Club Social y Deportivo Madryn",
-     "proyecto": "es.wikipedia",
-     "vistas": 1200,
-     "url": "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Madryn"
-    },
-    {
-     "articulo": "Marlyne Barrett",
-     "proyecto": "es.wikipedia",
-     "vistas": 1200,
-     "url": "https://es.wikipedia.org/wiki/Marlyne_Barrett"
-    }
-   ]
-  },
-  "ES": {
-   "fecha": "2026-12-07",
-   "articulos": [
-    {
-     "articulo": "Sito Miñanco",
-     "proyecto": "es.wikipedia",
-     "vistas": 20400,
-     "url": "https://es.wikipedia.org/wiki/Sito_Mi%C3%B1anco"
-    },
-    {
-     "articulo": "Pablo Hernández de Cos",
-     "proyecto": "es.wikipedia",
-     "vistas": 12700,
-     "url": "https://es.wikipedia.org/wiki/Pablo_Hern%C3%A1ndez_de_Cos"
-    },
-    {
-     "articulo": "Fernando Grande-Marlaska",
-     "proyecto": "es.wikipedia",
-     "vistas": 10100,
-     "url": "https://es.wikipedia.org/wiki/Fernando_Grande-Marlaska"
-    },
-    {
-     "articulo": "Jorge Buxadé",
-     "proyecto": "es.wikipedia",
-     "vistas": 8100,
-     "url": "https://es.wikipedia.org/wiki/Jorge_Buxad%C3%A9"
-    },
-    {
-     "articulo": "Borja Sanjuán",
-     "proyecto": "es.wikipedia",
-     "vistas": 7800,
-     "url": "https://es.wikipedia.org/wiki/Borja_Sanju%C3%A1n"
-    },
-    {
-     "articulo": "Carlos Cuerpo",
-     "proyecto": "es.wikipedia",
-     "vistas": 7700,
-     "url": "https://es.wikipedia.org/wiki/Carlos_Cuerpo"
-    },
-    {
-     "articulo": "Alberto Núñez Feijóo",
-     "proyecto": "es.wikipedia",
-     "vistas": 7700,
-     "url": "https://es.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o"
-    },
-    {
-     "articulo": "Ramón Tamames",
-     "proyecto": "es.wikipedia",
-     "vistas": 7600,
-     "url": "https://es.wikipedia.org/wiki/Ram%C3%B3n_Tamames"
-    },
-    {
-     "articulo": "Blanca Romero",
-     "proyecto": "es.wikipedia",
-     "vistas": 7000,
-     "url": "https://es.wikipedia.org/wiki/Blanca_Romero"
-    },
-    {
-     "articulo": "Máximo Pradera",
-     "proyecto": "es.wikipedia",
-     "vistas": 6500,
-     "url": "https://es.wikipedia.org/wiki/M%C3%A1ximo_Pradera"
-    },
-    {
-     "articulo": "Gadi Eisenkot",
-     "proyecto": "es.wikipedia",
-     "vistas": 6500,
-     "url": "https://es.wikipedia.org/wiki/Gadi_Eisenkot"
-    },
-    {
-     "articulo": "Lionel (película)",
-     "proyecto": "es.wikipedia",
-     "vistas": 6100,
-     "url": "https://es.wikipedia.org/wiki/Lionel_%28pel%C3%ADcula%29"
-    },
-    {
-     "articulo": "Ferran Adrià",
-     "proyecto": "es.wikipedia",
-     "vistas": 5800,
-     "url": "https://es.wikipedia.org/wiki/Ferran_Adri%C3%A0"
-    },
-    {
-     "articulo": "Elecciones generales de España de 2026",
-     "proyecto": "es.wikipedia",
-     "vistas": 5700,
-     "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026"
-    },
-    {
-     "articulo": "Eva Cárdenas",
-     "proyecto": "es.wikipedia",
-     "vistas": 5600,
-     "url": "https://es.wikipedia.org/wiki/Eva_C%C3%A1rdenas"
-    },
-    {
-     "articulo": "Portada",
-     "proyecto": "ca.wikipedia",
-     "vistas": 5200,
-     "url": "https://ca.wikipedia.org/wiki/Portada"
-    },
-    {
-     "articulo": "Francina Armengol",
-     "proyecto": "es.wikipedia",
-     "vistas": 5100,
-     "url": "https://es.wikipedia.org/wiki/Francina_Armengol"
-    },
-    {
-     "articulo": "Guitarricadelafuente",
-     "proyecto": "es.wikipedia",
-     "vistas": 4800,
-     "url": "https://es.wikipedia.org/wiki/Guitarricadelafuente"
-    },
-    {
-     "articulo": "La bola negra (película)",
-     "proyecto": "es.wikipedia",
-     "vistas": 4700,
-     "url": "https://es.wikipedia.org/wiki/La_bola_negra_%28pel%C3%ADcula%29"
-    },
-    {
-     "articulo": "Alba Carrillo",
-     "proyecto": "es.wikipedia",
-     "vistas": 4700,
-     "url": "https://es.wikipedia.org/wiki/Alba_Carrillo"
-    },
-    {
-     "articulo": "Dobleache",
-     "proyecto": "es.wikipedia",
-     "vistas": 4700,
-     "url": "https://es.wikipedia.org/wiki/Dobleache"
-    },
-    {
-     "articulo": "Fulgencio Coll",
-     "proyecto": "es.wikipedia",
-     "vistas": 4600,
-     "url": "https://es.wikipedia.org/wiki/Fulgencio_Coll"
-    },
-    {
-     "articulo": "Pedro Sánchez",
-     "proyecto": "es.wikipedia",
-     "vistas": 4500,
-     "url": "https://es.wikipedia.org/wiki/Pedro_S%C3%A1nchez"
-    },
-    {
-     "articulo": "N221/222次列车",
-     "proyecto": "zh.wikipedia",
-     "vistas": 4500,
-     "url": "https://zh.wikipedia.org/wiki/N221/222%E6%AC%A1%E5%88%97%E8%BD%A6"
-    },
-    {
-     "articulo": "Santiago Abascal",
-     "proyecto": "es.wikipedia",
-     "vistas": 4400,
-     "url": "https://es.wikipedia.org/wiki/Santiago_Abascal"
-    },
-    {
-     "articulo": "Paz Padilla",
-     "proyecto": "es.wikipedia",
-     "vistas": 4400,
-     "url": "https://es.wikipedia.org/wiki/Paz_Padilla"
-    },
-    {
-     "articulo": "Danila So Delgado",
-     "proyecto": "es.wikipedia",
-     "vistas": 3800,
-     "url": "https://es.wikipedia.org/wiki/Danila_So_Delgado"
-    },
-    {
-     "articulo": "Ez Abde",
-     "proyecto": "es.wikipedia",
-     "vistas": 3800,
-     "url": "https://es.wikipedia.org/wiki/Ez_Abde"
-    },
-    {
-     "articulo": "Cayetana Álvarez de Toledo",
-     "proyecto": "es.wikipedia",
-     "vistas": 3700,
-     "url": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo"
-    },
-    {
-     "articulo": "Fiesta de la Inmaculada Concepción",
-     "proyecto": "es.wikipedia",
-     "vistas": 3600,
-     "url": "https://es.wikipedia.org/wiki/Fiesta_de_la_Inmaculada_Concepci%C3%B3n"
-    }
-   ]
-  },
-  "PT": {
-   "fecha": "2026-12-07",
-   "articulos": [
-    {
-     "articulo": "Leonor de Almeida Portugal",
-     "proyecto": "pt.wikipedia",
-     "vistas": 2300,
-     "url": "https://pt.wikipedia.org/wiki/Leonor_de_Almeida_Portugal"
-    },
-    {
-     "articulo": "Leila Pereira",
-     "proyecto": "pt.wikipedia",
-     "vistas": 1200,
-     "url": "https://pt.wikipedia.org/wiki/Leila_Pereira"
-    }
-   ]
-  },
-  "GB": {
-   "fecha": "2026-12-07",
-   "articulos": [
-    {
-     "articulo": "Leigh Francis",
-     "proyecto": "en.wikipedia",
-     "vistas": 66900,
-     "url": "https://en.wikipedia.org/wiki/Leigh_Francis"
-    },
-    {
-     "articulo": "Kevin Godley",
-     "proyecto": "en.wikipedia",
-     "vistas": 63500,
-     "url": "https://en.wikipedia.org/wiki/Kevin_Godley"
-    },
-    {
-     "articulo": "Chloe Burrows",
-     "proyecto": "en.wikipedia",
-     "vistas": 53600,
-     "url": "https://en.wikipedia.org/wiki/Chloe_Burrows"
-    },
-    {
-     "articulo": "I'm a Celebrity...Get Me Out of Here! (British TV series) series 26",
-     "proyecto": "en.wikipedia",
-     "vistas": 28300,
-     "url": "https://en.wikipedia.org/wiki/I%27m_a_Celebrity...Get_Me_Out_of_Here%21_%28British_TV_series%29_series_26"
-    },
-    {
-     "articulo": "Tom Burke (actor)",
-     "proyecto": "en.wikipedia",
-     "vistas": 25100,
-     "url": "https://en.wikipedia.org/wiki/Tom_Burke_%28actor%29"
-    },
-    {
-     "articulo": "Sharky (internet personality)",
-     "proyecto": "en.wikipedia",
-     "vistas": 24000,
-     "url": "https://en.wikipedia.org/wiki/Sharky_%28internet_personality%29"
-    },
-    {
-     "articulo": "Deaths in 2026",
-     "proyecto": "en.wikipedia",
-     "vistas": 23100,
-     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
-    },
-    {
-     "articulo": "Lol Creme",
-     "proyecto": "en.wikipedia",
-     "vistas": 22900,
-     "url": "https://en.wikipedia.org/wiki/Lol_Creme"
-    },
-    {
-     "articulo": "10cc",
-     "proyecto": "en.wikipedia",
-     "vistas": 22700,
-     "url": "https://en.wikipedia.org/wiki/10cc"
-    },
-    {
-     "articulo": "Wayne Rooney",
-     "proyecto": "en.wikipedia",
-     "vistas": 22600,
-     "url": "https://en.wikipedia.org/wiki/Wayne_Rooney"
+     "url": "https://en.wikipedia.org/wiki/Bryan_Adams"
     },
     {
      "articulo": "Michael Caine",
      "proyecto": "en.wikipedia",
-     "vistas": 21600,
+     "vistas": 3900,
      "url": "https://en.wikipedia.org/wiki/Michael_Caine"
     },
     {
-     "articulo": "I'm a Celebrity...Get Me Out of Here! (British TV series)",
+     "articulo": "Third-party evidence for Apollo Moon landings",
      "proyecto": "en.wikipedia",
-     "vistas": 17700,
-     "url": "https://en.wikipedia.org/wiki/I%27m_a_Celebrity...Get_Me_Out_of_Here%21_%28British_TV_series%29"
+     "vistas": 3800,
+     "url": "https://en.wikipedia.org/wiki/Third-party_evidence_for_Apollo_Moon_landings"
     },
     {
-     "articulo": "Strike (TV series)",
+     "articulo": "2026 Laurier—Sainte-Marie federal by-election",
      "proyecto": "en.wikipedia",
-     "vistas": 17400,
-     "url": "https://en.wikipedia.org/wiki/Strike_%28TV_series%29"
+     "vistas": 3800,
+     "url": "https://en.wikipedia.org/wiki/2026_Laurier%E2%80%94Sainte-Marie_federal_by-election"
     },
     {
-     "articulo": "Emma Corrin",
+     "articulo": "Cindy Crawford",
      "proyecto": "en.wikipedia",
-     "vistas": 16800,
-     "url": "https://en.wikipedia.org/wiki/Emma_Corrin"
+     "vistas": 3800,
+     "url": "https://en.wikipedia.org/wiki/Cindy_Crawford"
     },
     {
-     "articulo": "Eric Stewart",
+     "articulo": "Nidal Hasan",
      "proyecto": "en.wikipedia",
-     "vistas": 15800,
-     "url": "https://en.wikipedia.org/wiki/Eric_Stewart"
-    },
-    {
-     "articulo": "Holliday Grainger",
-     "proyecto": "en.wikipedia",
-     "vistas": 13600,
-     "url": "https://en.wikipedia.org/wiki/Holliday_Grainger"
-    },
-    {
-     "articulo": "Gadi Eisenkot",
-     "proyecto": "en.wikipedia",
-     "vistas": 13500,
-     "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
-    },
-    {
-     "articulo": "Pride and Prejudice (2026 TV series)",
-     "proyecto": "en.wikipedia",
-     "vistas": 13000,
-     "url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice_%282026_TV_series%29"
-    },
-    {
-     "articulo": "Jamie Miller (singer)",
-     "proyecto": "en.wikipedia",
-     "vistas": 12900,
-     "url": "https://en.wikipedia.org/wiki/Jamie_Miller_%28singer%29"
-    },
-    {
-     "articulo": "メインページ",
-     "proyecto": "ja.wikipedia",
-     "vistas": 12900,
-     "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8"
-    },
-    {
-     "articulo": "Elizabeth Holmes",
-     "proyecto": "en.wikipedia",
-     "vistas": 12800,
-     "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes"
-    },
-    {
-     "articulo": "Godley & Creme",
-     "proyecto": "en.wikipedia",
-     "vistas": 12500,
-     "url": "https://en.wikipedia.org/wiki/Godley_%26_Creme"
+     "vistas": 3700,
+     "url": "https://en.wikipedia.org/wiki/Nidal_Hasan"
     },
     {
      "articulo": "You Can See Everything",
      "proyecto": "en.wikipedia",
-     "vistas": 12400,
+     "vistas": 3600,
      "url": "https://en.wikipedia.org/wiki/You_Can_See_Everything"
+    }
+   ]
+  },
+  "PE": {
+   "fecha": "2026-12-08",
+   "articulos": [
+    {
+     "articulo": "N221/222次列车",
+     "proyecto": "zh.wikipedia",
+     "vistas": 2000,
+     "url": "https://zh.wikipedia.org/wiki/N221/222%E6%AC%A1%E5%88%97%E8%BD%A6"
+    },
+    {
+     "articulo": "PlentyOfFish",
+     "proyecto": "zh.wikipedia",
+     "vistas": 1600,
+     "url": "https://zh.wikipedia.org/wiki/PlentyOfFish"
+    },
+    {
+     "articulo": "Tragedia aérea del Club Alianza Lima",
+     "proyecto": "es.wikipedia",
+     "vistas": 1500,
+     "url": "https://es.wikipedia.org/wiki/Tragedia_a%C3%A9rea_del_Club_Alianza_Lima"
+    }
+   ]
+  },
+  "CL": {
+   "fecha": "2026-12-08",
+   "articulos": [
+    {
+     "articulo": "Guillermo Rolando",
+     "proyecto": "es.wikipedia",
+     "vistas": 5900,
+     "url": "https://es.wikipedia.org/wiki/Guillermo_Rolando"
+    },
+    {
+     "articulo": "Iván Poduje",
+     "proyecto": "es.wikipedia",
+     "vistas": 4400,
+     "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_Poduje"
+    },
+    {
+     "articulo": "Frank Miller",
+     "proyecto": "es.wikipedia",
+     "vistas": 2100,
+     "url": "https://es.wikipedia.org/wiki/Frank_Miller"
+    },
+    {
+     "articulo": "Primitive accumulation",
+     "proyecto": "en.wikipedia",
+     "vistas": 1600,
+     "url": "https://en.wikipedia.org/wiki/Primitive_accumulation"
+    },
+    {
+     "articulo": "Miguel Ángel Poduje",
+     "proyecto": "es.wikipedia",
+     "vistas": 1200,
+     "url": "https://es.wikipedia.org/wiki/Miguel_%C3%81ngel_Poduje"
+    }
+   ]
+  },
+  "AR": {
+   "fecha": "2026-12-08",
+   "articulos": [
+    {
+     "articulo": "Aníbal Gordon",
+     "proyecto": "es.wikipedia",
+     "vistas": 6600,
+     "url": "https://es.wikipedia.org/wiki/An%C3%ADbal_Gordon"
+    },
+    {
+     "articulo": "Khea",
+     "proyecto": "es.wikipedia",
+     "vistas": 4100,
+     "url": "https://es.wikipedia.org/wiki/Khea"
+    },
+    {
+     "articulo": "Ángel Correa",
+     "proyecto": "es.wikipedia",
+     "vistas": 3900,
+     "url": "https://es.wikipedia.org/wiki/%C3%81ngel_Correa"
+    },
+    {
+     "articulo": "Frank Miller",
+     "proyecto": "es.wikipedia",
+     "vistas": 3400,
+     "url": "https://es.wikipedia.org/wiki/Frank_Miller"
+    },
+    {
+     "articulo": "Inmaculada Concepción",
+     "proyecto": "es.wikipedia",
+     "vistas": 3000,
+     "url": "https://es.wikipedia.org/wiki/Inmaculada_Concepci%C3%B3n"
+    },
+    {
+     "articulo": "Primitive accumulation",
+     "proyecto": "en.wikipedia",
+     "vistas": 2900,
+     "url": "https://en.wikipedia.org/wiki/Primitive_accumulation"
+    },
+    {
+     "articulo": "Fiesta de la Inmaculada Concepción",
+     "proyecto": "es.wikipedia",
+     "vistas": 2300,
+     "url": "https://es.wikipedia.org/wiki/Fiesta_de_la_Inmaculada_Concepci%C3%B3n"
+    },
+    {
+     "articulo": "N221/222次列车",
+     "proyecto": "zh.wikipedia",
+     "vistas": 1600,
+     "url": "https://zh.wikipedia.org/wiki/N221/222%E6%AC%A1%E5%88%97%E8%BD%A6"
+    },
+    {
+     "articulo": "Mike Amigorena",
+     "proyecto": "es.wikipedia",
+     "vistas": 1500,
+     "url": "https://es.wikipedia.org/wiki/Mike_Amigorena"
+    },
+    {
+     "articulo": "PlentyOfFish",
+     "proyecto": "zh.wikipedia",
+     "vistas": 1300,
+     "url": "https://zh.wikipedia.org/wiki/PlentyOfFish"
+    },
+    {
+     "articulo": "Emiliano Martínez",
+     "proyecto": "es.wikipedia",
+     "vistas": 1300,
+     "url": "https://es.wikipedia.org/wiki/Emiliano_Mart%C3%ADnez"
+    },
+    {
+     "articulo": "Physalia physalis",
+     "proyecto": "es.wikipedia",
+     "vistas": 1200,
+     "url": "https://es.wikipedia.org/wiki/Physalia_physalis"
+    },
+    {
+     "articulo": "Milo J",
+     "proyecto": "es.wikipedia",
+     "vistas": 1200,
+     "url": "https://es.wikipedia.org/wiki/Milo_J"
+    }
+   ]
+  },
+  "ES": {
+   "fecha": "2026-12-08",
+   "articulos": [
+    {
+     "articulo": "Begoña Vargas",
+     "proyecto": "es.wikipedia",
+     "vistas": 38600,
+     "url": "https://es.wikipedia.org/wiki/Bego%C3%B1a_Vargas"
+    },
+    {
+     "articulo": "Juan Carlos Escotet",
+     "proyecto": "es.wikipedia",
+     "vistas": 14900,
+     "url": "https://es.wikipedia.org/wiki/Juan_Carlos_Escotet"
+    },
+    {
+     "articulo": "Frank Miller",
+     "proyecto": "es.wikipedia",
+     "vistas": 13900,
+     "url": "https://es.wikipedia.org/wiki/Frank_Miller"
+    },
+    {
+     "articulo": "Sito Miñanco",
+     "proyecto": "es.wikipedia",
+     "vistas": 13500,
+     "url": "https://es.wikipedia.org/wiki/Sito_Mi%C3%B1anco"
+    },
+    {
+     "articulo": "Enzo Maresca",
+     "proyecto": "es.wikipedia",
+     "vistas": 11600,
+     "url": "https://es.wikipedia.org/wiki/Enzo_Maresca"
+    },
+    {
+     "articulo": "Milagro de Empel",
+     "proyecto": "es.wikipedia",
+     "vistas": 11500,
+     "url": "https://es.wikipedia.org/wiki/Milagro_de_Empel"
+    },
+    {
+     "articulo": "Inmaculada Concepción",
+     "proyecto": "es.wikipedia",
+     "vistas": 9800,
+     "url": "https://es.wikipedia.org/wiki/Inmaculada_Concepci%C3%B3n"
+    },
+    {
+     "articulo": "Grison",
+     "proyecto": "es.wikipedia",
+     "vistas": 9200,
+     "url": "https://es.wikipedia.org/wiki/Grison"
+    },
+    {
+     "articulo": "Sajonia-Anhalt",
+     "proyecto": "es.wikipedia",
+     "vistas": 9200,
+     "url": "https://es.wikipedia.org/wiki/Sajonia-Anhalt"
+    },
+    {
+     "articulo": "Pep Guardiola",
+     "proyecto": "es.wikipedia",
+     "vistas": 8600,
+     "url": "https://es.wikipedia.org/wiki/Pep_Guardiola"
+    },
+    {
+     "articulo": "Adriana Torrebejano",
+     "proyecto": "es.wikipedia",
+     "vistas": 8100,
+     "url": "https://es.wikipedia.org/wiki/Adriana_Torrebejano"
+    },
+    {
+     "articulo": "Fernando Grande-Marlaska",
+     "proyecto": "es.wikipedia",
+     "vistas": 7900,
+     "url": "https://es.wikipedia.org/wiki/Fernando_Grande-Marlaska"
+    },
+    {
+     "articulo": "Primitive accumulation",
+     "proyecto": "en.wikipedia",
+     "vistas": 7000,
+     "url": "https://en.wikipedia.org/wiki/Primitive_accumulation"
+    },
+    {
+     "articulo": "Fiesta de la Inmaculada Concepción",
+     "proyecto": "es.wikipedia",
+     "vistas": 6900,
+     "url": "https://es.wikipedia.org/wiki/Fiesta_de_la_Inmaculada_Concepci%C3%B3n"
+    },
+    {
+     "articulo": "Ferran Adrià",
+     "proyecto": "es.wikipedia",
+     "vistas": 6800,
+     "url": "https://es.wikipedia.org/wiki/Ferran_Adri%C3%A0"
+    },
+    {
+     "articulo": "Mar Flores",
+     "proyecto": "es.wikipedia",
+     "vistas": 6600,
+     "url": "https://es.wikipedia.org/wiki/Mar_Flores"
+    },
+    {
+     "articulo": "Alberto Núñez Feijóo",
+     "proyecto": "es.wikipedia",
+     "vistas": 6100,
+     "url": "https://es.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o"
+    },
+    {
+     "articulo": "María José Suárez",
+     "proyecto": "es.wikipedia",
+     "vistas": 6000,
+     "url": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Jos%C3%A9_Su%C3%A1rez"
+    },
+    {
+     "articulo": "Portada",
+     "proyecto": "ca.wikipedia",
+     "vistas": 5400,
+     "url": "https://ca.wikipedia.org/wiki/Portada"
+    },
+    {
+     "articulo": "Elecciones generales de España de 2026",
+     "proyecto": "es.wikipedia",
+     "vistas": 5200,
+     "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026"
+    },
+    {
+     "articulo": "Pablo Hernández de Cos",
+     "proyecto": "es.wikipedia",
+     "vistas": 4900,
+     "url": "https://es.wikipedia.org/wiki/Pablo_Hern%C3%A1ndez_de_Cos"
+    },
+    {
+     "articulo": "Sarah Santaolalla",
+     "proyecto": "es.wikipedia",
+     "vistas": 4900,
+     "url": "https://es.wikipedia.org/wiki/Sarah_Santaolalla"
+    },
+    {
+     "articulo": "Guitarricadelafuente",
+     "proyecto": "es.wikipedia",
+     "vistas": 4500,
+     "url": "https://es.wikipedia.org/wiki/Guitarricadelafuente"
+    },
+    {
+     "articulo": "Michael Caine",
+     "proyecto": "es.wikipedia",
+     "vistas": 4400,
+     "url": "https://es.wikipedia.org/wiki/Michael_Caine"
+    },
+    {
+     "articulo": "Karim Adeyemi",
+     "proyecto": "es.wikipedia",
+     "vistas": 4300,
+     "url": "https://es.wikipedia.org/wiki/Karim_Adeyemi"
+    },
+    {
+     "articulo": "Ulrich Siegmund",
+     "proyecto": "es.wikipedia",
+     "vistas": 4300,
+     "url": "https://es.wikipedia.org/wiki/Ulrich_Siegmund"
+    },
+    {
+     "articulo": "Eva Cárdenas",
+     "proyecto": "es.wikipedia",
+     "vistas": 4200,
+     "url": "https://es.wikipedia.org/wiki/Eva_C%C3%A1rdenas"
+    },
+    {
+     "articulo": "Raphinha",
+     "proyecto": "es.wikipedia",
+     "vistas": 4100,
+     "url": "https://es.wikipedia.org/wiki/Raphinha"
+    },
+    {
+     "articulo": "Alternativa para Alemania",
+     "proyecto": "es.wikipedia",
+     "vistas": 4100,
+     "url": "https://es.wikipedia.org/wiki/Alternativa_para_Alemania"
+    },
+    {
+     "articulo": "Sabah Futbol Klubu",
+     "proyecto": "es.wikipedia",
+     "vistas": 4100,
+     "url": "https://es.wikipedia.org/wiki/Sabah_Futbol_Klubu"
+    }
+   ]
+  },
+  "PT": {
+   "fecha": "2026-12-08",
+   "articulos": [
+    {
+     "articulo": "Imaculada Conceição",
+     "proyecto": "pt.wikipedia",
+     "vistas": 2600,
+     "url": "https://pt.wikipedia.org/wiki/Imaculada_Concei%C3%A7%C3%A3o"
+    },
+    {
+     "articulo": "André Rieu",
+     "proyecto": "pt.wikipedia",
+     "vistas": 2100,
+     "url": "https://pt.wikipedia.org/wiki/Andr%C3%A9_Rieu"
+    },
+    {
+     "articulo": "Paulo Fonseca",
+     "proyecto": "pt.wikipedia",
+     "vistas": 1800,
+     "url": "https://pt.wikipedia.org/wiki/Paulo_Fonseca"
+    },
+    {
+     "articulo": "Primitive accumulation",
+     "proyecto": "en.wikipedia",
+     "vistas": 1300,
+     "url": "https://en.wikipedia.org/wiki/Primitive_accumulation"
+    }
+   ]
+  },
+  "GB": {
+   "fecha": "2026-12-08",
+   "articulos": [
+    {
+     "articulo": "Harry McKirdy",
+     "proyecto": "en.wikipedia",
+     "vistas": 42100,
+     "url": "https://en.wikipedia.org/wiki/Harry_McKirdy"
+    },
+    {
+     "articulo": "Frank Miller",
+     "proyecto": "en.wikipedia",
+     "vistas": 33700,
+     "url": "https://en.wikipedia.org/wiki/Frank_Miller"
+    },
+    {
+     "articulo": "Primitive accumulation",
+     "proyecto": "en.wikipedia",
+     "vistas": 25400,
+     "url": "https://en.wikipedia.org/wiki/Primitive_accumulation"
+    },
+    {
+     "articulo": "Leigh Francis",
+     "proyecto": "en.wikipedia",
+     "vistas": 24400,
+     "url": "https://en.wikipedia.org/wiki/Leigh_Francis"
+    },
+    {
+     "articulo": "Chloe Burrows",
+     "proyecto": "en.wikipedia",
+     "vistas": 23400,
+     "url": "https://en.wikipedia.org/wiki/Chloe_Burrows"
+    },
+    {
+     "articulo": "Jamie Miller (singer)",
+     "proyecto": "en.wikipedia",
+     "vistas": 22900,
+     "url": "https://en.wikipedia.org/wiki/Jamie_Miller_%28singer%29"
+    },
+    {
+     "articulo": "Deaths in 2026",
+     "proyecto": "en.wikipedia",
+     "vistas": 22800,
+     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+    },
+    {
+     "articulo": "Chris Rea",
+     "proyecto": "en.wikipedia",
+     "vistas": 21600,
+     "url": "https://en.wikipedia.org/wiki/Chris_Rea"
+    },
+    {
+     "articulo": "Wayne Rooney",
+     "proyecto": "en.wikipedia",
+     "vistas": 20400,
+     "url": "https://en.wikipedia.org/wiki/Wayne_Rooney"
+    },
+    {
+     "articulo": "Stephen Mulhern",
+     "proyecto": "en.wikipedia",
+     "vistas": 16700,
+     "url": "https://en.wikipedia.org/wiki/Stephen_Mulhern"
+    },
+    {
+     "articulo": "Michael Caine",
+     "proyecto": "en.wikipedia",
+     "vistas": 16100,
+     "url": "https://en.wikipedia.org/wiki/Michael_Caine"
+    },
+    {
+     "articulo": "Emma Corrin",
+     "proyecto": "en.wikipedia",
+     "vistas": 14700,
+     "url": "https://en.wikipedia.org/wiki/Emma_Corrin"
+    },
+    {
+     "articulo": "Kit Harington",
+     "proyecto": "en.wikipedia",
+     "vistas": 14300,
+     "url": "https://en.wikipedia.org/wiki/Kit_Harington"
+    },
+    {
+     "articulo": "Holliday Grainger",
+     "proyecto": "en.wikipedia",
+     "vistas": 13200,
+     "url": "https://en.wikipedia.org/wiki/Holliday_Grainger"
+    },
+    {
+     "articulo": "Lauren Laverne",
+     "proyecto": "en.wikipedia",
+     "vistas": 13000,
+     "url": "https://en.wikipedia.org/wiki/Lauren_Laverne"
+    },
+    {
+     "articulo": "Opinion polling for the next United Kingdom general election",
+     "proyecto": "en.wikipedia",
+     "vistas": 12900,
+     "url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
+    },
+    {
+     "articulo": "メインページ",
+     "proyecto": "ja.wikipedia",
+     "vistas": 12600,
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8"
+    },
+    {
+     "articulo": "Anthony Joshua",
+     "proyecto": "en.wikipedia",
+     "vistas": 12300,
+     "url": "https://en.wikipedia.org/wiki/Anthony_Joshua"
+    },
+    {
+     "articulo": "Raphinha",
+     "proyecto": "en.wikipedia",
+     "vistas": 12200,
+     "url": "https://en.wikipedia.org/wiki/Raphinha"
+    },
+    {
+     "articulo": "Alternative for Germany",
+     "proyecto": "en.wikipedia",
+     "vistas": 12100,
+     "url": "https://en.wikipedia.org/wiki/Alternative_for_Germany"
+    },
+    {
+     "articulo": "I'm a Celebrity...Get Me Out of Here! (British TV series) series 26",
+     "proyecto": "en.wikipedia",
+     "vistas": 11900,
+     "url": "https://en.wikipedia.org/wiki/I%27m_a_Celebrity...Get_Me_Out_of_Here%21_%28British_TV_series%29_series_26"
+    },
+    {
+     "articulo": "Alexandria Ocasio-Cortez",
+     "proyecto": "en.wikipedia",
+     "vistas": 11500,
+     "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez"
+    },
+    {
+     "articulo": "Tyson Fury",
+     "proyecto": "en.wikipedia",
+     "vistas": 11200,
+     "url": "https://en.wikipedia.org/wiki/Tyson_Fury"
+    },
+    {
+     "articulo": "Saxony-Anhalt",
+     "proyecto": "en.wikipedia",
+     "vistas": 11200,
+     "url": "https://en.wikipedia.org/wiki/Saxony-Anhalt"
+    },
+    {
+     "articulo": "Ulrich Siegmund",
+     "proyecto": "en.wikipedia",
+     "vistas": 11100,
+     "url": "https://en.wikipedia.org/wiki/Ulrich_Siegmund"
+    },
+    {
+     "articulo": "Tom Burke (actor)",
+     "proyecto": "en.wikipedia",
+     "vistas": 10900,
+     "url": "https://en.wikipedia.org/wiki/Tom_Burke_%28actor%29"
+    },
+    {
+     "articulo": "Kevin Godley",
+     "proyecto": "en.wikipedia",
+     "vistas": 10900,
+     "url": "https://en.wikipedia.org/wiki/Kevin_Godley"
     },
     {
      "articulo": "Matthew Kelly",
      "proyecto": "en.wikipedia",
-     "vistas": 12400,
+     "vistas": 10800,
      "url": "https://en.wikipedia.org/wiki/Matthew_Kelly"
     },
     {
      "articulo": "Jack Lowden",
      "proyecto": "en.wikipedia",
-     "vistas": 12400,
+     "vistas": 10700,
      "url": "https://en.wikipedia.org/wiki/Jack_Lowden"
     },
     {
-     "articulo": "Blaise Metreweli",
+     "articulo": "Princess Lilian, Duchess of Halland",
      "proyecto": "en.wikipedia",
-     "vistas": 12100,
-     "url": "https://en.wikipedia.org/wiki/Blaise_Metreweli"
-    },
-    {
-     "articulo": "Graham Gouldman",
-     "proyecto": "en.wikipedia",
-     "vistas": 12100,
-     "url": "https://en.wikipedia.org/wiki/Graham_Gouldman"
-    },
-    {
-     "articulo": "Anna Calder-Marshall",
-     "proyecto": "en.wikipedia",
-     "vistas": 12000,
-     "url": "https://en.wikipedia.org/wiki/Anna_Calder-Marshall"
-    },
-    {
-     "articulo": "Ricky Wilson (singer)",
-     "proyecto": "en.wikipedia",
-     "vistas": 11700,
-     "url": "https://en.wikipedia.org/wiki/Ricky_Wilson_%28singer%29"
-    },
-    {
-     "articulo": "Opinion polling for the next United Kingdom general election",
-     "proyecto": "en.wikipedia",
-     "vistas": 11600,
-     "url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election"
+     "vistas": 10500,
+     "url": "https://en.wikipedia.org/wiki/Princess_Lilian%2C_Duchess_of_Halland"
     }
    ]
   },
   "FR": {
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "articulos": [
-    {
-     "articulo": "Francis Heaulme",
-     "proyecto": "fr.wikipedia",
-     "vistas": 129100,
-     "url": "https://fr.wikipedia.org/wiki/Francis_Heaulme"
-    },
     {
      "articulo": "David Lisnard",
      "proyecto": "fr.wikipedia",
-     "vistas": 51000,
+     "vistas": 61900,
      "url": "https://fr.wikipedia.org/wiki/David_Lisnard"
-    },
-    {
-     "articulo": "Vincent Bolloré",
-     "proyecto": "fr.wikipedia",
-     "vistas": 45300,
-     "url": "https://fr.wikipedia.org/wiki/Vincent_Bollor%C3%A9"
-    },
-    {
-     "articulo": "Le Choix des armes",
-     "proyecto": "fr.wikipedia",
-     "vistas": 44200,
-     "url": "https://fr.wikipedia.org/wiki/Le_Choix_des_armes"
     },
     {
      "articulo": "Liste de sondages sur l'élection présidentielle française de 2027",
      "proyecto": "fr.wikipedia",
-     "vistas": 43900,
+     "vistas": 46800,
      "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027"
     },
     {
      "articulo": "Sarah Knafo",
      "proyecto": "fr.wikipedia",
-     "vistas": 39700,
+     "vistas": 32500,
      "url": "https://fr.wikipedia.org/wiki/Sarah_Knafo"
     },
     {
      "articulo": "Sylvain Durif",
      "proyecto": "fr.wikipedia",
-     "vistas": 34800,
+     "vistas": 31900,
      "url": "https://fr.wikipedia.org/wiki/Sylvain_Durif"
     },
     {
-     "articulo": "Michel Rocard",
+     "articulo": "Francis Heaulme",
      "proyecto": "fr.wikipedia",
-     "vistas": 33700,
-     "url": "https://fr.wikipedia.org/wiki/Michel_Rocard"
+     "vistas": 30400,
+     "url": "https://fr.wikipedia.org/wiki/Francis_Heaulme"
+    },
+    {
+     "articulo": "Love Actually",
+     "proyecto": "fr.wikipedia",
+     "vistas": 25700,
+     "url": "https://fr.wikipedia.org/wiki/Love_Actually"
+    },
+    {
+     "articulo": "Vincent Bolloré",
+     "proyecto": "fr.wikipedia",
+     "vistas": 19500,
+     "url": "https://fr.wikipedia.org/wiki/Vincent_Bollor%C3%A9"
     },
     {
      "articulo": "Leïla Bekhti",
      "proyecto": "fr.wikipedia",
-     "vistas": 30100,
+     "vistas": 19000,
      "url": "https://fr.wikipedia.org/wiki/Le%C3%AFla_Bekhti"
     },
     {
-     "articulo": "Patrick Dils",
+     "articulo": "Frank Miller",
      "proyecto": "fr.wikipedia",
-     "vistas": 21500,
-     "url": "https://fr.wikipedia.org/wiki/Patrick_Dils"
-    },
-    {
-     "articulo": "Syndrome de Klinefelter",
-     "proyecto": "fr.wikipedia",
-     "vistas": 18500,
-     "url": "https://fr.wikipedia.org/wiki/Syndrome_de_Klinefelter"
+     "vistas": 18200,
+     "url": "https://fr.wikipedia.org/wiki/Frank_Miller"
     },
     {
      "articulo": "Raphaël Arnault",
      "proyecto": "fr.wikipedia",
-     "vistas": 16900,
+     "vistas": 12300,
      "url": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Arnault"
     },
     {
-     "articulo": "Étienne Daho",
+     "articulo": "Zendaya",
      "proyecto": "fr.wikipedia",
-     "vistas": 15300,
-     "url": "https://fr.wikipedia.org/wiki/%C3%89tienne_Daho"
-    },
-    {
-     "articulo": "007 Spectre",
-     "proyecto": "fr.wikipedia",
-     "vistas": 14100,
-     "url": "https://fr.wikipedia.org/wiki/007_Spectre"
-    },
-    {
-     "articulo": "La Comtesse de Monte-Cristo",
-     "proyecto": "fr.wikipedia",
-     "vistas": 12600,
-     "url": "https://fr.wikipedia.org/wiki/La_Comtesse_de_Monte-Cristo"
-    },
-    {
-     "articulo": "Romano Floriani Mussolini",
-     "proyecto": "fr.wikipedia",
-     "vistas": 12400,
-     "url": "https://fr.wikipedia.org/wiki/Romano_Floriani_Mussolini"
+     "vistas": 11400,
+     "url": "https://fr.wikipedia.org/wiki/Zendaya"
     },
     {
      "articulo": "Michel-Ange",
      "proyecto": "fr.wikipedia",
-     "vistas": 12300,
+     "vistas": 10900,
      "url": "https://fr.wikipedia.org/wiki/Michel-Ange"
     },
     {
-     "articulo": "Tahar Rahim",
-     "proyecto": "fr.wikipedia",
-     "vistas": 12100,
-     "url": "https://fr.wikipedia.org/wiki/Tahar_Rahim"
-    },
-    {
-     "articulo": "Raphaël Glucksmann",
-     "proyecto": "fr.wikipedia",
-     "vistas": 12000,
-     "url": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Glucksmann"
-    },
-    {
-     "articulo": "Mathilde Panot",
-     "proyecto": "fr.wikipedia",
-     "vistas": 11100,
-     "url": "https://fr.wikipedia.org/wiki/Mathilde_Panot"
-    },
-    {
-     "articulo": "En fanfare",
+     "articulo": "Aston Villa Football Club",
      "proyecto": "fr.wikipedia",
      "vistas": 10900,
-     "url": "https://fr.wikipedia.org/wiki/En_fanfare"
+     "url": "https://fr.wikipedia.org/wiki/Aston_Villa_Football_Club"
     },
     {
-     "articulo": "ABBA",
+     "articulo": "Michel Rocard",
      "proyecto": "fr.wikipedia",
-     "vistas": 10800,
-     "url": "https://fr.wikipedia.org/wiki/ABBA"
+     "vistas": 10200,
+     "url": "https://fr.wikipedia.org/wiki/Michel_Rocard"
     },
     {
-     "articulo": "Claire Tabouret",
+     "articulo": "Le Quai des brumes (film)",
      "proyecto": "fr.wikipedia",
-     "vistas": 10400,
-     "url": "https://fr.wikipedia.org/wiki/Claire_Tabouret"
-    },
-    {
-     "articulo": "Pierre Lottin",
-     "proyecto": "fr.wikipedia",
-     "vistas": 10400,
-     "url": "https://fr.wikipedia.org/wiki/Pierre_Lottin"
-    },
-    {
-     "articulo": "Marlyne Barrett",
-     "proyecto": "fr.wikipedia",
-     "vistas": 10300,
-     "url": "https://fr.wikipedia.org/wiki/Marlyne_Barrett"
-    },
-    {
-     "articulo": "Éric Zemmour",
-     "proyecto": "fr.wikipedia",
-     "vistas": 9600,
-     "url": "https://fr.wikipedia.org/wiki/%C3%89ric_Zemmour"
-    },
-    {
-     "articulo": "Alexandre Dumas",
-     "proyecto": "fr.wikipedia",
-     "vistas": 9600,
-     "url": "https://fr.wikipedia.org/wiki/Alexandre_Dumas"
+     "vistas": 9700,
+     "url": "https://fr.wikipedia.org/wiki/Le_Quai_des_brumes_%28film%29"
     },
     {
      "articulo": "Soudan du Sud",
@@ -1446,571 +1278,643 @@
      "url": "https://fr.wikipedia.org/wiki/Soudan_du_Sud"
     },
     {
-     "articulo": "Léa Seydoux",
+     "articulo": "Les Cadeaux",
      "proyecto": "fr.wikipedia",
-     "vistas": 9200,
-     "url": "https://fr.wikipedia.org/wiki/L%C3%A9a_Seydoux"
+     "vistas": 9000,
+     "url": "https://fr.wikipedia.org/wiki/Les_Cadeaux"
     },
     {
-     "articulo": "Mathieu Kassovitz",
+     "articulo": "Éric Zemmour",
      "proyecto": "fr.wikipedia",
      "vistas": 8800,
-     "url": "https://fr.wikipedia.org/wiki/Mathieu_Kassovitz"
+     "url": "https://fr.wikipedia.org/wiki/%C3%89ric_Zemmour"
+    },
+    {
+     "articulo": "Thomas Brodie-Sangster",
+     "proyecto": "fr.wikipedia",
+     "vistas": 8800,
+     "url": "https://fr.wikipedia.org/wiki/Thomas_Brodie-Sangster"
+    },
+    {
+     "articulo": "Le Choix des armes",
+     "proyecto": "fr.wikipedia",
+     "vistas": 8700,
+     "url": "https://fr.wikipedia.org/wiki/Le_Choix_des_armes"
+    },
+    {
+     "articulo": "Raphaël Glucksmann",
+     "proyecto": "fr.wikipedia",
+     "vistas": 8600,
+     "url": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Glucksmann"
+    },
+    {
+     "articulo": "Alex Vizorek",
+     "proyecto": "fr.wikipedia",
+     "vistas": 8400,
+     "url": "https://fr.wikipedia.org/wiki/Alex_Vizorek"
+    },
+    {
+     "articulo": "Tahar Rahim",
+     "proyecto": "fr.wikipedia",
+     "vistas": 8300,
+     "url": "https://fr.wikipedia.org/wiki/Tahar_Rahim"
+    },
+    {
+     "articulo": "Primitive accumulation",
+     "proyecto": "en.wikipedia",
+     "vistas": 8200,
+     "url": "https://en.wikipedia.org/wiki/Primitive_accumulation"
+    },
+    {
+     "articulo": "Élisabeth Badinter",
+     "proyecto": "fr.wikipedia",
+     "vistas": 7700,
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lisabeth_Badinter"
+    },
+    {
+     "articulo": "Mathilde Panot",
+     "proyecto": "fr.wikipedia",
+     "vistas": 7400,
+     "url": "https://fr.wikipedia.org/wiki/Mathilde_Panot"
+    },
+    {
+     "articulo": "Saxe-Anhalt",
+     "proyecto": "fr.wikipedia",
+     "vistas": 7200,
+     "url": "https://fr.wikipedia.org/wiki/Saxe-Anhalt"
+    },
+    {
+     "articulo": "Nouvelle Énergie",
+     "proyecto": "fr.wikipedia",
+     "vistas": 7100,
+     "url": "https://fr.wikipedia.org/wiki/Nouvelle_%C3%89nergie"
+    },
+    {
+     "articulo": "Keira Knightley",
+     "proyecto": "fr.wikipedia",
+     "vistas": 7100,
+     "url": "https://fr.wikipedia.org/wiki/Keira_Knightley"
+    },
+    {
+     "articulo": "Jean-Luc Mélenchon",
+     "proyecto": "fr.wikipedia",
+     "vistas": 6900,
+     "url": "https://fr.wikipedia.org/wiki/Jean-Luc_M%C3%A9lenchon"
     }
    ]
   },
   "IT": {
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "articulos": [
     {
-     "articulo": "Maria Callas",
+     "articulo": "Frank Miller",
      "proyecto": "it.wikipedia",
-     "vistas": 70000,
-     "url": "https://it.wikipedia.org/wiki/Maria_Callas"
+     "vistas": 29700,
+     "url": "https://it.wikipedia.org/wiki/Frank_Miller"
     },
     {
-     "articulo": "Otello",
+     "articulo": "Nicolò Tresoldi",
      "proyecto": "it.wikipedia",
-     "vistas": 41900,
-     "url": "https://it.wikipedia.org/wiki/Otello"
+     "vistas": 27800,
+     "url": "https://it.wikipedia.org/wiki/Nicol%C3%B2_Tresoldi"
     },
     {
-     "articulo": "Otello (Verdi)",
+     "articulo": "Immacolata Concezione",
      "proyecto": "it.wikipedia",
-     "vistas": 38800,
-     "url": "https://it.wikipedia.org/wiki/Otello_%28Verdi%29"
+     "vistas": 21400,
+     "url": "https://it.wikipedia.org/wiki/Immacolata_Concezione"
+    },
+    {
+     "articulo": "Festa dell'Immacolata Concezione",
+     "proyecto": "it.wikipedia",
+     "vistas": 18500,
+     "url": "https://it.wikipedia.org/wiki/Festa_dell%27Immacolata_Concezione"
     },
     {
      "articulo": "Romano Floriani Mussolini",
      "proyecto": "it.wikipedia",
-     "vistas": 32700,
+     "vistas": 18400,
      "url": "https://it.wikipedia.org/wiki/Romano_Floriani_Mussolini"
     },
     {
      "articulo": "Franco Freda",
      "proyecto": "it.wikipedia",
-     "vistas": 32600,
+     "vistas": 16300,
      "url": "https://it.wikipedia.org/wiki/Franco_Freda"
     },
     {
-     "articulo": "Miguel Bosé",
+     "articulo": "Lino Guanciale",
      "proyecto": "it.wikipedia",
-     "vistas": 25200,
-     "url": "https://it.wikipedia.org/wiki/Miguel_Bos%C3%A9"
+     "vistas": 14400,
+     "url": "https://it.wikipedia.org/wiki/Lino_Guanciale"
+    },
+    {
+     "articulo": "Macaulay Culkin",
+     "proyecto": "it.wikipedia",
+     "vistas": 13200,
+     "url": "https://it.wikipedia.org/wiki/Macaulay_Culkin"
+    },
+    {
+     "articulo": "Maria Callas",
+     "proyecto": "it.wikipedia",
+     "vistas": 12900,
+     "url": "https://it.wikipedia.org/wiki/Maria_Callas"
+    },
+    {
+     "articulo": "L'arminuta (film)",
+     "proyecto": "it.wikipedia",
+     "vistas": 12900,
+     "url": "https://it.wikipedia.org/wiki/L%27arminuta_%28film%29"
+    },
+    {
+     "articulo": "Alberto Matano",
+     "proyecto": "it.wikipedia",
+     "vistas": 12200,
+     "url": "https://it.wikipedia.org/wiki/Alberto_Matano"
     },
     {
      "articulo": "Andrea Adorante",
      "proyecto": "it.wikipedia",
-     "vistas": 19100,
+     "vistas": 11900,
      "url": "https://it.wikipedia.org/wiki/Andrea_Adorante"
     },
     {
-     "articulo": "Maria (film 2024 Larraín)",
+     "articulo": "Una finestra vista lago (serie televisiva)",
      "proyecto": "it.wikipedia",
-     "vistas": 16900,
-     "url": "https://it.wikipedia.org/wiki/Maria_%28film_2024_Larra%C3%ADn%29"
+     "vistas": 11300,
+     "url": "https://it.wikipedia.org/wiki/Una_finestra_vista_lago_%28serie_televisiva%29"
     },
     {
-     "articulo": "Benito Panini",
+     "articulo": "Mamma, ho riperso l'aereo - Mi sono smarrito a New York",
      "proyecto": "it.wikipedia",
-     "vistas": 16100,
-     "url": "https://it.wikipedia.org/wiki/Benito_Panini"
-    },
-    {
-     "articulo": "Atreju (manifestazione)",
-     "proyecto": "it.wikipedia",
-     "vistas": 15700,
-     "url": "https://it.wikipedia.org/wiki/Atreju_%28manifestazione%29"
-    },
-    {
-     "articulo": "Isola di Natale",
-     "proyecto": "it.wikipedia",
-     "vistas": 14100,
-     "url": "https://it.wikipedia.org/wiki/Isola_di_Natale"
-    },
-    {
-     "articulo": "Panini (azienda)",
-     "proyecto": "it.wikipedia",
-     "vistas": 12600,
-     "url": "https://it.wikipedia.org/wiki/Panini_%28azienda%29"
-    },
-    {
-     "articulo": "Luigi Chiatti",
-     "proyecto": "it.wikipedia",
-     "vistas": 12400,
-     "url": "https://it.wikipedia.org/wiki/Luigi_Chiatti"
-    },
-    {
-     "articulo": "Aristotele Onassis",
-     "proyecto": "it.wikipedia",
-     "vistas": 11600,
-     "url": "https://it.wikipedia.org/wiki/Aristotele_Onassis"
-    },
-    {
-     "articulo": "Giuseppe Panini",
-     "proyecto": "it.wikipedia",
-     "vistas": 11400,
-     "url": "https://it.wikipedia.org/wiki/Giuseppe_Panini"
-    },
-    {
-     "articulo": "Silvia Toffanin",
-     "proyecto": "it.wikipedia",
-     "vistas": 10300,
-     "url": "https://it.wikipedia.org/wiki/Silvia_Toffanin"
-    },
-    {
-     "articulo": "Ok, il prezzo è giusto!",
-     "proyecto": "it.wikipedia",
-     "vistas": 10000,
-     "url": "https://it.wikipedia.org/wiki/Ok%2C_il_prezzo_%C3%A8_giusto%21"
-    },
-    {
-     "articulo": "Alfonso Colucci",
-     "proyecto": "it.wikipedia",
-     "vistas": 9500,
-     "url": "https://it.wikipedia.org/wiki/Alfonso_Colucci"
-    },
-    {
-     "articulo": "Laura Chiatti",
-     "proyecto": "it.wikipedia",
-     "vistas": 9000,
-     "url": "https://it.wikipedia.org/wiki/Laura_Chiatti"
-    },
-    {
-     "articulo": "Brian Jagde",
-     "proyecto": "it.wikipedia",
-     "vistas": 8700,
-     "url": "https://it.wikipedia.org/wiki/Brian_Jagde"
-    },
-    {
-     "articulo": "Marco Bocci",
-     "proyecto": "it.wikipedia",
-     "vistas": 8500,
-     "url": "https://it.wikipedia.org/wiki/Marco_Bocci"
-    },
-    {
-     "articulo": "Claudio Baglioni",
-     "proyecto": "it.wikipedia",
-     "vistas": 8500,
-     "url": "https://it.wikipedia.org/wiki/Claudio_Baglioni"
-    },
-    {
-     "articulo": "Krampus",
-     "proyecto": "it.wikipedia",
-     "vistas": 8400,
-     "url": "https://it.wikipedia.org/wiki/Krampus"
+     "vistas": 10600,
+     "url": "https://it.wikipedia.org/wiki/Mamma%2C_ho_riperso_l%27aereo_-_Mi_sono_smarrito_a_New_York"
     },
     {
      "articulo": "Succederà questa notte",
      "proyecto": "it.wikipedia",
-     "vistas": 8300,
+     "vistas": 8900,
      "url": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     },
     {
-     "articulo": "La famiglia Panini - L'avventura delle figurine",
+     "articulo": "Elisabetta Gregoraci",
      "proyecto": "it.wikipedia",
-     "vistas": 8200,
-     "url": "https://it.wikipedia.org/wiki/La_famiglia_Panini_-_L%27avventura_delle_figurine"
+     "vistas": 8000,
+     "url": "https://it.wikipedia.org/wiki/Elisabetta_Gregoraci"
     },
     {
-     "articulo": "Gattaca - La porta dell'universo",
+     "articulo": "The Vanishing - Scomparsa",
      "proyecto": "it.wikipedia",
-     "vistas": 7900,
-     "url": "https://it.wikipedia.org/wiki/Gattaca_-_La_porta_dell%27universo"
+     "vistas": 7700,
+     "url": "https://it.wikipedia.org/wiki/The_Vanishing_-_Scomparsa"
     },
     {
-     "articulo": "Alessandra Mussolini",
+     "articulo": "Emanuele Tresoldi",
      "proyecto": "it.wikipedia",
-     "vistas": 7800,
-     "url": "https://it.wikipedia.org/wiki/Alessandra_Mussolini"
+     "vistas": 7500,
+     "url": "https://it.wikipedia.org/wiki/Emanuele_Tresoldi"
     },
     {
-     "articulo": "Amadeus (conduttore televisivo)",
+     "articulo": "David Lisnard",
      "proyecto": "it.wikipedia",
-     "vistas": 7800,
-     "url": "https://it.wikipedia.org/wiki/Amadeus_%28conduttore_televisivo%29"
+     "vistas": 7300,
+     "url": "https://it.wikipedia.org/wiki/David_Lisnard"
     },
     {
-     "articulo": "Eleonora Buratto",
+     "articulo": "Rai",
      "proyecto": "it.wikipedia",
-     "vistas": 7800,
-     "url": "https://it.wikipedia.org/wiki/Eleonora_Buratto"
+     "vistas": 7200,
+     "url": "https://it.wikipedia.org/wiki/Rai"
     },
     {
-     "articulo": "Giovanni Floris",
+     "articulo": "Paulo Fonseca",
      "proyecto": "it.wikipedia",
-     "vistas": 7600,
-     "url": "https://it.wikipedia.org/wiki/Giovanni_Floris"
+     "vistas": 7100,
+     "url": "https://it.wikipedia.org/wiki/Paulo_Fonseca"
+    },
+    {
+     "articulo": "Mamma, ho perso l'aereo",
+     "proyecto": "it.wikipedia",
+     "vistas": 7000,
+     "url": "https://it.wikipedia.org/wiki/Mamma%2C_ho_perso_l%27aereo"
+    },
+    {
+     "articulo": "Episodi di Viola come il mare (terza stagione)",
+     "proyecto": "it.wikipedia",
+     "vistas": 6900,
+     "url": "https://it.wikipedia.org/wiki/Episodi_di_Viola_come_il_mare_%28terza_stagione%29"
+    },
+    {
+     "articulo": "Atreju (manifestazione)",
+     "proyecto": "it.wikipedia",
+     "vistas": 6800,
+     "url": "https://it.wikipedia.org/wiki/Atreju_%28manifestazione%29"
+    },
+    {
+     "articulo": "Benito Panini",
+     "proyecto": "it.wikipedia",
+     "vistas": 6800,
+     "url": "https://it.wikipedia.org/wiki/Benito_Panini"
+    },
+    {
+     "articulo": "Otello (Verdi)",
+     "proyecto": "it.wikipedia",
+     "vistas": 6600,
+     "url": "https://it.wikipedia.org/wiki/Otello_%28Verdi%29"
+    },
+    {
+     "articulo": "Francesca Fagnani",
+     "proyecto": "it.wikipedia",
+     "vistas": 6600,
+     "url": "https://it.wikipedia.org/wiki/Francesca_Fagnani"
+    },
+    {
+     "articulo": "Enrico Mentana",
+     "proyecto": "it.wikipedia",
+     "vistas": 6400,
+     "url": "https://it.wikipedia.org/wiki/Enrico_Mentana"
+    },
+    {
+     "articulo": "Catherine O'Hara",
+     "proyecto": "it.wikipedia",
+     "vistas": 6300,
+     "url": "https://it.wikipedia.org/wiki/Catherine_O%27Hara"
+    },
+    {
+     "articulo": "Panini (azienda)",
+     "proyecto": "it.wikipedia",
+     "vistas": 6200,
+     "url": "https://it.wikipedia.org/wiki/Panini_%28azienda%29"
     }
    ]
   },
   "DE": {
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "articulos": [
     {
-     "articulo": "Tamara Zieschang",
+     "articulo": "Ulrich Siegmund",
      "proyecto": "de.wikipedia",
-     "vistas": 43500,
-     "url": "https://de.wikipedia.org/wiki/Tamara_Zieschang"
+     "vistas": 283800,
+     "url": "https://de.wikipedia.org/wiki/Ulrich_Siegmund"
     },
     {
-     "articulo": "Nina Chuba",
+     "articulo": "Cornelia Froboess",
      "proyecto": "de.wikipedia",
-     "vistas": 38700,
-     "url": "https://de.wikipedia.org/wiki/Nina_Chuba"
+     "vistas": 181100,
+     "url": "https://de.wikipedia.org/wiki/Cornelia_Froboess"
+    },
+    {
+     "articulo": "Mike Mohring",
+     "proyecto": "de.wikipedia",
+     "vistas": 172500,
+     "url": "https://de.wikipedia.org/wiki/Mike_Mohring"
+    },
+    {
+     "articulo": "Sachsen-Anhalt",
+     "proyecto": "de.wikipedia",
+     "vistas": 104900,
+     "url": "https://de.wikipedia.org/wiki/Sachsen-Anhalt"
+    },
+    {
+     "articulo": "Kabinett Siegmund",
+     "proyecto": "de.wikipedia",
+     "vistas": 102200,
+     "url": "https://de.wikipedia.org/wiki/Kabinett_Siegmund"
+    },
+    {
+     "articulo": "Peter Kurth (Politiker)",
+     "proyecto": "de.wikipedia",
+     "vistas": 54000,
+     "url": "https://de.wikipedia.org/wiki/Peter_Kurth_%28Politiker%29"
+    },
+    {
+     "articulo": "Martin Reichardt (Politiker)",
+     "proyecto": "de.wikipedia",
+     "vistas": 43800,
+     "url": "https://de.wikipedia.org/wiki/Martin_Reichardt_%28Politiker%29"
+    },
+    {
+     "articulo": "Sebastian Krumbiegel",
+     "proyecto": "de.wikipedia",
+     "vistas": 41200,
+     "url": "https://de.wikipedia.org/wiki/Sebastian_Krumbiegel"
+    },
+    {
+     "articulo": "Michael Beleites",
+     "proyecto": "de.wikipedia",
+     "vistas": 40700,
+     "url": "https://de.wikipedia.org/wiki/Michael_Beleites"
+    },
+    {
+     "articulo": "Sophie-Marie Schulz",
+     "proyecto": "de.wikipedia",
+     "vistas": 34000,
+     "url": "https://de.wikipedia.org/wiki/Sophie-Marie_Schulz"
+    },
+    {
+     "articulo": "Tobias Rausch (Politiker)",
+     "proyecto": "de.wikipedia",
+     "vistas": 33500,
+     "url": "https://de.wikipedia.org/wiki/Tobias_Rausch_%28Politiker%29"
     },
     {
      "articulo": "Liste der größten Auslegerbrücken",
      "proyecto": "de.wikipedia",
-     "vistas": 32000,
+     "vistas": 31900,
      "url": "https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Auslegerbr%C3%BCcken"
     },
     {
-     "articulo": "Ein Ticket zur Bescherung",
+     "articulo": "Landtagswahl in Sachsen-Anhalt 2026",
      "proyecto": "de.wikipedia",
-     "vistas": 30700,
-     "url": "https://de.wikipedia.org/wiki/Ein_Ticket_zur_Bescherung"
+     "vistas": 31700,
+     "url": "https://de.wikipedia.org/wiki/Landtagswahl_in_Sachsen-Anhalt_2026"
+    },
+    {
+     "articulo": "Landtag von Sachsen-Anhalt",
+     "proyecto": "de.wikipedia",
+     "vistas": 31600,
+     "url": "https://de.wikipedia.org/wiki/Landtag_von_Sachsen-Anhalt"
+    },
+    {
+     "articulo": "Tamara Zieschang",
+     "proyecto": "de.wikipedia",
+     "vistas": 27100,
+     "url": "https://de.wikipedia.org/wiki/Tamara_Zieschang"
+    },
+    {
+     "articulo": "Matthias Büttner (Politiker, 1983)",
+     "proyecto": "de.wikipedia",
+     "vistas": 26600,
+     "url": "https://de.wikipedia.org/wiki/Matthias_B%C3%BCttner_%28Politiker%2C_1983%29"
+    },
+    {
+     "articulo": "Michel Friedman",
+     "proyecto": "de.wikipedia",
+     "vistas": 25900,
+     "url": "https://de.wikipedia.org/wiki/Michel_Friedman"
+    },
+    {
+     "articulo": "Hellmuth Matiasek",
+     "proyecto": "de.wikipedia",
+     "vistas": 24000,
+     "url": "https://de.wikipedia.org/wiki/Hellmuth_Matiasek"
+    },
+    {
+     "articulo": "Laurens Nothdurft",
+     "proyecto": "de.wikipedia",
+     "vistas": 23500,
+     "url": "https://de.wikipedia.org/wiki/Laurens_Nothdurft"
+    },
+    {
+     "articulo": "Bea Fiedler",
+     "proyecto": "de.wikipedia",
+     "vistas": 21800,
+     "url": "https://de.wikipedia.org/wiki/Bea_Fiedler"
+    },
+    {
+     "articulo": "Bennet Brämer",
+     "proyecto": "de.wikipedia",
+     "vistas": 21600,
+     "url": "https://de.wikipedia.org/wiki/Bennet_Br%C3%A4mer"
+    },
+    {
+     "articulo": "Gordon Köhler",
+     "proyecto": "de.wikipedia",
+     "vistas": 21300,
+     "url": "https://de.wikipedia.org/wiki/Gordon_K%C3%B6hler"
+    },
+    {
+     "articulo": "Tangermünde",
+     "proyecto": "de.wikipedia",
+     "vistas": 20600,
+     "url": "https://de.wikipedia.org/wiki/Tangerm%C3%BCnde"
+    },
+    {
+     "articulo": "Ministerpräsident des Landes Sachsen-Anhalt",
+     "proyecto": "de.wikipedia",
+     "vistas": 18900,
+     "url": "https://de.wikipedia.org/wiki/Ministerpr%C3%A4sident_des_Landes_Sachsen-Anhalt"
+    },
+    {
+     "articulo": "Matthias Büttner (Politiker, 1990)",
+     "proyecto": "de.wikipedia",
+     "vistas": 17900,
+     "url": "https://de.wikipedia.org/wiki/Matthias_B%C3%BCttner_%28Politiker%2C_1990%29"
+    },
+    {
+     "articulo": "Eva von Angern",
+     "proyecto": "de.wikipedia",
+     "vistas": 17800,
+     "url": "https://de.wikipedia.org/wiki/Eva_von_Angern"
+    },
+    {
+     "articulo": "Nina Chuba",
+     "proyecto": "de.wikipedia",
+     "vistas": 16600,
+     "url": "https://de.wikipedia.org/wiki/Nina_Chuba"
+    },
+    {
+     "articulo": "Die Prinzen",
+     "proyecto": "de.wikipedia",
+     "vistas": 16300,
+     "url": "https://de.wikipedia.org/wiki/Die_Prinzen"
     },
     {
      "articulo": "Francis Heaulme",
      "proyecto": "de.wikipedia",
-     "vistas": 23100,
+     "vistas": 15200,
      "url": "https://de.wikipedia.org/wiki/Francis_Heaulme"
     },
     {
-     "articulo": "Ulrich Siegmund",
+     "articulo": "Sven Schulze (Politiker, 1979)",
      "proyecto": "de.wikipedia",
-     "vistas": 21700,
-     "url": "https://de.wikipedia.org/wiki/Ulrich_Siegmund"
-    },
-    {
-     "articulo": "Wahl der Waffen",
-     "proyecto": "de.wikipedia",
-     "vistas": 18500,
-     "url": "https://de.wikipedia.org/wiki/Wahl_der_Waffen"
-    },
-    {
-     "articulo": "Hans Kammerlander",
-     "proyecto": "de.wikipedia",
-     "vistas": 18300,
-     "url": "https://de.wikipedia.org/wiki/Hans_Kammerlander"
-    },
-    {
-     "articulo": "Bill Kaulitz",
-     "proyecto": "de.wikipedia",
-     "vistas": 17600,
-     "url": "https://de.wikipedia.org/wiki/Bill_Kaulitz"
-    },
-    {
-     "articulo": "Tom Kaulitz",
-     "proyecto": "de.wikipedia",
-     "vistas": 16100,
-     "url": "https://de.wikipedia.org/wiki/Tom_Kaulitz"
-    },
-    {
-     "articulo": "Vicky Leandros",
-     "proyecto": "de.wikipedia",
-     "vistas": 16000,
-     "url": "https://de.wikipedia.org/wiki/Vicky_Leandros"
-    },
-    {
-     "articulo": "764 (Netzwerk)",
-     "proyecto": "de.wikipedia",
-     "vistas": 15400,
-     "url": "https://de.wikipedia.org/wiki/764_%28Netzwerk%29"
-    },
-    {
-     "articulo": "Wetten, dass..?",
-     "proyecto": "de.wikipedia",
-     "vistas": 14900,
-     "url": "https://de.wikipedia.org/wiki/Wetten%2C_dass..%3F"
-    },
-    {
-     "articulo": "Nidal Hasan",
-     "proyecto": "de.wikipedia",
-     "vistas": 14500,
-     "url": "https://de.wikipedia.org/wiki/Nidal_Hasan"
-    },
-    {
-     "articulo": "Tim Oliver Schultz",
-     "proyecto": "de.wikipedia",
-     "vistas": 13900,
-     "url": "https://de.wikipedia.org/wiki/Tim_Oliver_Schultz"
-    },
-    {
-     "articulo": "Jasmin Wagner",
-     "proyecto": "de.wikipedia",
-     "vistas": 13700,
-     "url": "https://de.wikipedia.org/wiki/Jasmin_Wagner"
-    },
-    {
-     "articulo": "Der Duft von wildem Thymian",
-     "proyecto": "de.wikipedia",
-     "vistas": 13200,
-     "url": "https://de.wikipedia.org/wiki/Der_Duft_von_wildem_Thymian"
-    },
-    {
-     "articulo": "Nekrolog 2026",
-     "proyecto": "de.wikipedia",
-     "vistas": 12900,
-     "url": "https://de.wikipedia.org/wiki/Nekrolog_2026"
-    },
-    {
-     "articulo": "Sepp Müller (Politiker)",
-     "proyecto": "de.wikipedia",
-     "vistas": 12600,
-     "url": "https://de.wikipedia.org/wiki/Sepp_M%C3%BCller_%28Politiker%29"
-    },
-    {
-     "articulo": "Martin Vincentz",
-     "proyecto": "de.wikipedia",
-     "vistas": 12600,
-     "url": "https://de.wikipedia.org/wiki/Martin_Vincentz"
-    },
-    {
-     "articulo": "Neske Davids",
-     "proyecto": "de.wikipedia",
-     "vistas": 12500,
-     "url": "https://de.wikipedia.org/wiki/Neske_Davids"
-    },
-    {
-     "articulo": "Friedrich von Thun",
-     "proyecto": "de.wikipedia",
-     "vistas": 12400,
-     "url": "https://de.wikipedia.org/wiki/Friedrich_von_Thun"
-    },
-    {
-     "articulo": "Etowah County",
-     "proyecto": "de.wikipedia",
-     "vistas": 12300,
-     "url": "https://de.wikipedia.org/wiki/Etowah_County"
-    },
-    {
-     "articulo": "Quincunx (Muster)",
-     "proyecto": "de.wikipedia",
-     "vistas": 12200,
-     "url": "https://de.wikipedia.org/wiki/Quincunx_%28Muster%29"
-    },
-    {
-     "articulo": "7. Dezember",
-     "proyecto": "de.wikipedia",
-     "vistas": 11900,
-     "url": "https://de.wikipedia.org/wiki/7._Dezember"
-    },
-    {
-     "articulo": "John Lucas Dittrich",
-     "proyecto": "de.wikipedia",
-     "vistas": 11400,
-     "url": "https://de.wikipedia.org/wiki/John_Lucas_Dittrich"
-    },
-    {
-     "articulo": "Ralph Siegel",
-     "proyecto": "de.wikipedia",
-     "vistas": 10900,
-     "url": "https://de.wikipedia.org/wiki/Ralph_Siegel"
-    },
-    {
-     "articulo": "You Can See Everything",
-     "proyecto": "de.wikipedia",
-     "vistas": 10200,
-     "url": "https://de.wikipedia.org/wiki/You_Can_See_Everything"
-    },
-    {
-     "articulo": "Tokio Hotel",
-     "proyecto": "de.wikipedia",
-     "vistas": 9700,
-     "url": "https://de.wikipedia.org/wiki/Tokio_Hotel"
-    },
-    {
-     "articulo": "Hauptseite",
-     "proyecto": "de.wikipedia",
-     "vistas": 9500,
-     "url": "https://de.wikipedia.org/wiki/Hauptseite"
+     "vistas": 15200,
+     "url": "https://de.wikipedia.org/wiki/Sven_Schulze_%28Politiker%2C_1979%29"
     }
    ]
   },
   "NL": {
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "articulos": [
     {
      "articulo": "Ontvoering van Toos van der Valk",
      "proyecto": "nl.wikipedia",
-     "vistas": 21800,
+     "vistas": 17000,
      "url": "https://nl.wikipedia.org/wiki/Ontvoering_van_Toos_van_der_Valk"
+    },
+    {
+     "articulo": "Saksen-Anhalt",
+     "proyecto": "nl.wikipedia",
+     "vistas": 7000,
+     "url": "https://nl.wikipedia.org/wiki/Saksen-Anhalt"
     },
     {
      "articulo": "Mona Keijzer",
      "proyecto": "nl.wikipedia",
-     "vistas": 10300,
+     "vistas": 5900,
      "url": "https://nl.wikipedia.org/wiki/Mona_Keijzer"
-    },
-    {
-     "articulo": "Gerrit van der Valk",
-     "proyecto": "nl.wikipedia",
-     "vistas": 6800,
-     "url": "https://nl.wikipedia.org/wiki/Gerrit_van_der_Valk"
-    },
-    {
-     "articulo": "Kevin Godley",
-     "proyecto": "nl.wikipedia",
-     "vistas": 6600,
-     "url": "https://nl.wikipedia.org/wiki/Kevin_Godley"
-    },
-    {
-     "articulo": "Joep van den Nieuwenhuijzen",
-     "proyecto": "nl.wikipedia",
-     "vistas": 6500,
-     "url": "https://nl.wikipedia.org/wiki/Joep_van_den_Nieuwenhuijzen"
-    },
-    {
-     "articulo": "Jeroen Kramer",
-     "proyecto": "nl.wikipedia",
-     "vistas": 6400,
-     "url": "https://nl.wikipedia.org/wiki/Jeroen_Kramer"
     },
     {
      "articulo": "Заглавная страница",
      "proyecto": "ru.wikipedia",
-     "vistas": 5700,
+     "vistas": 5600,
      "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0"
-    },
-    {
-     "articulo": "Lieke Marsman",
-     "proyecto": "nl.wikipedia",
-     "vistas": 5200,
-     "url": "https://nl.wikipedia.org/wiki/Lieke_Marsman"
-    },
-    {
-     "articulo": "Vooruit Conservatief Vrij Nederland",
-     "proyecto": "nl.wikipedia",
-     "vistas": 3700,
-     "url": "https://nl.wikipedia.org/wiki/Vooruit_Conservatief_Vrij_Nederland"
-    },
-    {
-     "articulo": "10cc",
-     "proyecto": "nl.wikipedia",
-     "vistas": 3700,
-     "url": "https://nl.wikipedia.org/wiki/10cc"
     },
     {
      "articulo": "N221/222次列车",
      "proyecto": "zh.wikipedia",
-     "vistas": 3600,
+     "vistas": 5400,
      "url": "https://zh.wikipedia.org/wiki/N221/222%E6%AC%A1%E5%88%97%E8%BD%A6"
     },
     {
-     "articulo": "پرویز فلاحی‌پور",
-     "proyecto": "fa.wikipedia",
-     "vistas": 3400,
-     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D8%B1%D9%88%DB%8C%D8%B2_%D9%81%D9%84%D8%A7%D8%AD%DB%8C%E2%80%8C%D9%BE%D9%88%D8%B1"
-    },
-    {
-     "articulo": "Rens Kroes",
+     "articulo": "Viking FK",
      "proyecto": "nl.wikipedia",
-     "vistas": 3200,
-     "url": "https://nl.wikipedia.org/wiki/Rens_Kroes"
+     "vistas": 5400,
+     "url": "https://nl.wikipedia.org/wiki/Viking_FK"
     },
     {
-     "articulo": "Max Verstappen",
+     "articulo": "Gerrit van der Valk",
      "proyecto": "nl.wikipedia",
-     "vistas": 3100,
-     "url": "https://nl.wikipedia.org/wiki/Max_Verstappen"
+     "vistas": 5300,
+     "url": "https://nl.wikipedia.org/wiki/Gerrit_van_der_Valk"
     },
     {
-     "articulo": "Van der Valk (bedrijf)",
+     "articulo": "Joep van den Nieuwenhuijzen",
      "proyecto": "nl.wikipedia",
-     "vistas": 3000,
-     "url": "https://nl.wikipedia.org/wiki/Van_der_Valk_%28bedrijf%29"
-    },
-    {
-     "articulo": "Kevin Godley",
-     "proyecto": "en.wikipedia",
-     "vistas": 2900,
-     "url": "https://en.wikipedia.org/wiki/Kevin_Godley"
-    },
-    {
-     "articulo": "Kees Jansma",
-     "proyecto": "nl.wikipedia",
-     "vistas": 2600,
-     "url": "https://nl.wikipedia.org/wiki/Kees_Jansma"
-    },
-    {
-     "articulo": "Lijst van Formule 1 Grand Prix-winnaars",
-     "proyecto": "nl.wikipedia",
-     "vistas": 2600,
-     "url": "https://nl.wikipedia.org/wiki/Lijst_van_Formule_1_Grand_Prix-winnaars"
-    },
-    {
-     "articulo": "Leoni Jansen",
-     "proyecto": "nl.wikipedia",
-     "vistas": 2600,
-     "url": "https://nl.wikipedia.org/wiki/Leoni_Jansen"
-    },
-    {
-     "articulo": "Lol Creme",
-     "proyecto": "nl.wikipedia",
-     "vistas": 2500,
-     "url": "https://nl.wikipedia.org/wiki/Lol_Creme"
+     "vistas": 5100,
+     "url": "https://nl.wikipedia.org/wiki/Joep_van_den_Nieuwenhuijzen"
     },
     {
      "articulo": "PlentyOfFish",
      "proyecto": "zh.wikipedia",
-     "vistas": 2300,
+     "vistas": 4500,
      "url": "https://zh.wikipedia.org/wiki/PlentyOfFish"
     },
     {
-     "articulo": "Charlotte Labee",
+     "articulo": "Conny Froboess",
      "proyecto": "nl.wikipedia",
-     "vistas": 2300,
-     "url": "https://nl.wikipedia.org/wiki/Charlotte_Labee"
+     "vistas": 4400,
+     "url": "https://nl.wikipedia.org/wiki/Conny_Froboess"
     },
     {
-     "articulo": "Gadi Eisenkot",
+     "articulo": "Ulrich Siegmund",
+     "proyecto": "en.wikipedia",
+     "vistas": 4200,
+     "url": "https://en.wikipedia.org/wiki/Ulrich_Siegmund"
+    },
+    {
+     "articulo": "Thekla Reuten",
+     "proyecto": "nl.wikipedia",
+     "vistas": 3700,
+     "url": "https://nl.wikipedia.org/wiki/Thekla_Reuten"
+    },
+    {
+     "articulo": "Primitive accumulation",
+     "proyecto": "en.wikipedia",
+     "vistas": 3100,
+     "url": "https://en.wikipedia.org/wiki/Primitive_accumulation"
+    },
+    {
+     "articulo": "Waylon (zanger)",
+     "proyecto": "nl.wikipedia",
+     "vistas": 3000,
+     "url": "https://nl.wikipedia.org/wiki/Waylon_%28zanger%29"
+    },
+    {
+     "articulo": "Stavanger",
+     "proyecto": "nl.wikipedia",
+     "vistas": 2800,
+     "url": "https://nl.wikipedia.org/wiki/Stavanger"
+    },
+    {
+     "articulo": "Chantal Janzen",
+     "proyecto": "nl.wikipedia",
+     "vistas": 2700,
+     "url": "https://nl.wikipedia.org/wiki/Chantal_Janzen"
+    },
+    {
+     "articulo": "Vooruit Conservatief Vrij Nederland",
+     "proyecto": "nl.wikipedia",
+     "vistas": 2500,
+     "url": "https://nl.wikipedia.org/wiki/Vooruit_Conservatief_Vrij_Nederland"
+    },
+    {
+     "articulo": "Killing of Jacky Jie Cai Liang",
+     "proyecto": "en.wikipedia",
+     "vistas": 2400,
+     "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+    },
+    {
+     "articulo": "Van der Valk (bedrijf)",
      "proyecto": "nl.wikipedia",
      "vistas": 2300,
-     "url": "https://nl.wikipedia.org/wiki/Gadi_Eisenkot"
+     "url": "https://nl.wikipedia.org/wiki/Van_der_Valk_%28bedrijf%29"
+    },
+    {
+     "articulo": "Betika",
+     "proyecto": "en.wikipedia",
+     "vistas": 2300,
+     "url": "https://en.wikipedia.org/wiki/Betika"
+    },
+    {
+     "articulo": "Frank Miller",
+     "proyecto": "en.wikipedia",
+     "vistas": 2300,
+     "url": "https://en.wikipedia.org/wiki/Frank_Miller"
+    },
+    {
+     "articulo": "任志强批评党媒姓党事件",
+     "proyecto": "zh.wikipedia",
+     "vistas": 2200,
+     "url": "https://zh.wikipedia.org/wiki/%E4%BB%BB%E5%BF%97%E5%BC%BA%E6%89%B9%E8%AF%84%E5%85%9A%E5%AA%92%E5%A7%93%E5%85%9A%E4%BA%8B%E4%BB%B6"
+    },
+    {
+     "articulo": "Sachsen-Anhalt",
+     "proyecto": "de.wikipedia",
+     "vistas": 1800,
+     "url": "https://de.wikipedia.org/wiki/Sachsen-Anhalt"
+    },
+    {
+     "articulo": "魔星傳奇",
+     "proyecto": "zh.wikipedia",
+     "vistas": 1800,
+     "url": "https://zh.wikipedia.org/wiki/%E9%AD%94%E6%98%9F%E5%82%B3%E5%A5%87"
+    },
+    {
+     "articulo": "Jorinde van Klinken",
+     "proyecto": "nl.wikipedia",
+     "vistas": 1800,
+     "url": "https://nl.wikipedia.org/wiki/Jorinde_van_Klinken"
+    },
+    {
+     "articulo": "Jose Chameleone",
+     "proyecto": "en.wikipedia",
+     "vistas": 1500,
+     "url": "https://en.wikipedia.org/wiki/Jose_Chameleone"
+    },
+    {
+     "articulo": "Rens Kroes",
+     "proyecto": "nl.wikipedia",
+     "vistas": 1500,
+     "url": "https://nl.wikipedia.org/wiki/Rens_Kroes"
     },
     {
      "articulo": "MediaWiki",
      "proyecto": "mediawiki",
-     "vistas": 2300,
+     "vistas": 1500,
      "url": "https://mediawiki.org/wiki/MediaWiki"
     },
     {
-     "articulo": "Herman van Veen",
+     "articulo": "Stefan de Vries (journalist)",
      "proyecto": "nl.wikipedia",
-     "vistas": 2200,
-     "url": "https://nl.wikipedia.org/wiki/Herman_van_Veen"
+     "vistas": 1500,
+     "url": "https://nl.wikipedia.org/wiki/Stefan_de_Vries_%28journalist%29"
     },
     {
-     "articulo": "Maasvlakte",
+     "articulo": "Toos van der Valk",
      "proyecto": "nl.wikipedia",
-     "vistas": 2200,
-     "url": "https://nl.wikipedia.org/wiki/Maasvlakte"
-    },
-    {
-     "articulo": "Nordin Amrabat",
-     "proyecto": "nl.wikipedia",
-     "vistas": 2100,
-     "url": "https://nl.wikipedia.org/wiki/Nordin_Amrabat"
-    },
-    {
-     "articulo": "Nicolas van Poucke",
-     "proyecto": "nl.wikipedia",
-     "vistas": 2000,
-     "url": "https://nl.wikipedia.org/wiki/Nicolas_van_Poucke"
-    },
-    {
-     "articulo": "Rutger Bregman",
-     "proyecto": "nl.wikipedia",
-     "vistas": 1900,
-     "url": "https://nl.wikipedia.org/wiki/Rutger_Bregman"
-    },
-    {
-     "articulo": "Nidal Hasan",
-     "proyecto": "en.wikipedia",
-     "vistas": 1900,
-     "url": "https://en.wikipedia.org/wiki/Nidal_Hasan"
+     "vistas": 1500,
+     "url": "https://nl.wikipedia.org/wiki/Toos_van_der_Valk"
     }
    ]
   }
