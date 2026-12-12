@@ -1,6 +1,12 @@
 {
- "ultima_ejecucion": "2026-12-11T15:42:54Z",
- "duracion_seg": 504.7,
- "errores": 0,
- "muestra_errores": []
+ "ultima_ejecucion": "2026-12-12T09:54:17Z",
+ "duracion_seg": 535.4,
+ "errores": 1,
+ "muestra_errores": [
+  {
+   "url": "https://news.google.com/rss/search?q=%28Haustiere+OR+Hunde+OR+Katzen%29+when%3A1d&hl=de&gl=DE&ceid=DE%3Ade",
+   "error": "HTTP Error 429: Too Many Requests",
+   "hora": "2026-12-12T09:54:17Z"
+  }
+ ]
 }
