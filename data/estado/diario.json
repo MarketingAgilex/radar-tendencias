@@ -1,6 +1,57 @@
 {
- "ultima_ejecucion": "2026-12-12T03:20:51Z",
- "duracion_seg": 30.7,
- "errores": 0,
- "muestra_errores": []
+ "ultima_ejecucion": "2026-12-13T01:59:16Z",
+ "duracion_seg": 200.4,
+ "errores": 15,
+ "muestra_errores": [
+  {
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/CO/all-access/2026/12/12",
+   "error": "HTTP Error 404: Not Found",
+   "hora": "2026-12-13T01:59:16Z"
+  },
+  {
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/MX/all-access/2026/12/12",
+   "error": "HTTP Error 404: Not Found",
+   "hora": "2026-12-13T01:59:16Z"
+  },
+  {
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/EC/all-access/2026/12/12",
+   "error": "HTTP Error 404: Not Found",
+   "hora": "2026-12-13T01:59:16Z"
+  },
+  {
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/US/all-access/2026/12/12",
+   "error": "HTTP Error 404: Not Found",
+   "hora": "2026-12-13T01:59:16Z"
+  },
+  {
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/CA/all-access/2026/12/12",
+   "error": "HTTP Error 404: Not Found",
+   "hora": "2026-12-13T01:59:16Z"
+  },
+  {
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/PE/all-access/2026/12/12",
+   "error": "HTTP Error 404: Not Found",
+   "hora": "2026-12-13T01:59:16Z"
+  },
+  {
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/CL/all-access/2026/12/12",
+   "error": "HTTP Error 404: Not Found",
+   "hora": "2026-12-13T01:59:16Z"
+  },
+  {
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/AR/all-access/2026/12/12",
+   "error": "HTTP Error 404: Not Found",
+   "hora": "2026-12-13T01:59:16Z"
+  },
+  {
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/ES/all-access/2026/12/12",
+   "error": "HTTP Error 404: Not Found",
+   "hora": "2026-12-13T01:59:16Z"
+  },
+  {
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/PT/all-access/2026/12/12",
+   "error": "HTTP Error 404: Not Found",
+   "hora": "2026-12-13T01:59:16Z"
+  }
+ ]
 }
