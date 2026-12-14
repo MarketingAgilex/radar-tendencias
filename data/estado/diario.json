@@ -1,57 +1,57 @@
 {
- "ultima_ejecucion": "2026-12-13T01:59:16Z",
- "duracion_seg": 200.4,
+ "ultima_ejecucion": "2026-12-14T01:53:27Z",
+ "duracion_seg": 207.0,
  "errores": 15,
  "muestra_errores": [
   {
-   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/CO/all-access/2026/12/12",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/CO/all-access/2026/12/13",
    "error": "HTTP Error 404: Not Found",
-   "hora": "2026-12-13T01:59:16Z"
+   "hora": "2026-12-14T01:53:27Z"
   },
   {
-   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/MX/all-access/2026/12/12",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/MX/all-access/2026/12/13",
    "error": "HTTP Error 404: Not Found",
-   "hora": "2026-12-13T01:59:16Z"
+   "hora": "2026-12-14T01:53:27Z"
   },
   {
-   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/EC/all-access/2026/12/12",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/EC/all-access/2026/12/13",
    "error": "HTTP Error 404: Not Found",
-   "hora": "2026-12-13T01:59:16Z"
+   "hora": "2026-12-14T01:53:27Z"
   },
   {
-   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/US/all-access/2026/12/12",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/US/all-access/2026/12/13",
    "error": "HTTP Error 404: Not Found",
-   "hora": "2026-12-13T01:59:16Z"
+   "hora": "2026-12-14T01:53:27Z"
   },
   {
-   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/CA/all-access/2026/12/12",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/CA/all-access/2026/12/13",
    "error": "HTTP Error 404: Not Found",
-   "hora": "2026-12-13T01:59:16Z"
+   "hora": "2026-12-14T01:53:27Z"
   },
   {
-   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/PE/all-access/2026/12/12",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/PE/all-access/2026/12/13",
    "error": "HTTP Error 404: Not Found",
-   "hora": "2026-12-13T01:59:16Z"
+   "hora": "2026-12-14T01:53:27Z"
   },
   {
-   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/CL/all-access/2026/12/12",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/CL/all-access/2026/12/13",
    "error": "HTTP Error 404: Not Found",
-   "hora": "2026-12-13T01:59:16Z"
+   "hora": "2026-12-14T01:53:27Z"
   },
   {
-   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/AR/all-access/2026/12/12",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/AR/all-access/2026/12/13",
    "error": "HTTP Error 404: Not Found",
-   "hora": "2026-12-13T01:59:16Z"
+   "hora": "2026-12-14T01:53:27Z"
   },
   {
-   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/ES/all-access/2026/12/12",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/ES/all-access/2026/12/13",
    "error": "HTTP Error 404: Not Found",
-   "hora": "2026-12-13T01:59:16Z"
+   "hora": "2026-12-14T01:53:27Z"
   },
   {
-   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/PT/all-access/2026/12/12",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/PT/all-access/2026/12/13",
    "error": "HTTP Error 404: Not Found",
-   "hora": "2026-12-13T01:59:16Z"
+   "hora": "2026-12-14T01:53:27Z"
   }
  ]
 }
