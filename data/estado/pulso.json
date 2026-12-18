@@ -1,6 +1,17 @@
 {
- "ultima_ejecucion": "2026-12-17T22:42:39Z",
- "duracion_seg": 58.4,
- "errores": 0,
- "muestra_errores": []
+ "ultima_ejecucion": "2026-12-18T02:00:35Z",
+ "duracion_seg": 97.2,
+ "errores": 2,
+ "muestra_errores": [
+  {
+   "url": "https://news.google.com/rss/search?q=%22Miami%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+   "error": "HTTP Error 429: Too Many Requests",
+   "hora": "2026-12-18T02:00:35Z"
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22Los+Angeles%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
+   "error": "HTTP Error 429: Too Many Requests",
+   "hora": "2026-12-18T02:00:35Z"
+  }
+ ]
 }
