@@ -1,17 +1,6 @@
 {
- "ultima_ejecucion": "2026-12-18T22:24:16Z",
- "duracion_seg": 522.9,
- "errores": 2,
- "muestra_errores": [
-  {
-   "url": "https://news.google.com/rss/search?q=%28construction+OR+industrie%29+when%3A1d&hl=fr&gl=FR&ceid=FR%3Afr",
-   "error": "HTTP Error 429: Too Many Requests",
-   "hora": "2026-12-18T22:24:16Z"
-  },
-  {
-   "url": "https://news.google.com/rss/search?q=%28logistique+OR+exportations%29+when%3A1d&hl=fr&gl=FR&ceid=FR%3Afr",
-   "error": "HTTP Error 429: Too Many Requests",
-   "hora": "2026-12-18T22:24:16Z"
-  }
- ]
+ "ultima_ejecucion": "2026-12-19T05:41:07Z",
+ "duracion_seg": 477.0,
+ "errores": 0,
+ "muestra_errores": []
 }
