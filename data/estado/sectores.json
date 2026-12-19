@@ -1,6 +1,12 @@
 {
- "ultima_ejecucion": "2026-12-19T05:41:07Z",
- "duracion_seg": 477.0,
- "errores": 0,
- "muestra_errores": []
+ "ultima_ejecucion": "2026-12-19T12:43:01Z",
+ "duracion_seg": 493.1,
+ "errores": 1,
+ "muestra_errores": [
+  {
+   "url": "https://news.google.com/rss/search?q=%28fintech+OR+betalingen+OR+financi%C3%ABn%29+when%3A1d&hl=nl&gl=NL&ceid=NL%3Anl",
+   "error": "HTTP Error 429: Too Many Requests",
+   "hora": "2026-12-19T12:43:01Z"
+  }
+ ]
 }
