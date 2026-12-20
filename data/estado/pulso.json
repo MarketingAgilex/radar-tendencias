@@ -1,6 +1,12 @@
 {
- "ultima_ejecucion": "2026-12-20T14:14:09Z",
- "duracion_seg": 62.9,
- "errores": 0,
- "muestra_errores": []
+ "ultima_ejecucion": "2026-12-20T19:11:16Z",
+ "duracion_seg": 66.8,
+ "errores": 1,
+ "muestra_errores": [
+  {
+   "url": "https://news.google.com/rss/search?q=%28%22se+hizo+viral%22+OR+%22se+volvi%C3%B3+viral%22+OR+%22es+viral%22+OR+%22video+viral%22+OR+%22en+TikTok%22+OR+%22trend+de+TikTok%22+OR+%22tendencia+en+redes%22",
+   "error": "HTTP Error 429: Too Many Requests",
+   "hora": "2026-12-20T19:11:16Z"
+  }
+ ]
 }
