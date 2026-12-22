@@ -1,6 +1,12 @@
 {
- "ultima_ejecucion": "2026-12-22T14:33:34Z",
- "duracion_seg": 516.5,
- "errores": 0,
- "muestra_errores": []
+ "ultima_ejecucion": "2026-12-22T23:30:28Z",
+ "duracion_seg": 517.1,
+ "errores": 1,
+ "muestra_errores": [
+  {
+   "url": "https://news.google.com/rss/search?q=%28suplementos+OR+vitaminas+OR+prote%C3%ADna%29+when%3A1d&hl=es-419&gl=CO&ceid=CO%3Aes-419",
+   "error": "HTTP Error 429: Too Many Requests",
+   "hora": "2026-12-22T23:30:28Z"
+  }
+ ]
 }
