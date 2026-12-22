@@ -1,12 +1,12 @@
 {
- "ultima_ejecucion": "2026-12-22T11:15:06Z",
- "duracion_seg": 65.5,
+ "ultima_ejecucion": "2026-12-22T19:00:49Z",
+ "duracion_seg": 86.5,
  "errores": 1,
  "muestra_errores": [
   {
-   "url": "https://news.google.com/rss/search?q=%28bestseller+OR+uitverkocht+OR+%22Black+Friday%22+OR+kerstcadeaus+OR+consumenten%29+when%3A1d&hl=nl&gl=NL&ceid=NL%3Anl",
+   "url": "https://news.google.com/rss/search?q=%28%22Cuenca+Ecuador%22+when%3A1d%29+Ecuador&hl=es-419&gl=EC&ceid=EC%3Aes-419",
    "error": "HTTP Error 429: Too Many Requests",
-   "hora": "2026-12-22T11:15:06Z"
+   "hora": "2026-12-22T19:00:49Z"
   }
  ]
 }
