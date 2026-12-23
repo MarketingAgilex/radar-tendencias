@@ -1,12 +1,6 @@
 {
- "ultima_ejecucion": "2026-12-23T06:29:38Z",
- "duracion_seg": 526.0,
- "errores": 1,
- "muestra_errores": [
-  {
-   "url": "https://news.google.com/rss/search?q=%28%22home+decor%22+OR+furniture%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
-   "error": "HTTP Error 429: Too Many Requests",
-   "hora": "2026-12-23T06:29:38Z"
-  }
- ]
+ "ultima_ejecucion": "2026-12-23T23:28:30Z",
+ "duracion_seg": 504.4,
+ "errores": 0,
+ "muestra_errores": []
 }
