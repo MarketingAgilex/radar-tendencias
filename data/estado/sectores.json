@@ -1,12 +1,12 @@
 {
- "ultima_ejecucion": "2026-12-22T23:30:28Z",
- "duracion_seg": 517.1,
+ "ultima_ejecucion": "2026-12-23T06:29:38Z",
+ "duracion_seg": 526.0,
  "errores": 1,
  "muestra_errores": [
   {
-   "url": "https://news.google.com/rss/search?q=%28suplementos+OR+vitaminas+OR+prote%C3%ADna%29+when%3A1d&hl=es-419&gl=CO&ceid=CO%3Aes-419",
+   "url": "https://news.google.com/rss/search?q=%28%22home+decor%22+OR+furniture%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "error": "HTTP Error 429: Too Many Requests",
-   "hora": "2026-12-22T23:30:28Z"
+   "hora": "2026-12-23T06:29:38Z"
   }
  ]
 }
