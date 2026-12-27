@@ -1,6 +1,12 @@
 {
- "ultima_ejecucion": "2026-12-26T22:22:41Z",
- "duracion_seg": 479.4,
- "errores": 0,
- "muestra_errores": []
+ "ultima_ejecucion": "2026-12-27T06:27:48Z",
+ "duracion_seg": 519.2,
+ "errores": 1,
+ "muestra_errores": [
+  {
+   "url": "https://news.google.com/rss/search?q=%28automotriz+OR+autos+OR+repuestos%29+when%3A1d&hl=es-419&gl=PE&ceid=PE%3Aes-419",
+   "error": "HTTP Error 429: Too Many Requests",
+   "hora": "2026-12-27T06:27:48Z"
+  }
+ ]
 }
