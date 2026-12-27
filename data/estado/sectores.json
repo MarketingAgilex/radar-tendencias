@@ -1,12 +1,12 @@
 {
- "ultima_ejecucion": "2026-12-27T06:27:48Z",
- "duracion_seg": 519.2,
+ "ultima_ejecucion": "2026-12-27T13:54:53Z",
+ "duracion_seg": 505.0,
  "errores": 1,
  "muestra_errores": [
   {
-   "url": "https://news.google.com/rss/search?q=%28automotriz+OR+autos+OR+repuestos%29+when%3A1d&hl=es-419&gl=PE&ceid=PE%3Aes-419",
+   "url": "https://news.google.com/rss/search?q=%28beaut%C3%A9+OR+cosm%C3%A9tiques+OR+skincare%29+when%3A1d&hl=fr&gl=FR&ceid=FR%3Afr",
    "error": "HTTP Error 429: Too Many Requests",
-   "hora": "2026-12-27T06:27:48Z"
+   "hora": "2026-12-27T13:54:53Z"
   }
  ]
 }
