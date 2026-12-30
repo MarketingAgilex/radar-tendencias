@@ -1,241 +1,199 @@
 {
- "actualizado": "2026-12-29T17:57:16Z",
+ "actualizado": "2026-12-30T17:39:48Z",
  "paises": {
   "CO": {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "articulos": [
+    {
+     "articulo": "Julián Andrés Quiñones",
+     "proyecto": "es.wikipedia",
+     "vistas": 6000,
+     "url": "https://es.wikipedia.org/wiki/Juli%C3%A1n_Andr%C3%A9s_Qui%C3%B1ones"
+    },
+    {
+     "articulo": "Fidel Castro",
+     "proyecto": "es.wikipedia",
+     "vistas": 3200,
+     "url": "https://es.wikipedia.org/wiki/Fidel_Castro"
+    },
+    {
+     "articulo": "Raúl Castro",
+     "proyecto": "es.wikipedia",
+     "vistas": 2600,
+     "url": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Castro"
+    },
     {
      "articulo": "Miguel Díaz-Canel",
      "proyecto": "es.wikipedia",
-     "vistas": 4100,
+     "vistas": 2400,
      "url": "https://es.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
     },
     {
      "articulo": "Cuba",
      "proyecto": "es.wikipedia",
-     "vistas": 3000,
+     "vistas": 1600,
      "url": "https://es.wikipedia.org/wiki/Cuba"
-    },
-    {
-     "articulo": "Raúl Castro",
-     "proyecto": "es.wikipedia",
-     "vistas": 2500,
-     "url": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Castro"
-    },
-    {
-     "articulo": "Fidel Castro",
-     "proyecto": "es.wikipedia",
-     "vistas": 2500,
-     "url": "https://es.wikipedia.org/wiki/Fidel_Castro"
-    },
-    {
-     "articulo": "Marco Rubio",
-     "proyecto": "es.wikipedia",
-     "vistas": 2200,
-     "url": "https://es.wikipedia.org/wiki/Marco_Rubio"
     },
     {
      "articulo": "XXX",
      "proyecto": "es.wikipedia",
-     "vistas": 2100,
+     "vistas": 1600,
      "url": "https://es.wikipedia.org/wiki/XXX"
     },
     {
-     "articulo": "Día de los Santos Inocentes",
+     "articulo": "Alina Fernández",
      "proyecto": "es.wikipedia",
-     "vistas": 1600,
-     "url": "https://es.wikipedia.org/wiki/D%C3%ADa_de_los_Santos_Inocentes"
+     "vistas": 1500,
+     "url": "https://es.wikipedia.org/wiki/Alina_Fern%C3%A1ndez"
     },
     {
-     "articulo": "Julián Andrés Quiñones",
+     "articulo": "Gabriela Tafur",
      "proyecto": "es.wikipedia",
-     "vistas": 1400,
-     "url": "https://es.wikipedia.org/wiki/Juli%C3%A1n_Andr%C3%A9s_Qui%C3%B1ones"
+     "vistas": 1300,
+     "url": "https://es.wikipedia.org/wiki/Gabriela_Tafur"
+    },
+    {
+     "articulo": "Che Guevara",
+     "proyecto": "es.wikipedia",
+     "vistas": 1300,
+     "url": "https://es.wikipedia.org/wiki/Che_Guevara"
+    },
+    {
+     "articulo": "Matías de los Santos",
+     "proyecto": "es.wikipedia",
+     "vistas": 1200,
+     "url": "https://es.wikipedia.org/wiki/Mat%C3%ADas_de_los_Santos"
     }
    ]
   },
   "MX": {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "articulos": [
     {
      "articulo": "Julián Andrés Quiñones",
      "proyecto": "es.wikipedia",
-     "vistas": 13400,
+     "vistas": 23600,
      "url": "https://es.wikipedia.org/wiki/Juli%C3%A1n_Andr%C3%A9s_Qui%C3%B1ones"
     },
     {
-     "articulo": "Día de los Santos Inocentes",
+     "articulo": "XXX",
      "proyecto": "es.wikipedia",
-     "vistas": 4300,
-     "url": "https://es.wikipedia.org/wiki/D%C3%ADa_de_los_Santos_Inocentes"
+     "vistas": 4100,
+     "url": "https://es.wikipedia.org/wiki/XXX"
     },
     {
-     "articulo": "Miguel Díaz-Canel",
+     "articulo": "Dave Navarro",
      "proyecto": "es.wikipedia",
-     "vistas": 4200,
-     "url": "https://es.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
-    },
-    {
-     "articulo": "Cuba",
-     "proyecto": "es.wikipedia",
-     "vistas": 3700,
-     "url": "https://es.wikipedia.org/wiki/Cuba"
-    },
-    {
-     "articulo": "Harry Potter (serie de televisión)",
-     "proyecto": "es.wikipedia",
-     "vistas": 3200,
-     "url": "https://es.wikipedia.org/wiki/Harry_Potter_%28serie_de_televisi%C3%B3n%29"
+     "vistas": 4000,
+     "url": "https://es.wikipedia.org/wiki/Dave_Navarro"
     },
     {
      "articulo": "Fidel Castro",
      "proyecto": "es.wikipedia",
-     "vistas": 2700,
+     "vistas": 3400,
      "url": "https://es.wikipedia.org/wiki/Fidel_Castro"
     },
     {
-     "articulo": "Raúl Castro",
+     "articulo": "Miguel Díaz-Canel",
      "proyecto": "es.wikipedia",
      "vistas": 2700,
-     "url": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Castro"
+     "url": "https://es.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
     },
     {
      "articulo": "ChatGPT",
      "proyecto": "es.wikipedia",
-     "vistas": 2600,
+     "vistas": 2700,
      "url": "https://es.wikipedia.org/wiki/ChatGPT"
+    },
+    {
+     "articulo": "Cuba",
+     "proyecto": "es.wikipedia",
+     "vistas": 2400,
+     "url": "https://es.wikipedia.org/wiki/Cuba"
+    },
+    {
+     "articulo": "Pablo Lyle",
+     "proyecto": "es.wikipedia",
+     "vistas": 2400,
+     "url": "https://es.wikipedia.org/wiki/Pablo_Lyle"
+    },
+    {
+     "articulo": "Raúl Castro",
+     "proyecto": "es.wikipedia",
+     "vistas": 2400,
+     "url": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Castro"
+    },
+    {
+     "articulo": "Harry Potter (serie de televisión)",
+     "proyecto": "es.wikipedia",
+     "vistas": 2100,
+     "url": "https://es.wikipedia.org/wiki/Harry_Potter_%28serie_de_televisi%C3%B3n%29"
+    },
+    {
+     "articulo": "Che Guevara",
+     "proyecto": "es.wikipedia",
+     "vistas": 2000,
+     "url": "https://es.wikipedia.org/wiki/Che_Guevara"
+    },
+    {
+     "articulo": "Día de los Santos Inocentes",
+     "proyecto": "es.wikipedia",
+     "vistas": 2000,
+     "url": "https://es.wikipedia.org/wiki/D%C3%ADa_de_los_Santos_Inocentes"
     },
     {
      "articulo": "Clint Eastwood",
      "proyecto": "es.wikipedia",
-     "vistas": 2400,
+     "vistas": 1800,
      "url": "https://es.wikipedia.org/wiki/Clint_Eastwood"
     },
     {
      "articulo": "Marco Rubio",
      "proyecto": "es.wikipedia",
-     "vistas": 2400,
+     "vistas": 1700,
      "url": "https://es.wikipedia.org/wiki/Marco_Rubio"
-    },
-    {
-     "articulo": "XXX",
-     "proyecto": "es.wikipedia",
-     "vistas": 2300,
-     "url": "https://es.wikipedia.org/wiki/XXX"
     },
     {
      "articulo": "Dominic McLaughlin",
      "proyecto": "es.wikipedia",
-     "vistas": 2100,
+     "vistas": 1500,
      "url": "https://es.wikipedia.org/wiki/Dominic_McLaughlin"
     },
     {
-     "articulo": "2026 United States attack on Cuba",
-     "proyecto": "en.wikipedia",
-     "vistas": 2000,
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
-    },
-    {
-     "articulo": "Ataques de Estados Unidos contra Cuba de 2026",
+     "articulo": "Alina Fernández",
      "proyecto": "es.wikipedia",
-     "vistas": 2000,
-     "url": "https://es.wikipedia.org/wiki/Ataques_de_Estados_Unidos_contra_Cuba_de_2026"
+     "vistas": 1500,
+     "url": "https://es.wikipedia.org/wiki/Alina_Fern%C3%A1ndez"
     },
     {
-     "articulo": "Harry Potter (TV series)",
-     "proyecto": "en.wikipedia",
-     "vistas": 1900,
-     "url": "https://en.wikipedia.org/wiki/Harry_Potter_%28TV_series%29"
+     "articulo": "Fulgencio Batista",
+     "proyecto": "es.wikipedia",
+     "vistas": 1500,
+     "url": "https://es.wikipedia.org/wiki/Fulgencio_Batista"
     },
     {
      "articulo": "Asesinato de JonBenét Ramsey",
      "proyecto": "es.wikipedia",
-     "vistas": 1800,
+     "vistas": 1400,
      "url": "https://es.wikipedia.org/wiki/Asesinato_de_JonBen%C3%A9t_Ramsey"
     },
     {
-     "articulo": "Paapa Essiedu",
+     "articulo": "Vanessa Kirby",
      "proyecto": "es.wikipedia",
-     "vistas": 1800,
-     "url": "https://es.wikipedia.org/wiki/Paapa_Essiedu"
-    },
-    {
-     "articulo": "XNXX",
-     "proyecto": "es.wikipedia",
-     "vistas": 1800,
-     "url": "https://es.wikipedia.org/wiki/XNXX"
-    },
-    {
-     "articulo": "Bel Powley",
-     "proyecto": "es.wikipedia",
-     "vistas": 1700,
-     "url": "https://es.wikipedia.org/wiki/Bel_Powley"
-    },
-    {
-     "articulo": "Ansel Adams",
-     "proyecto": "en.wikipedia",
-     "vistas": 1700,
-     "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
-    },
-    {
-     "articulo": "Michael Jackson",
-     "proyecto": "es.wikipedia",
-     "vistas": 1700,
-     "url": "https://es.wikipedia.org/wiki/Michael_Jackson"
-    },
-    {
-     "articulo": "From (serie de televisión)",
-     "proyecto": "es.wikipedia",
-     "vistas": 1500,
-     "url": "https://es.wikipedia.org/wiki/From_%28serie_de_televisi%C3%B3n%29"
-    },
-    {
-     "articulo": "Arabella Stanton",
-     "proyecto": "es.wikipedia",
-     "vistas": 1500,
-     "url": "https://es.wikipedia.org/wiki/Arabella_Stanton"
-    },
-    {
-     "articulo": "Sylvester Stallone",
-     "proyecto": "es.wikipedia",
-     "vistas": 1400,
-     "url": "https://es.wikipedia.org/wiki/Sylvester_Stallone"
-    },
-    {
-     "articulo": "Luis Ricardo Reyes",
-     "proyecto": "es.wikipedia",
-     "vistas": 1400,
-     "url": "https://es.wikipedia.org/wiki/Luis_Ricardo_Reyes"
+     "vistas": 1300,
+     "url": "https://es.wikipedia.org/wiki/Vanessa_Kirby"
     },
     {
      "articulo": "Donald Trump",
      "proyecto": "es.wikipedia",
-     "vistas": 1400,
+     "vistas": 1300,
      "url": "https://es.wikipedia.org/wiki/Donald_Trump"
     },
     {
-     "articulo": "Secreto millonario",
-     "proyecto": "es.wikipedia",
-     "vistas": 1400,
-     "url": "https://es.wikipedia.org/wiki/Secreto_millonario"
-    },
-    {
-     "articulo": "Che Guevara",
-     "proyecto": "es.wikipedia",
-     "vistas": 1400,
-     "url": "https://es.wikipedia.org/wiki/Che_Guevara"
-    },
-    {
-     "articulo": "John Lithgow",
-     "proyecto": "es.wikipedia",
-     "vistas": 1400,
-     "url": "https://es.wikipedia.org/wiki/John_Lithgow"
-    },
-    {
-     "articulo": "Susana Zabaleta",
-     "proyecto": "es.wikipedia",
-     "vistas": 1400,
-     "url": "https://es.wikipedia.org/wiki/Susana_Zabaleta"
+     "articulo": "Harry Potter (TV series)",
+     "proyecto": "en.wikipedia",
+     "vistas": 1200,
+     "url": "https://en.wikipedia.org/wiki/Harry_Potter_%28TV_series%29"
     }
    ]
   },
@@ -257,1091 +215,1043 @@
    ]
   },
   "US": {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "articulos": [
     {
      "articulo": "Werwulf",
      "proyecto": "en.wikipedia",
-     "vistas": 159400,
+     "vistas": 124300,
      "url": "https://en.wikipedia.org/wiki/Werwulf"
     },
     {
-     "articulo": "2026 United States attack on Cuba",
+     "articulo": "Clint Eastwood",
      "proyecto": "en.wikipedia",
-     "vistas": 110300,
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
-    },
-    {
-     "articulo": "Cuba",
-     "proyecto": "en.wikipedia",
-     "vistas": 107900,
-     "url": "https://en.wikipedia.org/wiki/Cuba"
-    },
-    {
-     "articulo": "Harry Potter (TV series)",
-     "proyecto": "en.wikipedia",
-     "vistas": 98500,
-     "url": "https://en.wikipedia.org/wiki/Harry_Potter_%28TV_series%29"
+     "vistas": 110400,
+     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
     },
     {
      "articulo": "メインページ",
      "proyecto": "ja.wikipedia",
-     "vistas": 98300,
+     "vistas": 96100,
      "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8"
     },
     {
-     "articulo": "Paul Anka",
+     "articulo": "2026 United States attack on Cuba",
      "proyecto": "en.wikipedia",
-     "vistas": 93700,
-     "url": "https://en.wikipedia.org/wiki/Paul_Anka"
-    },
-    {
-     "articulo": "Clint Eastwood",
-     "proyecto": "en.wikipedia",
-     "vistas": 86700,
-     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
-    },
-    {
-     "articulo": "David Foster",
-     "proyecto": "en.wikipedia",
-     "vistas": 79500,
-     "url": "https://en.wikipedia.org/wiki/David_Foster"
-    },
-    {
-     "articulo": "The Further Mis-Adventures of Cliff Booth",
-     "proyecto": "en.wikipedia",
-     "vistas": 72100,
-     "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
+     "vistas": 70400,
+     "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
     },
     {
      "articulo": "Deaths in 2026",
      "proyecto": "en.wikipedia",
-     "vistas": 70700,
+     "vistas": 69500,
      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
-    },
-    {
-     "articulo": "Marco Rubio",
-     "proyecto": "en.wikipedia",
-     "vistas": 67300,
-     "url": "https://en.wikipedia.org/wiki/Marco_Rubio"
-    },
-    {
-     "articulo": "Miguel Díaz-Canel",
-     "proyecto": "en.wikipedia",
-     "vistas": 65700,
-     "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
-    },
-    {
-     "articulo": "Barbara Mandrell",
-     "proyecto": "en.wikipedia",
-     "vistas": 65400,
-     "url": "https://en.wikipedia.org/wiki/Barbara_Mandrell"
     },
     {
      "articulo": "Fidel Castro",
      "proyecto": "en.wikipedia",
-     "vistas": 56900,
+     "vistas": 69400,
      "url": "https://en.wikipedia.org/wiki/Fidel_Castro"
+    },
+    {
+     "articulo": "Cuba",
+     "proyecto": "en.wikipedia",
+     "vistas": 68600,
+     "url": "https://en.wikipedia.org/wiki/Cuba"
+    },
+    {
+     "articulo": "Harry Potter (TV series)",
+     "proyecto": "en.wikipedia",
+     "vistas": 67400,
+     "url": "https://en.wikipedia.org/wiki/Harry_Potter_%28TV_series%29"
+    },
+    {
+     "articulo": "Kendra Scott",
+     "proyecto": "en.wikipedia",
+     "vistas": 57300,
+     "url": "https://en.wikipedia.org/wiki/Kendra_Scott"
+    },
+    {
+     "articulo": "The Further Mis-Adventures of Cliff Booth",
+     "proyecto": "en.wikipedia",
+     "vistas": 54200,
+     "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
     },
     {
      "articulo": "Raúl Castro",
      "proyecto": "en.wikipedia",
-     "vistas": 46300,
+     "vistas": 47100,
      "url": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Castro"
     },
     {
-     "articulo": "Andy Garcia",
+     "articulo": "Eve Brenner",
      "proyecto": "en.wikipedia",
-     "vistas": 44800,
-     "url": "https://en.wikipedia.org/wiki/Andy_Garcia"
+     "vistas": 46200,
+     "url": "https://en.wikipedia.org/wiki/Eve_Brenner"
     },
     {
-     "articulo": "David Mamet",
+     "articulo": "Mazzy Star",
      "proyecto": "en.wikipedia",
-     "vistas": 44600,
-     "url": "https://en.wikipedia.org/wiki/David_Mamet"
+     "vistas": 44200,
+     "url": "https://en.wikipedia.org/wiki/Mazzy_Star"
+    },
+    {
+     "articulo": "Miguel Díaz-Canel",
+     "proyecto": "en.wikipedia",
+     "vistas": 43700,
+     "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
+    },
+    {
+     "articulo": "Marco Rubio",
+     "proyecto": "en.wikipedia",
+     "vistas": 43100,
+     "url": "https://en.wikipedia.org/wiki/Marco_Rubio"
+    },
+    {
+     "articulo": "Zac Brown",
+     "proyecto": "en.wikipedia",
+     "vistas": 42300,
+     "url": "https://en.wikipedia.org/wiki/Zac_Brown"
+    },
+    {
+     "articulo": "J. J. McCarthy",
+     "proyecto": "en.wikipedia",
+     "vistas": 39600,
+     "url": "https://en.wikipedia.org/wiki/J._J._McCarthy"
+    },
+    {
+     "articulo": "Jahmyr Gibbs",
+     "proyecto": "en.wikipedia",
+     "vistas": 36000,
+     "url": "https://en.wikipedia.org/wiki/Jahmyr_Gibbs"
     },
     {
      "articulo": "Robert Eggers",
      "proyecto": "en.wikipedia",
-     "vistas": 42200,
+     "vistas": 35400,
      "url": "https://en.wikipedia.org/wiki/Robert_Eggers"
-    },
-    {
-     "articulo": "Bay of Pigs Invasion",
-     "proyecto": "en.wikipedia",
-     "vistas": 41700,
-     "url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion"
-    },
-    {
-     "articulo": "Elizabeth Debicki",
-     "proyecto": "en.wikipedia",
-     "vistas": 41000,
-     "url": "https://en.wikipedia.org/wiki/Elizabeth_Debicki"
-    },
-    {
-     "articulo": "Killing of JonBenét Ramsey",
-     "proyecto": "en.wikipedia",
-     "vistas": 35300,
-     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
-    },
-    {
-     "articulo": "Dominic McLaughlin",
-     "proyecto": "en.wikipedia",
-     "vistas": 35000,
-     "url": "https://en.wikipedia.org/wiki/Dominic_McLaughlin"
     },
     {
      "articulo": "Thank You/en",
      "proyecto": "thankyou.wikipedia",
-     "vistas": 34600,
+     "vistas": 35000,
      "url": "https://thankyou.wikipedia.org/wiki/Thank_You/en"
     },
     {
-     "articulo": "Katharine McPhee",
+     "articulo": "Draymond Green",
      "proyecto": "en.wikipedia",
-     "vistas": 33300,
-     "url": "https://en.wikipedia.org/wiki/Katharine_McPhee"
+     "vistas": 34900,
+     "url": "https://en.wikipedia.org/wiki/Draymond_Green"
     },
     {
-     "articulo": "Trevor Lawrence",
+     "articulo": "Elizabeth Holmes",
      "proyecto": "en.wikipedia",
-     "vistas": 32600,
-     "url": "https://en.wikipedia.org/wiki/Trevor_Lawrence"
+     "vistas": 32000,
+     "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes"
+    },
+    {
+     "articulo": "Elizabeth Debicki",
+     "proyecto": "en.wikipedia",
+     "vistas": 31200,
+     "url": "https://en.wikipedia.org/wiki/Elizabeth_Debicki"
+    },
+    {
+     "articulo": "MediaWiki",
+     "proyecto": "mediawiki",
+     "vistas": 30100,
+     "url": "https://mediawiki.org/wiki/MediaWiki"
+    },
+    {
+     "articulo": "Hope Sandoval",
+     "proyecto": "en.wikipedia",
+     "vistas": 30000,
+     "url": "https://en.wikipedia.org/wiki/Hope_Sandoval"
+    },
+    {
+     "articulo": "Anthony Davis",
+     "proyecto": "en.wikipedia",
+     "vistas": 29400,
+     "url": "https://en.wikipedia.org/wiki/Anthony_Davis"
+    },
+    {
+     "articulo": "Killing of JonBenét Ramsey",
+     "proyecto": "en.wikipedia",
+     "vistas": 28700,
+     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
     },
     {
      "articulo": "Aaron Taylor-Johnson",
      "proyecto": "en.wikipedia",
-     "vistas": 31500,
+     "vistas": 27600,
      "url": "https://en.wikipedia.org/wiki/Aaron_Taylor-Johnson"
     },
     {
-     "articulo": "John Lithgow",
+     "articulo": "Nick Cannon",
      "proyecto": "en.wikipedia",
-     "vistas": 31300,
-     "url": "https://en.wikipedia.org/wiki/John_Lithgow"
+     "vistas": 27000,
+     "url": "https://en.wikipedia.org/wiki/Nick_Cannon"
     },
     {
-     "articulo": "Bel Powley",
+     "articulo": "Goliath (TV series)",
      "proyecto": "en.wikipedia",
-     "vistas": 30200,
-     "url": "https://en.wikipedia.org/wiki/Bel_Powley"
-    },
-    {
-     "articulo": "Lily Collins",
-     "proyecto": "en.wikipedia",
-     "vistas": 30200,
-     "url": "https://en.wikipedia.org/wiki/Lily_Collins"
-    },
-    {
-     "articulo": "John Tuggle",
-     "proyecto": "en.wikipedia",
-     "vistas": 29900,
-     "url": "https://en.wikipedia.org/wiki/John_Tuggle"
+     "vistas": 26300,
+     "url": "https://en.wikipedia.org/wiki/Goliath_%28TV_series%29"
     }
    ]
   },
   "CA": {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "articulos": [
+    {
+     "articulo": "Maddox Schultz",
+     "proyecto": "en.wikipedia",
+     "vistas": 22900,
+     "url": "https://en.wikipedia.org/wiki/Maddox_Schultz"
+    },
     {
      "articulo": "Gerard Gallant",
      "proyecto": "en.wikipedia",
-     "vistas": 60900,
+     "vistas": 17000,
      "url": "https://en.wikipedia.org/wiki/Gerard_Gallant"
-    },
-    {
-     "articulo": "Jim Hiller",
-     "proyecto": "en.wikipedia",
-     "vistas": 19300,
-     "url": "https://en.wikipedia.org/wiki/Jim_Hiller"
     },
     {
      "articulo": "Werwulf",
      "proyecto": "en.wikipedia",
-     "vistas": 16600,
+     "vistas": 15200,
      "url": "https://en.wikipedia.org/wiki/Werwulf"
     },
     {
      "articulo": "Harry Potter (TV series)",
      "proyecto": "en.wikipedia",
-     "vistas": 15900,
+     "vistas": 12100,
      "url": "https://en.wikipedia.org/wiki/Harry_Potter_%28TV_series%29"
     },
     {
      "articulo": "2026 United States attack on Cuba",
      "proyecto": "en.wikipedia",
-     "vistas": 15500,
+     "vistas": 11300,
      "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
-    },
-    {
-     "articulo": "Cuba",
-     "proyecto": "en.wikipedia",
-     "vistas": 14000,
-     "url": "https://en.wikipedia.org/wiki/Cuba"
     },
     {
      "articulo": "Deaths in 2026",
      "proyecto": "en.wikipedia",
-     "vistas": 10300,
+     "vistas": 10400,
      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
     },
     {
-     "articulo": "The Further Mis-Adventures of Cliff Booth",
+     "articulo": "Eve Brenner",
      "proyecto": "en.wikipedia",
-     "vistas": 10200,
-     "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
+     "vistas": 9800,
+     "url": "https://en.wikipedia.org/wiki/Eve_Brenner"
+    },
+    {
+     "articulo": "Cuba",
+     "proyecto": "en.wikipedia",
+     "vistas": 9400,
+     "url": "https://en.wikipedia.org/wiki/Cuba"
     },
     {
      "articulo": "Clint Eastwood",
      "proyecto": "en.wikipedia",
-     "vistas": 9200,
+     "vistas": 9100,
      "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
     },
     {
-     "articulo": "Miguel Díaz-Canel",
+     "articulo": "The Further Mis-Adventures of Cliff Booth",
      "proyecto": "en.wikipedia",
-     "vistas": 7500,
-     "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
+     "vistas": 8000,
+     "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
     },
     {
-     "articulo": "Marco Rubio",
+     "articulo": "Fidel Castro",
      "proyecto": "en.wikipedia",
-     "vistas": 7100,
-     "url": "https://en.wikipedia.org/wiki/Marco_Rubio"
+     "vistas": 7900,
+     "url": "https://en.wikipedia.org/wiki/Fidel_Castro"
+    },
+    {
+     "articulo": "2027 World Junior Ice Hockey Championships",
+     "proyecto": "en.wikipedia",
+     "vistas": 7200,
+     "url": "https://en.wikipedia.org/wiki/2027_World_Junior_Ice_Hockey_Championships"
+    },
+    {
+     "articulo": "IIHF World Junior Championship",
+     "proyecto": "en.wikipedia",
+     "vistas": 6200,
+     "url": "https://en.wikipedia.org/wiki/IIHF_World_Junior_Championship"
     },
     {
      "articulo": "Killing of JonBenét Ramsey",
      "proyecto": "en.wikipedia",
-     "vistas": 7000,
+     "vistas": 6000,
      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
     },
     {
      "articulo": "King (2026 film)",
      "proyecto": "en.wikipedia",
-     "vistas": 7000,
+     "vistas": 5900,
      "url": "https://en.wikipedia.org/wiki/King_%282026_film%29"
     },
     {
-     "articulo": "Paul Anka",
+     "articulo": "Jim Hiller",
      "proyecto": "en.wikipedia",
-     "vistas": 6700,
-     "url": "https://en.wikipedia.org/wiki/Paul_Anka"
-    },
-    {
-     "articulo": "Fidel Castro",
-     "proyecto": "en.wikipedia",
-     "vistas": 6100,
-     "url": "https://en.wikipedia.org/wiki/Fidel_Castro"
-    },
-    {
-     "articulo": "Bay of Pigs Invasion",
-     "proyecto": "en.wikipedia",
-     "vistas": 5500,
-     "url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion"
-    },
-    {
-     "articulo": "Elizabeth Debicki",
-     "proyecto": "en.wikipedia",
-     "vistas": 5500,
-     "url": "https://en.wikipedia.org/wiki/Elizabeth_Debicki"
-    },
-    {
-     "articulo": "Raúl Castro",
-     "proyecto": "en.wikipedia",
-     "vistas": 5300,
-     "url": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Castro"
-    },
-    {
-     "articulo": "Dominic McLaughlin",
-     "proyecto": "en.wikipedia",
-     "vistas": 5200,
-     "url": "https://en.wikipedia.org/wiki/Dominic_McLaughlin"
-    },
-    {
-     "articulo": "2027 World Junior Ice Hockey Championships",
-     "proyecto": "en.wikipedia",
-     "vistas": 5100,
-     "url": "https://en.wikipedia.org/wiki/2027_World_Junior_Ice_Hockey_Championships"
-    },
-    {
-     "articulo": "David Foster",
-     "proyecto": "en.wikipedia",
-     "vistas": 4900,
-     "url": "https://en.wikipedia.org/wiki/David_Foster"
-    },
-    {
-     "articulo": "Arabella Stanton",
-     "proyecto": "en.wikipedia",
-     "vistas": 4800,
-     "url": "https://en.wikipedia.org/wiki/Arabella_Stanton"
-    },
-    {
-     "articulo": "Ansel Adams",
-     "proyecto": "en.wikipedia",
-     "vistas": 4800,
-     "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
-    },
-    {
-     "articulo": "Bel Powley",
-     "proyecto": "en.wikipedia",
-     "vistas": 4700,
-     "url": "https://en.wikipedia.org/wiki/Bel_Powley"
-    },
-    {
-     "articulo": "Robert Eggers",
-     "proyecto": "en.wikipedia",
-     "vistas": 4700,
-     "url": "https://en.wikipedia.org/wiki/Robert_Eggers"
-    },
-    {
-     "articulo": "Lily Collins",
-     "proyecto": "en.wikipedia",
-     "vistas": 4700,
-     "url": "https://en.wikipedia.org/wiki/Lily_Collins"
-    },
-    {
-     "articulo": "IIHF World Junior Championship",
-     "proyecto": "en.wikipedia",
-     "vistas": 4400,
-     "url": "https://en.wikipedia.org/wiki/IIHF_World_Junior_Championship"
-    },
-    {
-     "articulo": "Nick Cannon",
-     "proyecto": "en.wikipedia",
-     "vistas": 4400,
-     "url": "https://en.wikipedia.org/wiki/Nick_Cannon"
+     "vistas": 5600,
+     "url": "https://en.wikipedia.org/wiki/Jim_Hiller"
     },
     {
      "articulo": "Elizabeth Holmes",
      "proyecto": "en.wikipedia",
-     "vistas": 4300,
+     "vistas": 5400,
      "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes"
     },
     {
-     "articulo": "John Lithgow",
+     "articulo": "Raúl Castro",
+     "proyecto": "en.wikipedia",
+     "vistas": 5400,
+     "url": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Castro"
+    },
+    {
+     "articulo": "Miguel Díaz-Canel",
+     "proyecto": "en.wikipedia",
+     "vistas": 5400,
+     "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
+    },
+    {
+     "articulo": "Marco Rubio",
+     "proyecto": "en.wikipedia",
+     "vistas": 5300,
+     "url": "https://en.wikipedia.org/wiki/Marco_Rubio"
+    },
+    {
+     "articulo": "Robert Eggers",
+     "proyecto": "en.wikipedia",
+     "vistas": 4500,
+     "url": "https://en.wikipedia.org/wiki/Robert_Eggers"
+    },
+    {
+     "articulo": "Elizabeth Debicki",
+     "proyecto": "en.wikipedia",
+     "vistas": 4300,
+     "url": "https://en.wikipedia.org/wiki/Elizabeth_Debicki"
+    },
+    {
+     "articulo": "Mazzy Star",
+     "proyecto": "en.wikipedia",
+     "vistas": 4300,
+     "url": "https://en.wikipedia.org/wiki/Mazzy_Star"
+    },
+    {
+     "articulo": "Dominic McLaughlin",
      "proyecto": "en.wikipedia",
      "vistas": 4200,
-     "url": "https://en.wikipedia.org/wiki/John_Lithgow"
+     "url": "https://en.wikipedia.org/wiki/Dominic_McLaughlin"
+    },
+    {
+     "articulo": "Ansel Adams",
+     "proyecto": "en.wikipedia",
+     "vistas": 4200,
+     "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
+    },
+    {
+     "articulo": "Nick Cannon",
+     "proyecto": "en.wikipedia",
+     "vistas": 4100,
+     "url": "https://en.wikipedia.org/wiki/Nick_Cannon"
+    },
+    {
+     "articulo": "Lily Collins",
+     "proyecto": "en.wikipedia",
+     "vistas": 4000,
+     "url": "https://en.wikipedia.org/wiki/Lily_Collins"
+    },
+    {
+     "articulo": "Arabella Stanton",
+     "proyecto": "en.wikipedia",
+     "vistas": 3900,
+     "url": "https://en.wikipedia.org/wiki/Arabella_Stanton"
+    },
+    {
+     "articulo": "2027 PDC World Darts Championship",
+     "proyecto": "en.wikipedia",
+     "vistas": 3700,
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "articulo": "Verity (film)",
+     "proyecto": "en.wikipedia",
+     "vistas": 3600,
+     "url": "https://en.wikipedia.org/wiki/Verity_%28film%29"
     }
    ]
   },
   "PE": {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "articulos": [
     {
-     "articulo": "Jhonny Vidales",
+     "articulo": "Luis Alva Castro",
      "proyecto": "es.wikipedia",
-     "vistas": 1900,
-     "url": "https://es.wikipedia.org/wiki/Jhonny_Vidales"
-    },
-    {
-     "articulo": "ChatGPT",
-     "proyecto": "en.wikipedia",
      "vistas": 1500,
-     "url": "https://en.wikipedia.org/wiki/ChatGPT"
+     "url": "https://es.wikipedia.org/wiki/Luis_Alva_Castro"
     }
    ]
   },
   "CL": {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "articulos": [
     {
-     "articulo": "Miguel Díaz-Canel",
-     "proyecto": "es.wikipedia",
-     "vistas": 2400,
-     "url": "https://es.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
-    },
-    {
-     "articulo": "Cuba",
-     "proyecto": "es.wikipedia",
-     "vistas": 2100,
-     "url": "https://es.wikipedia.org/wiki/Cuba"
-    },
-    {
-     "articulo": "Francisca Toledo",
-     "proyecto": "es.wikipedia",
-     "vistas": 1900,
-     "url": "https://es.wikipedia.org/wiki/Francisca_Toledo"
+     "articulo": "Hell's itch",
+     "proyecto": "en.wikipedia",
+     "vistas": 4700,
+     "url": "https://en.wikipedia.org/wiki/Hell%27s_itch"
     },
     {
      "articulo": "Matías Catalán",
      "proyecto": "es.wikipedia",
-     "vistas": 1600,
+     "vistas": 3200,
      "url": "https://es.wikipedia.org/wiki/Mat%C3%ADas_Catal%C3%A1n"
     },
     {
      "articulo": "Fidel Castro",
      "proyecto": "es.wikipedia",
-     "vistas": 1300,
+     "vistas": 1600,
      "url": "https://es.wikipedia.org/wiki/Fidel_Castro"
     },
     {
      "articulo": "Raúl Castro",
      "proyecto": "es.wikipedia",
-     "vistas": 1300,
+     "vistas": 1400,
      "url": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Castro"
+    },
+    {
+     "articulo": "Miguel Díaz-Canel",
+     "proyecto": "es.wikipedia",
+     "vistas": 1400,
+     "url": "https://es.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
     }
    ]
   },
   "AR": {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "articulos": [
-    {
-     "articulo": "Miguel Díaz-Canel",
-     "proyecto": "es.wikipedia",
-     "vistas": 3600,
-     "url": "https://es.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
-    },
-    {
-     "articulo": "Cuba",
-     "proyecto": "es.wikipedia",
-     "vistas": 3500,
-     "url": "https://es.wikipedia.org/wiki/Cuba"
-    },
-    {
-     "articulo": "Día de los Santos Inocentes",
-     "proyecto": "es.wikipedia",
-     "vistas": 2800,
-     "url": "https://es.wikipedia.org/wiki/D%C3%ADa_de_los_Santos_Inocentes"
-    },
     {
      "articulo": "Fidel Castro",
      "proyecto": "es.wikipedia",
-     "vistas": 2300,
+     "vistas": 2900,
      "url": "https://es.wikipedia.org/wiki/Fidel_Castro"
     },
     {
      "articulo": "Raúl Castro",
      "proyecto": "es.wikipedia",
-     "vistas": 2200,
+     "vistas": 2300,
      "url": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Castro"
     },
     {
-     "articulo": "Harry Potter (serie de televisión)",
+     "articulo": "Karina Mazzocco",
      "proyecto": "es.wikipedia",
      "vistas": 2200,
-     "url": "https://es.wikipedia.org/wiki/Harry_Potter_%28serie_de_televisi%C3%B3n%29"
+     "url": "https://es.wikipedia.org/wiki/Karina_Mazzocco"
+    },
+    {
+     "articulo": "Miguel Díaz-Canel",
+     "proyecto": "es.wikipedia",
+     "vistas": 2200,
+     "url": "https://es.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
+    },
+    {
+     "articulo": "Cuba",
+     "proyecto": "es.wikipedia",
+     "vistas": 2200,
+     "url": "https://es.wikipedia.org/wiki/Cuba"
+    },
+    {
+     "articulo": "Julián Andrés Quiñones",
+     "proyecto": "es.wikipedia",
+     "vistas": 2100,
+     "url": "https://es.wikipedia.org/wiki/Juli%C3%A1n_Andr%C3%A9s_Qui%C3%B1ones"
+    },
+    {
+     "articulo": "XXX",
+     "proyecto": "es.wikipedia",
+     "vistas": 1900,
+     "url": "https://es.wikipedia.org/wiki/XXX"
+    },
+    {
+     "articulo": "Che Guevara",
+     "proyecto": "es.wikipedia",
+     "vistas": 1900,
+     "url": "https://es.wikipedia.org/wiki/Che_Guevara"
+    },
+    {
+     "articulo": "Mateo Del Blanco",
+     "proyecto": "es.wikipedia",
+     "vistas": 1600,
+     "url": "https://es.wikipedia.org/wiki/Mateo_Del_Blanco"
     },
     {
      "articulo": "Aníbal Gordon",
      "proyecto": "es.wikipedia",
-     "vistas": 2100,
+     "vistas": 1500,
      "url": "https://es.wikipedia.org/wiki/An%C3%ADbal_Gordon"
-    },
-    {
-     "articulo": "Clint Eastwood",
-     "proyecto": "es.wikipedia",
-     "vistas": 2000,
-     "url": "https://es.wikipedia.org/wiki/Clint_Eastwood"
     },
     {
      "articulo": "Marco Rubio",
      "proyecto": "es.wikipedia",
-     "vistas": 1900,
+     "vistas": 1400,
      "url": "https://es.wikipedia.org/wiki/Marco_Rubio"
     },
     {
-     "articulo": "Pedro Rosemblat",
+     "articulo": "Harry Potter (serie de televisión)",
      "proyecto": "es.wikipedia",
-     "vistas": 1600,
-     "url": "https://es.wikipedia.org/wiki/Pedro_Rosemblat"
+     "vistas": 1300,
+     "url": "https://es.wikipedia.org/wiki/Harry_Potter_%28serie_de_televisi%C3%B3n%29"
     },
     {
-     "articulo": "Marcos Gelabert",
+     "articulo": "Leonardo Ponzio",
      "proyecto": "es.wikipedia",
-     "vistas": 1600,
-     "url": "https://es.wikipedia.org/wiki/Marcos_Gelabert"
+     "vistas": 1300,
+     "url": "https://es.wikipedia.org/wiki/Leonardo_Ponzio"
+    },
+    {
+     "articulo": "Alina Fernández",
+     "proyecto": "es.wikipedia",
+     "vistas": 1300,
+     "url": "https://es.wikipedia.org/wiki/Alina_Fern%C3%A1ndez"
+    },
+    {
+     "articulo": "Victoria Villarruel",
+     "proyecto": "es.wikipedia",
+     "vistas": 1300,
+     "url": "https://es.wikipedia.org/wiki/Victoria_Villarruel"
+    },
+    {
+     "articulo": "Clint Eastwood",
+     "proyecto": "es.wikipedia",
+     "vistas": 1300,
+     "url": "https://es.wikipedia.org/wiki/Clint_Eastwood"
     },
     {
      "articulo": "Dominic McLaughlin",
      "proyecto": "es.wikipedia",
-     "vistas": 1500,
+     "vistas": 1200,
      "url": "https://es.wikipedia.org/wiki/Dominic_McLaughlin"
-    },
-    {
-     "articulo": "Jimena Barón",
-     "proyecto": "es.wikipedia",
-     "vistas": 1500,
-     "url": "https://es.wikipedia.org/wiki/Jimena_Bar%C3%B3n"
-    },
-    {
-     "articulo": "Paapa Essiedu",
-     "proyecto": "es.wikipedia",
-     "vistas": 1400,
-     "url": "https://es.wikipedia.org/wiki/Paapa_Essiedu"
-    },
-    {
-     "articulo": "Che Guevara",
-     "proyecto": "es.wikipedia",
-     "vistas": 1300,
-     "url": "https://es.wikipedia.org/wiki/Che_Guevara"
-    },
-    {
-     "articulo": "Luis Landriscina",
-     "proyecto": "es.wikipedia",
-     "vistas": 1300,
-     "url": "https://es.wikipedia.org/wiki/Luis_Landriscina"
-    },
-    {
-     "articulo": "Ester Expósito",
-     "proyecto": "es.wikipedia",
-     "vistas": 1300,
-     "url": "https://es.wikipedia.org/wiki/Ester_Exp%C3%B3sito"
     }
    ]
   },
   "ES": {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "articulos": [
     {
      "articulo": "Cayetana Álvarez de Toledo",
      "proyecto": "es.wikipedia",
-     "vistas": 23800,
+     "vistas": 54600,
      "url": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo"
+    },
+    {
+     "articulo": "Fidel Castro",
+     "proyecto": "es.wikipedia",
+     "vistas": 11900,
+     "url": "https://es.wikipedia.org/wiki/Fidel_Castro"
     },
     {
      "articulo": "Cuba",
      "proyecto": "es.wikipedia",
-     "vistas": 22100,
+     "vistas": 11400,
      "url": "https://es.wikipedia.org/wiki/Cuba"
     },
     {
      "articulo": "Miguel Díaz-Canel",
      "proyecto": "es.wikipedia",
-     "vistas": 17800,
+     "vistas": 9800,
      "url": "https://es.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
-    },
-    {
-     "articulo": "Fidel Castro",
-     "proyecto": "es.wikipedia",
-     "vistas": 10600,
-     "url": "https://es.wikipedia.org/wiki/Fidel_Castro"
     },
     {
      "articulo": "Raúl Castro",
      "proyecto": "es.wikipedia",
-     "vistas": 10400,
+     "vistas": 9200,
      "url": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Castro"
-    },
-    {
-     "articulo": "Día de los Santos Inocentes",
-     "proyecto": "es.wikipedia",
-     "vistas": 9400,
-     "url": "https://es.wikipedia.org/wiki/D%C3%ADa_de_los_Santos_Inocentes"
-    },
-    {
-     "articulo": "Marco Rubio",
-     "proyecto": "es.wikipedia",
-     "vistas": 9300,
-     "url": "https://es.wikipedia.org/wiki/Marco_Rubio"
-    },
-    {
-     "articulo": "Clint Eastwood",
-     "proyecto": "es.wikipedia",
-     "vistas": 7900,
-     "url": "https://es.wikipedia.org/wiki/Clint_Eastwood"
     },
     {
      "articulo": "Athenea Pérez",
      "proyecto": "es.wikipedia",
-     "vistas": 5400,
+     "vistas": 7500,
      "url": "https://es.wikipedia.org/wiki/Athenea_P%C3%A9rez"
     },
     {
-     "articulo": "David Summers",
+     "articulo": "Clint Eastwood",
      "proyecto": "es.wikipedia",
-     "vistas": 5400,
-     "url": "https://es.wikipedia.org/wiki/David_Summers"
+     "vistas": 6800,
+     "url": "https://es.wikipedia.org/wiki/Clint_Eastwood"
     },
     {
-     "articulo": "Fulgencio Batista",
+     "articulo": "Marco Rubio",
      "proyecto": "es.wikipedia",
-     "vistas": 5200,
-     "url": "https://es.wikipedia.org/wiki/Fulgencio_Batista"
-    },
-    {
-     "articulo": "Portada",
-     "proyecto": "ca.wikipedia",
-     "vistas": 5100,
-     "url": "https://ca.wikipedia.org/wiki/Portada"
+     "vistas": 6200,
+     "url": "https://es.wikipedia.org/wiki/Marco_Rubio"
     },
     {
      "articulo": "Che Guevara",
      "proyecto": "es.wikipedia",
-     "vistas": 4500,
+     "vistas": 5900,
      "url": "https://es.wikipedia.org/wiki/Che_Guevara"
     },
     {
-     "articulo": "Javier Rupérez",
+     "articulo": "Julián Andrés Quiñones",
      "proyecto": "es.wikipedia",
-     "vistas": 4100,
-     "url": "https://es.wikipedia.org/wiki/Javier_Rup%C3%A9rez"
+     "vistas": 5400,
+     "url": "https://es.wikipedia.org/wiki/Juli%C3%A1n_Andr%C3%A9s_Qui%C3%B1ones"
     },
     {
-     "articulo": "Ester Expósito",
+     "articulo": "Fulgencio Batista",
      "proyecto": "es.wikipedia",
-     "vistas": 4100,
-     "url": "https://es.wikipedia.org/wiki/Ester_Exp%C3%B3sito"
-    },
-    {
-     "articulo": "Harry Potter (serie de televisión)",
-     "proyecto": "es.wikipedia",
-     "vistas": 4000,
-     "url": "https://es.wikipedia.org/wiki/Harry_Potter_%28serie_de_televisi%C3%B3n%29"
-    },
-    {
-     "articulo": "Mujercitas (película de 1949)",
-     "proyecto": "es.wikipedia",
-     "vistas": 4000,
-     "url": "https://es.wikipedia.org/wiki/Mujercitas_%28pel%C3%ADcula_de_1949%29"
-    },
-    {
-     "articulo": "Embargo estadounidense a Cuba",
-     "proyecto": "es.wikipedia",
-     "vistas": 3800,
-     "url": "https://es.wikipedia.org/wiki/Embargo_estadounidense_a_Cuba"
-    },
-    {
-     "articulo": "Julio Iglesias Jr.",
-     "proyecto": "es.wikipedia",
-     "vistas": 3700,
-     "url": "https://es.wikipedia.org/wiki/Julio_Iglesias_Jr."
-    },
-    {
-     "articulo": "Invasión de bahía de Cochinos",
-     "proyecto": "es.wikipedia",
-     "vistas": 3700,
-     "url": "https://es.wikipedia.org/wiki/Invasi%C3%B3n_de_bah%C3%ADa_de_Cochinos"
-    },
-    {
-     "articulo": "Base Naval de la Bahía de Guantánamo",
-     "proyecto": "es.wikipedia",
-     "vistas": 3500,
-     "url": "https://es.wikipedia.org/wiki/Base_Naval_de_la_Bah%C3%ADa_de_Guant%C3%A1namo"
-    },
-    {
-     "articulo": "Donald Trump",
-     "proyecto": "es.wikipedia",
-     "vistas": 3400,
-     "url": "https://es.wikipedia.org/wiki/Donald_Trump"
-    },
-    {
-     "articulo": "Elizabeth Holmes",
-     "proyecto": "es.wikipedia",
-     "vistas": 3200,
-     "url": "https://es.wikipedia.org/wiki/Elizabeth_Holmes"
-    },
-    {
-     "articulo": "Asesinato de JonBenét Ramsey",
-     "proyecto": "es.wikipedia",
-     "vistas": 3200,
-     "url": "https://es.wikipedia.org/wiki/Asesinato_de_JonBen%C3%A9t_Ramsey"
-    },
-    {
-     "articulo": "Xuso Jones",
-     "proyecto": "es.wikipedia",
-     "vistas": 3100,
-     "url": "https://es.wikipedia.org/wiki/Xuso_Jones"
-    },
-    {
-     "articulo": "Isabel Preysler",
-     "proyecto": "es.wikipedia",
-     "vistas": 3000,
-     "url": "https://es.wikipedia.org/wiki/Isabel_Preysler"
+     "vistas": 5300,
+     "url": "https://es.wikipedia.org/wiki/Fulgencio_Batista"
     },
     {
      "articulo": "Marquesado de Casa Fuerte",
      "proyecto": "es.wikipedia",
-     "vistas": 2800,
+     "vistas": 5000,
      "url": "https://es.wikipedia.org/wiki/Marquesado_de_Casa_Fuerte"
     },
     {
-     "articulo": "Revolución cubana",
-     "proyecto": "es.wikipedia",
-     "vistas": 2800,
-     "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_cubana"
-    },
-    {
-     "articulo": "Capafonts",
+     "articulo": "Portada",
      "proyecto": "ca.wikipedia",
-     "vistas": 2800,
-     "url": "https://ca.wikipedia.org/wiki/Capafonts"
+     "vistas": 4900,
+     "url": "https://ca.wikipedia.org/wiki/Portada"
     },
     {
-     "articulo": "España",
+     "articulo": "Anabel Alonso",
      "proyecto": "es.wikipedia",
-     "vistas": 2700,
-     "url": "https://es.wikipedia.org/wiki/Espa%C3%B1a"
+     "vistas": 4800,
+     "url": "https://es.wikipedia.org/wiki/Anabel_Alonso"
+    },
+    {
+     "articulo": "Lidia San José",
+     "proyecto": "es.wikipedia",
+     "vistas": 4600,
+     "url": "https://es.wikipedia.org/wiki/Lidia_San_Jos%C3%A9"
+    },
+    {
+     "articulo": "Alberto Núñez Feijóo",
+     "proyecto": "es.wikipedia",
+     "vistas": 4400,
+     "url": "https://es.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o"
+    },
+    {
+     "articulo": "Embargo estadounidense a Cuba",
+     "proyecto": "es.wikipedia",
+     "vistas": 4100,
+     "url": "https://es.wikipedia.org/wiki/Embargo_estadounidense_a_Cuba"
+    },
+    {
+     "articulo": "Alina Fernández",
+     "proyecto": "es.wikipedia",
+     "vistas": 4000,
+     "url": "https://es.wikipedia.org/wiki/Alina_Fern%C3%A1ndez"
+    },
+    {
+     "articulo": "Gonzalo Miró",
+     "proyecto": "es.wikipedia",
+     "vistas": 4000,
+     "url": "https://es.wikipedia.org/wiki/Gonzalo_Mir%C3%B3"
+    },
+    {
+     "articulo": "Francina Armengol",
+     "proyecto": "es.wikipedia",
+     "vistas": 3800,
+     "url": "https://es.wikipedia.org/wiki/Francina_Armengol"
+    },
+    {
+     "articulo": "Ángel García Seoane",
+     "proyecto": "es.wikipedia",
+     "vistas": 3800,
+     "url": "https://es.wikipedia.org/wiki/%C3%81ngel_Garc%C3%ADa_Seoane"
+    },
+    {
+     "articulo": "Santiago Abascal",
+     "proyecto": "es.wikipedia",
+     "vistas": 3500,
+     "url": "https://es.wikipedia.org/wiki/Santiago_Abascal"
+    },
+    {
+     "articulo": "Elizabeth Holmes",
+     "proyecto": "es.wikipedia",
+     "vistas": 3500,
+     "url": "https://es.wikipedia.org/wiki/Elizabeth_Holmes"
+    },
+    {
+     "articulo": "Verónica Echegui",
+     "proyecto": "es.wikipedia",
+     "vistas": 3500,
+     "url": "https://es.wikipedia.org/wiki/Ver%C3%B3nica_Echegui"
+    },
+    {
+     "articulo": "Julián Herranz Casado",
+     "proyecto": "es.wikipedia",
+     "vistas": 3500,
+     "url": "https://es.wikipedia.org/wiki/Juli%C3%A1n_Herranz_Casado"
+    },
+    {
+     "articulo": "Ester Expósito",
+     "proyecto": "es.wikipedia",
+     "vistas": 3300,
+     "url": "https://es.wikipedia.org/wiki/Ester_Exp%C3%B3sito"
+    },
+    {
+     "articulo": "Manuel Garat Caramé",
+     "proyecto": "es.wikipedia",
+     "vistas": 3200,
+     "url": "https://es.wikipedia.org/wiki/Manuel_Garat_Caram%C3%A9"
+    },
+    {
+     "articulo": "Torneo Internacional LALIGA FC FUTURES",
+     "proyecto": "es.wikipedia",
+     "vistas": 3100,
+     "url": "https://es.wikipedia.org/wiki/Torneo_Internacional_LALIGA_FC_FUTURES"
+    },
+    {
+     "articulo": "Harry Potter (serie de televisión)",
+     "proyecto": "es.wikipedia",
+     "vistas": 3000,
+     "url": "https://es.wikipedia.org/wiki/Harry_Potter_%28serie_de_televisi%C3%B3n%29"
+    },
+    {
+     "articulo": "Oleiros (La Coruña)",
+     "proyecto": "es.wikipedia",
+     "vistas": 2900,
+     "url": "https://es.wikipedia.org/wiki/Oleiros_%28La_Coru%C3%B1a%29"
     }
    ]
   },
   "PT": {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "articulos": [
     {
      "articulo": "Cuba",
      "proyecto": "pt.wikipedia",
-     "vistas": 4400,
+     "vistas": 2000,
      "url": "https://pt.wikipedia.org/wiki/Cuba"
     },
     {
-     "articulo": "Patrícia Sampaio",
-     "proyecto": "pt.wikipedia",
-     "vistas": 2900,
-     "url": "https://pt.wikipedia.org/wiki/Patr%C3%ADcia_Sampaio"
-    },
-    {
-     "articulo": "Fernando Lanhas",
-     "proyecto": "pt.wikipedia",
-     "vistas": 2300,
-     "url": "https://pt.wikipedia.org/wiki/Fernando_Lanhas"
-    },
-    {
-     "articulo": "Miguel Díaz-Canel",
-     "proyecto": "pt.wikipedia",
-     "vistas": 2200,
-     "url": "https://pt.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
-    },
-    {
-     "articulo": "Marco Rubio",
+     "articulo": "Paulo Fonseca",
      "proyecto": "pt.wikipedia",
      "vistas": 1600,
-     "url": "https://pt.wikipedia.org/wiki/Marco_Rubio"
-    },
-    {
-     "articulo": "Iúri Leitão",
-     "proyecto": "pt.wikipedia",
-     "vistas": 1400,
-     "url": "https://pt.wikipedia.org/wiki/I%C3%BAri_Leit%C3%A3o"
+     "url": "https://pt.wikipedia.org/wiki/Paulo_Fonseca"
     },
     {
      "articulo": "Fidel Castro",
      "proyecto": "pt.wikipedia",
-     "vistas": 1300,
+     "vistas": 1500,
      "url": "https://pt.wikipedia.org/wiki/Fidel_Castro"
     },
     {
      "articulo": "Raúl Castro",
      "proyecto": "pt.wikipedia",
-     "vistas": 1200,
+     "vistas": 1400,
      "url": "https://pt.wikipedia.org/wiki/Ra%C3%BAl_Castro"
+    },
+    {
+     "articulo": "João Palhinha",
+     "proyecto": "pt.wikipedia",
+     "vistas": 1400,
+     "url": "https://pt.wikipedia.org/wiki/Jo%C3%A3o_Palhinha"
+    },
+    {
+     "articulo": "Miguel Díaz-Canel",
+     "proyecto": "pt.wikipedia",
+     "vistas": 1300,
+     "url": "https://pt.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
     }
    ]
   },
   "GB": {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "articulos": [
-    {
-     "articulo": "Harry Potter (TV series)",
-     "proyecto": "en.wikipedia",
-     "vistas": 59700,
-     "url": "https://en.wikipedia.org/wiki/Harry_Potter_%28TV_series%29"
-    },
-    {
-     "articulo": "Beatrix Potter",
-     "proyecto": "en.wikipedia",
-     "vistas": 52200,
-     "url": "https://en.wikipedia.org/wiki/Beatrix_Potter"
-    },
     {
      "articulo": "2027 PDC World Darts Championship",
      "proyecto": "en.wikipedia",
-     "vistas": 45000,
+     "vistas": 49400,
      "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
     },
     {
      "articulo": "Beau Greaves",
      "proyecto": "en.wikipedia",
-     "vistas": 43600,
+     "vistas": 44500,
      "url": "https://en.wikipedia.org/wiki/Beau_Greaves"
     },
     {
-     "articulo": "A Tale of Two Cities",
+     "articulo": "Harry Potter (TV series)",
      "proyecto": "en.wikipedia",
-     "vistas": 39400,
-     "url": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities"
+     "vistas": 43800,
+     "url": "https://en.wikipedia.org/wiki/Harry_Potter_%28TV_series%29"
     },
     {
-     "articulo": "Cuba",
+     "articulo": "Ryan Joyce",
      "proyecto": "en.wikipedia",
-     "vistas": 34800,
-     "url": "https://en.wikipedia.org/wiki/Cuba"
+     "vistas": 29200,
+     "url": "https://en.wikipedia.org/wiki/Ryan_Joyce"
     },
     {
-     "articulo": "Bel Powley",
+     "articulo": "Cam Crabtree",
      "proyecto": "en.wikipedia",
-     "vistas": 31000,
-     "url": "https://en.wikipedia.org/wiki/Bel_Powley"
-    },
-    {
-     "articulo": "Daryl Gurney",
-     "proyecto": "en.wikipedia",
-     "vistas": 25200,
-     "url": "https://en.wikipedia.org/wiki/Daryl_Gurney"
-    },
-    {
-     "articulo": "Deaths in 2026",
-     "proyecto": "en.wikipedia",
-     "vistas": 24400,
-     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
-    },
-    {
-     "articulo": "Elvis Presley",
-     "proyecto": "en.wikipedia",
-     "vistas": 23600,
-     "url": "https://en.wikipedia.org/wiki/Elvis_Presley"
-    },
-    {
-     "articulo": "Dominic McLaughlin",
-     "proyecto": "en.wikipedia",
-     "vistas": 23400,
-     "url": "https://en.wikipedia.org/wiki/Dominic_McLaughlin"
-    },
-    {
-     "articulo": "Killing of JonBenét Ramsey",
-     "proyecto": "en.wikipedia",
-     "vistas": 23200,
-     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
-    },
-    {
-     "articulo": "T. E. Lawrence",
-     "proyecto": "en.wikipedia",
-     "vistas": 23100,
-     "url": "https://en.wikipedia.org/wiki/T._E._Lawrence"
-    },
-    {
-     "articulo": "Janette Manrara",
-     "proyecto": "en.wikipedia",
-     "vistas": 22900,
-     "url": "https://en.wikipedia.org/wiki/Janette_Manrara"
-    },
-    {
-     "articulo": "Kit Harington",
-     "proyecto": "en.wikipedia",
-     "vistas": 22100,
-     "url": "https://en.wikipedia.org/wiki/Kit_Harington"
+     "vistas": 24700,
+     "url": "https://en.wikipedia.org/wiki/Cam_Crabtree"
     },
     {
      "articulo": "Werwulf",
      "proyecto": "en.wikipedia",
-     "vistas": 22100,
+     "vistas": 24200,
      "url": "https://en.wikipedia.org/wiki/Werwulf"
     },
     {
-     "articulo": "A Tale of Two Cities (2026 TV series)",
+     "articulo": "Deaths in 2026",
      "proyecto": "en.wikipedia",
-     "vistas": 21500,
-     "url": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities_%282026_TV_series%29"
+     "vistas": 24100,
+     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
     },
     {
-     "articulo": "The Further Mis-Adventures of Cliff Booth",
+     "articulo": "Rhys Ifans",
      "proyecto": "en.wikipedia",
-     "vistas": 21300,
-     "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
+     "vistas": 22200,
+     "url": "https://en.wikipedia.org/wiki/Rhys_Ifans"
     },
     {
-     "articulo": "Clint Eastwood",
+     "articulo": "Rob Cross",
      "proyecto": "en.wikipedia",
-     "vistas": 20400,
-     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+     "vistas": 21800,
+     "url": "https://en.wikipedia.org/wiki/Rob_Cross"
     },
     {
-     "articulo": "Lox Pratt",
+     "articulo": "Laura Linney",
      "proyecto": "en.wikipedia",
-     "vistas": 19700,
-     "url": "https://en.wikipedia.org/wiki/Lox_Pratt"
+     "vistas": 21600,
+     "url": "https://en.wikipedia.org/wiki/Laura_Linney"
     },
     {
-     "articulo": "Arabella Stanton",
+     "articulo": "Dave Allen (comedian)",
+     "proyecto": "en.wikipedia",
+     "vistas": 20800,
+     "url": "https://en.wikipedia.org/wiki/Dave_Allen_%28comedian%29"
+    },
+    {
+     "articulo": "A Tale of Two Cities",
+     "proyecto": "en.wikipedia",
+     "vistas": 20700,
+     "url": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities"
+    },
+    {
+     "articulo": "Bel Powley",
+     "proyecto": "en.wikipedia",
+     "vistas": 20600,
+     "url": "https://en.wikipedia.org/wiki/Bel_Powley"
+    },
+    {
+     "articulo": "Christopher Biggins",
+     "proyecto": "en.wikipedia",
+     "vistas": 20200,
+     "url": "https://en.wikipedia.org/wiki/Christopher_Biggins"
+    },
+    {
+     "articulo": "Eve Brenner",
+     "proyecto": "en.wikipedia",
+     "vistas": 20100,
+     "url": "https://en.wikipedia.org/wiki/Eve_Brenner"
+    },
+    {
+     "articulo": "Cuba",
      "proyecto": "en.wikipedia",
      "vistas": 19000,
-     "url": "https://en.wikipedia.org/wiki/Arabella_Stanton"
+     "url": "https://en.wikipedia.org/wiki/Cuba"
     },
     {
-     "articulo": "Gene Wilder",
+     "articulo": "Dominic McLaughlin",
      "proyecto": "en.wikipedia",
      "vistas": 18900,
-     "url": "https://en.wikipedia.org/wiki/Gene_Wilder"
-    },
-    {
-     "articulo": "Lawrence of Arabia (film)",
-     "proyecto": "en.wikipedia",
-     "vistas": 18800,
-     "url": "https://en.wikipedia.org/wiki/Lawrence_of_Arabia_%28film%29"
-    },
-    {
-     "articulo": "Colonel Tom Parker",
-     "proyecto": "en.wikipedia",
-     "vistas": 18600,
-     "url": "https://en.wikipedia.org/wiki/Colonel_Tom_Parker"
-    },
-    {
-     "articulo": "Janet McTeer",
-     "proyecto": "en.wikipedia",
-     "vistas": 18000,
-     "url": "https://en.wikipedia.org/wiki/Janet_McTeer"
-    },
-    {
-     "articulo": "Paapa Essiedu",
-     "proyecto": "en.wikipedia",
-     "vistas": 18000,
-     "url": "https://en.wikipedia.org/wiki/Paapa_Essiedu"
+     "url": "https://en.wikipedia.org/wiki/Dominic_McLaughlin"
     },
     {
      "articulo": "Fidel Castro",
      "proyecto": "en.wikipedia",
-     "vistas": 17200,
+     "vistas": 18700,
      "url": "https://en.wikipedia.org/wiki/Fidel_Castro"
     },
     {
-     "articulo": "Norman Warne",
+     "articulo": "One Flew Over the Cuckoo's Nest (film)",
      "proyecto": "en.wikipedia",
-     "vistas": 16900,
-     "url": "https://en.wikipedia.org/wiki/Norman_Warne"
+     "vistas": 18400,
+     "url": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_%28film%29"
     },
     {
-     "articulo": "Mark Labbett",
+     "articulo": "Killing of JonBenét Ramsey",
      "proyecto": "en.wikipedia",
-     "vistas": 16800,
-     "url": "https://en.wikipedia.org/wiki/Mark_Labbett"
+     "vistas": 18300,
+     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
     },
     {
-     "articulo": "Ross Smith (darts player)",
+     "articulo": "Paul Collingwood",
      "proyecto": "en.wikipedia",
-     "vistas": 16200,
-     "url": "https://en.wikipedia.org/wiki/Ross_Smith_%28darts_player%29"
+     "vistas": 18000,
+     "url": "https://en.wikipedia.org/wiki/Paul_Collingwood"
+    },
+    {
+     "articulo": "Charles Dickens",
+     "proyecto": "en.wikipedia",
+     "vistas": 17500,
+     "url": "https://en.wikipedia.org/wiki/Charles_Dickens"
+    },
+    {
+     "articulo": "PDC World Darts Championship",
+     "proyecto": "en.wikipedia",
+     "vistas": 16700,
+     "url": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
+    },
+    {
+     "articulo": "Stephen Bunting",
+     "proyecto": "en.wikipedia",
+     "vistas": 16500,
+     "url": "https://en.wikipedia.org/wiki/Stephen_Bunting"
+    },
+    {
+     "articulo": "The Further Mis-Adventures of Cliff Booth",
+     "proyecto": "en.wikipedia",
+     "vistas": 16300,
+     "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
+    },
+    {
+     "articulo": "Luke Littler",
+     "proyecto": "en.wikipedia",
+     "vistas": 15900,
+     "url": "https://en.wikipedia.org/wiki/Luke_Littler"
+    },
+    {
+     "articulo": "Ben-Hur (1959 film)",
+     "proyecto": "en.wikipedia",
+     "vistas": 15800,
+     "url": "https://en.wikipedia.org/wiki/Ben-Hur_%281959_film%29"
+    },
+    {
+     "articulo": "Cor Dekker",
+     "proyecto": "en.wikipedia",
+     "vistas": 15800,
+     "url": "https://en.wikipedia.org/wiki/Cor_Dekker"
+    },
+    {
+     "articulo": "Onwards and Sideways",
+     "proyecto": "en.wikipedia",
+     "vistas": 15600,
+     "url": "https://en.wikipedia.org/wiki/Onwards_and_Sideways"
+    },
+    {
+     "articulo": "Paapa Essiedu",
+     "proyecto": "en.wikipedia",
+     "vistas": 15100,
+     "url": "https://en.wikipedia.org/wiki/Paapa_Essiedu"
     }
    ]
   },
   "FR": {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "articulos": [
     {
-     "articulo": "Sur la route de Madison",
+     "articulo": "Joseph Menconi",
      "proyecto": "fr.wikipedia",
-     "vistas": 61600,
-     "url": "https://fr.wikipedia.org/wiki/Sur_la_route_de_Madison"
+     "vistas": 30300,
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Menconi"
+    },
+    {
+     "articulo": "Liste de sondages sur l'élection présidentielle française de 2027",
+     "proyecto": "fr.wikipedia",
+     "vistas": 26900,
+     "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027"
     },
     {
      "articulo": "Cuba",
      "proyecto": "fr.wikipedia",
-     "vistas": 48300,
+     "vistas": 23800,
      "url": "https://fr.wikipedia.org/wiki/Cuba"
     },
     {
      "articulo": "Clint Eastwood",
      "proyecto": "fr.wikipedia",
-     "vistas": 38900,
+     "vistas": 22300,
      "url": "https://fr.wikipedia.org/wiki/Clint_Eastwood"
-    },
-    {
-     "articulo": "Meryl Streep",
-     "proyecto": "fr.wikipedia",
-     "vistas": 36100,
-     "url": "https://fr.wikipedia.org/wiki/Meryl_Streep"
-    },
-    {
-     "articulo": "Liste de sondages sur l'élection présidentielle française de 2027",
-     "proyecto": "fr.wikipedia",
-     "vistas": 28800,
-     "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027"
-    },
-    {
-     "articulo": "Harry Potter (série télévisée)",
-     "proyecto": "fr.wikipedia",
-     "vistas": 25300,
-     "url": "https://fr.wikipedia.org/wiki/Harry_Potter_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29"
-    },
-    {
-     "articulo": "Miguel Díaz-Canel",
-     "proyecto": "fr.wikipedia",
-     "vistas": 21100,
-     "url": "https://fr.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
-    },
-    {
-     "articulo": "Le Mystère de la chambre jaune (film, 2003)",
-     "proyecto": "fr.wikipedia",
-     "vistas": 18000,
-     "url": "https://fr.wikipedia.org/wiki/Le_Myst%C3%A8re_de_la_chambre_jaune_%28film%2C_2003%29"
-    },
-    {
-     "articulo": "Che Guevara",
-     "proyecto": "fr.wikipedia",
-     "vistas": 16000,
-     "url": "https://fr.wikipedia.org/wiki/Che_Guevara"
     },
     {
      "articulo": "Fidel Castro",
      "proyecto": "fr.wikipedia",
-     "vistas": 15600,
+     "vistas": 18700,
      "url": "https://fr.wikipedia.org/wiki/Fidel_Castro"
     },
     {
-     "articulo": "Raúl Castro",
+     "articulo": "Harry Potter (série télévisée)",
      "proyecto": "fr.wikipedia",
-     "vistas": 15200,
-     "url": "https://fr.wikipedia.org/wiki/Ra%C3%BAl_Castro"
+     "vistas": 18500,
+     "url": "https://fr.wikipedia.org/wiki/Harry_Potter_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29"
+    },
+    {
+     "articulo": "Les Éternels (film, 2021)",
+     "proyecto": "fr.wikipedia",
+     "vistas": 18400,
+     "url": "https://fr.wikipedia.org/wiki/Les_%C3%89ternels_%28film%2C_2021%29"
+    },
+    {
+     "articulo": "Sur la route de Madison",
+     "proyecto": "fr.wikipedia",
+     "vistas": 15800,
+     "url": "https://fr.wikipedia.org/wiki/Sur_la_route_de_Madison"
+    },
+    {
+     "articulo": "Che Guevara",
+     "proyecto": "fr.wikipedia",
+     "vistas": 15500,
+     "url": "https://fr.wikipedia.org/wiki/Che_Guevara"
     },
     {
      "articulo": "N'oubliez pas les paroles !",
      "proyecto": "fr.wikipedia",
-     "vistas": 14900,
+     "vistas": 15300,
      "url": "https://fr.wikipedia.org/wiki/N%27oubliez_pas_les_paroles_%21"
     },
     {
-     "articulo": "Filmographie de Clint Eastwood",
+     "articulo": "Flow (film, 2024)",
      "proyecto": "fr.wikipedia",
-     "vistas": 12500,
-     "url": "https://fr.wikipedia.org/wiki/Filmographie_de_Clint_Eastwood"
+     "vistas": 14200,
+     "url": "https://fr.wikipedia.org/wiki/Flow_%28film%2C_2024%29"
     },
     {
-     "articulo": "Marco Rubio",
+     "articulo": "Raúl Castro",
      "proyecto": "fr.wikipedia",
-     "vistas": 11800,
-     "url": "https://fr.wikipedia.org/wiki/Marco_Rubio"
+     "vistas": 13900,
+     "url": "https://fr.wikipedia.org/wiki/Ra%C3%BAl_Castro"
     },
     {
-     "articulo": "E.T., l'extra-terrestre",
+     "articulo": "Miguel Díaz-Canel",
      "proyecto": "fr.wikipedia",
-     "vistas": 10600,
-     "url": "https://fr.wikipedia.org/wiki/E.T.%2C_l%27extra-terrestre"
+     "vistas": 12100,
+     "url": "https://fr.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
     },
     {
-     "articulo": "Les Nouvelles Mésaventures de Cliff Booth",
+     "articulo": "Meryl Streep",
      "proyecto": "fr.wikipedia",
-     "vistas": 10300,
-     "url": "https://fr.wikipedia.org/wiki/Les_Nouvelles_M%C3%A9saventures_de_Cliff_Booth"
+     "vistas": 12000,
+     "url": "https://fr.wikipedia.org/wiki/Meryl_Streep"
     },
     {
-     "articulo": "Mélissa Theuriau",
+     "articulo": "Elizabeth Holmes",
      "proyecto": "fr.wikipedia",
-     "vistas": 9700,
-     "url": "https://fr.wikipedia.org/wiki/M%C3%A9lissa_Theuriau"
+     "vistas": 11900,
+     "url": "https://fr.wikipedia.org/wiki/Elizabeth_Holmes"
     },
     {
-     "articulo": "La Grande Vadrouille",
+     "articulo": "Virginie Efira",
      "proyecto": "fr.wikipedia",
-     "vistas": 9600,
-     "url": "https://fr.wikipedia.org/wiki/La_Grande_Vadrouille"
+     "vistas": 11100,
+     "url": "https://fr.wikipedia.org/wiki/Virginie_Efira"
     },
     {
-     "articulo": "Sarah Knafo",
+     "articulo": "Le Vent de la plaine",
      "proyecto": "fr.wikipedia",
-     "vistas": 9500,
-     "url": "https://fr.wikipedia.org/wiki/Sarah_Knafo"
-    },
-    {
-     "articulo": "Élisabeth de Wittelsbach",
-     "proyecto": "fr.wikipedia",
-     "vistas": 9300,
-     "url": "https://fr.wikipedia.org/wiki/%C3%89lisabeth_de_Wittelsbach"
-    },
-    {
-     "articulo": "Louis de Funès",
-     "proyecto": "fr.wikipedia",
-     "vistas": 9200,
-     "url": "https://fr.wikipedia.org/wiki/Louis_de_Fun%C3%A8s"
+     "vistas": 11000,
+     "url": "https://fr.wikipedia.org/wiki/Le_Vent_de_la_plaine"
     },
     {
      "articulo": "David Lisnard",
@@ -1350,577 +1260,529 @@
      "url": "https://fr.wikipedia.org/wiki/David_Lisnard"
     },
     {
-     "articulo": "Henry Thomas",
+     "articulo": "Sarah Knafo",
      "proyecto": "fr.wikipedia",
-     "vistas": 8900,
-     "url": "https://fr.wikipedia.org/wiki/Henry_Thomas"
+     "vistas": 9000,
+     "url": "https://fr.wikipedia.org/wiki/Sarah_Knafo"
     },
     {
-     "articulo": "Gérald Passedat",
+     "articulo": "Les Nouvelles Mésaventures de Cliff Booth",
      "proyecto": "fr.wikipedia",
-     "vistas": 8900,
-     "url": "https://fr.wikipedia.org/wiki/G%C3%A9rald_Passedat"
+     "vistas": 8700,
+     "url": "https://fr.wikipedia.org/wiki/Les_Nouvelles_M%C3%A9saventures_de_Cliff_Booth"
     },
     {
-     "articulo": "Attaque américaine de 2026 à Cuba",
+     "articulo": "Julie Fuchs",
      "proyecto": "fr.wikipedia",
-     "vistas": 8000,
-     "url": "https://fr.wikipedia.org/wiki/Attaque_am%C3%A9ricaine_de_2026_%C3%A0_Cuba"
+     "vistas": 8500,
+     "url": "https://fr.wikipedia.org/wiki/Julie_Fuchs"
     },
     {
-     "articulo": "Serge Moati",
+     "articulo": "Filmographie de Clint Eastwood",
      "proyecto": "fr.wikipedia",
-     "vistas": 7900,
-     "url": "https://fr.wikipedia.org/wiki/Serge_Moati"
+     "vistas": 8200,
+     "url": "https://fr.wikipedia.org/wiki/Filmographie_de_Clint_Eastwood"
+    },
+    {
+     "articulo": "Lorie Pester",
+     "proyecto": "fr.wikipedia",
+     "vistas": 8100,
+     "url": "https://fr.wikipedia.org/wiki/Lorie_Pester"
+    },
+    {
+     "articulo": "BTS (groupe)",
+     "proyecto": "fr.wikipedia",
+     "vistas": 7800,
+     "url": "https://fr.wikipedia.org/wiki/BTS_%28groupe%29"
+    },
+    {
+     "articulo": "Marie-Claude Pietragalla",
+     "proyecto": "fr.wikipedia",
+     "vistas": 7600,
+     "url": "https://fr.wikipedia.org/wiki/Marie-Claude_Pietragalla"
+    },
+    {
+     "articulo": "Sylvain Durif",
+     "proyecto": "fr.wikipedia",
+     "vistas": 7200,
+     "url": "https://fr.wikipedia.org/wiki/Sylvain_Durif"
     },
     {
      "articulo": "JonBenét Ramsey",
      "proyecto": "fr.wikipedia",
-     "vistas": 7900,
+     "vistas": 6600,
      "url": "https://fr.wikipedia.org/wiki/JonBen%C3%A9t_Ramsey"
     },
     {
-     "articulo": "Débarquement de la baie des Cochons",
+     "articulo": "Sylvester Stallone",
      "proyecto": "fr.wikipedia",
-     "vistas": 7800,
-     "url": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_la_baie_des_Cochons"
+     "vistas": 6500,
+     "url": "https://fr.wikipedia.org/wiki/Sylvester_Stallone"
     },
     {
-     "articulo": "Le Mystère de la chambre jaune",
+     "articulo": "Décès en décembre 2026",
      "proyecto": "fr.wikipedia",
-     "vistas": 7700,
-     "url": "https://fr.wikipedia.org/wiki/Le_Myst%C3%A8re_de_la_chambre_jaune"
+     "vistas": 6500,
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9c%C3%A8s_en_d%C3%A9cembre_2026"
     },
     {
-     "articulo": "Le Fils du désert",
+     "articulo": "Sudoku",
      "proyecto": "fr.wikipedia",
-     "vistas": 7600,
-     "url": "https://fr.wikipedia.org/wiki/Le_Fils_du_d%C3%A9sert"
+     "vistas": 6500,
+     "url": "https://fr.wikipedia.org/wiki/Sudoku"
     }
    ]
   },
   "IT": {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "articulos": [
+    {
+     "articulo": "Che Guevara",
+     "proyecto": "it.wikipedia",
+     "vistas": 32100,
+     "url": "https://it.wikipedia.org/wiki/Che_Guevara"
+    },
     {
      "articulo": "Cuba",
      "proyecto": "it.wikipedia",
-     "vistas": 43500,
+     "vistas": 21900,
      "url": "https://it.wikipedia.org/wiki/Cuba"
     },
     {
      "articulo": "Harry Potter (serie televisiva)",
      "proyecto": "it.wikipedia",
-     "vistas": 27500,
+     "vistas": 20300,
      "url": "https://it.wikipedia.org/wiki/Harry_Potter_%28serie_televisiva%29"
-    },
-    {
-     "articulo": "Max Pezzali",
-     "proyecto": "it.wikipedia",
-     "vistas": 25100,
-     "url": "https://it.wikipedia.org/wiki/Max_Pezzali"
-    },
-    {
-     "articulo": "883 (gruppo musicale)",
-     "proyecto": "it.wikipedia",
-     "vistas": 24500,
-     "url": "https://it.wikipedia.org/wiki/883_%28gruppo_musicale%29"
-    },
-    {
-     "articulo": "Che Guevara",
-     "proyecto": "it.wikipedia",
-     "vistas": 20100,
-     "url": "https://it.wikipedia.org/wiki/Che_Guevara"
-    },
-    {
-     "articulo": "Dune - Parte due",
-     "proyecto": "it.wikipedia",
-     "vistas": 19600,
-     "url": "https://it.wikipedia.org/wiki/Dune_-_Parte_due"
-    },
-    {
-     "articulo": "Mauro Repetto",
-     "proyecto": "it.wikipedia",
-     "vistas": 19000,
-     "url": "https://it.wikipedia.org/wiki/Mauro_Repetto"
-    },
-    {
-     "articulo": "Miguel Díaz-Canel",
-     "proyecto": "it.wikipedia",
-     "vistas": 16200,
-     "url": "https://it.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
     },
     {
      "articulo": "Fidel Castro",
      "proyecto": "it.wikipedia",
-     "vistas": 16200,
+     "vistas": 18200,
      "url": "https://it.wikipedia.org/wiki/Fidel_Castro"
-    },
-    {
-     "articulo": "Amanda Lear",
-     "proyecto": "it.wikipedia",
-     "vistas": 15600,
-     "url": "https://it.wikipedia.org/wiki/Amanda_Lear"
-    },
-    {
-     "articulo": "Episodi di Harry Potter",
-     "proyecto": "it.wikipedia",
-     "vistas": 13900,
-     "url": "https://it.wikipedia.org/wiki/Episodi_di_Harry_Potter"
-    },
-    {
-     "articulo": "La leggendaria storia degli 883",
-     "proyecto": "it.wikipedia",
-     "vistas": 12600,
-     "url": "https://it.wikipedia.org/wiki/La_leggendaria_storia_degli_883"
     },
     {
      "articulo": "Raúl Castro",
      "proyecto": "it.wikipedia",
-     "vistas": 12400,
+     "vistas": 13100,
      "url": "https://it.wikipedia.org/wiki/Ra%C3%BAl_Castro"
     },
     {
-     "articulo": "Dune (film 2021)",
+     "articulo": "Max Pezzali",
      "proyecto": "it.wikipedia",
-     "vistas": 12300,
-     "url": "https://it.wikipedia.org/wiki/Dune_%28film_2021%29"
+     "vistas": 12500,
+     "url": "https://it.wikipedia.org/wiki/Max_Pezzali"
+    },
+    {
+     "articulo": "Il lupo e il leone",
+     "proyecto": "it.wikipedia",
+     "vistas": 11900,
+     "url": "https://it.wikipedia.org/wiki/Il_lupo_e_il_leone"
+    },
+    {
+     "articulo": "Giusy Versace",
+     "proyecto": "it.wikipedia",
+     "vistas": 11800,
+     "url": "https://it.wikipedia.org/wiki/Giusy_Versace"
+    },
+    {
+     "articulo": "883 (gruppo musicale)",
+     "proyecto": "it.wikipedia",
+     "vistas": 11400,
+     "url": "https://it.wikipedia.org/wiki/883_%28gruppo_musicale%29"
     },
     {
      "articulo": "Embargo contro Cuba",
      "proyecto": "it.wikipedia",
-     "vistas": 11500,
+     "vistas": 10700,
      "url": "https://it.wikipedia.org/wiki/Embargo_contro_Cuba"
     },
     {
-     "articulo": "Vicky e il suo cucciolo",
+     "articulo": "Codice d'onore (film 1992)",
      "proyecto": "it.wikipedia",
-     "vistas": 11400,
-     "url": "https://it.wikipedia.org/wiki/Vicky_e_il_suo_cucciolo"
+     "vistas": 10600,
+     "url": "https://it.wikipedia.org/wiki/Codice_d%27onore_%28film_1992%29"
+    },
+    {
+     "articulo": "Mauro Repetto",
+     "proyecto": "it.wikipedia",
+     "vistas": 10400,
+     "url": "https://it.wikipedia.org/wiki/Mauro_Repetto"
+    },
+    {
+     "articulo": "Episodi di Harry Potter",
+     "proyecto": "it.wikipedia",
+     "vistas": 9600,
+     "url": "https://it.wikipedia.org/wiki/Episodi_di_Harry_Potter"
+    },
+    {
+     "articulo": "Miguel Díaz-Canel",
+     "proyecto": "it.wikipedia",
+     "vistas": 9600,
+     "url": "https://it.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
     },
     {
      "articulo": "Le nuove disavventure di Cliff Booth",
      "proyecto": "it.wikipedia",
-     "vistas": 11300,
+     "vistas": 9100,
      "url": "https://it.wikipedia.org/wiki/Le_nuove_disavventure_di_Cliff_Booth"
-    },
-    {
-     "articulo": "Dune - Parte tre",
-     "proyecto": "it.wikipedia",
-     "vistas": 11100,
-     "url": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "articulo": "Antebellum (film)",
-     "proyecto": "it.wikipedia",
-     "vistas": 10000,
-     "url": "https://it.wikipedia.org/wiki/Antebellum_%28film%29"
     },
     {
      "articulo": "Clint Eastwood",
      "proyecto": "it.wikipedia",
-     "vistas": 9400,
+     "vistas": 8900,
      "url": "https://it.wikipedia.org/wiki/Clint_Eastwood"
     },
     {
-     "articulo": "Antonio Calabro",
+     "articulo": "Dune - Parte tre",
      "proyecto": "it.wikipedia",
-     "vistas": 9200,
-     "url": "https://it.wikipedia.org/wiki/Antonio_Calabro"
+     "vistas": 8900,
+     "url": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "articulo": "Six Kings Slam",
+     "articulo": "Napoleone Bonaparte",
      "proyecto": "it.wikipedia",
-     "vistas": 8800,
-     "url": "https://it.wikipedia.org/wiki/Six_Kings_Slam"
+     "vistas": 8000,
+     "url": "https://it.wikipedia.org/wiki/Napoleone_Bonaparte"
     },
     {
-     "articulo": "Il colore viola (film 1985)",
+     "articulo": "Dune - Parte due",
      "proyecto": "it.wikipedia",
-     "vistas": 8500,
-     "url": "https://it.wikipedia.org/wiki/Il_colore_viola_%28film_1985%29"
+     "vistas": 8000,
+     "url": "https://it.wikipedia.org/wiki/Dune_-_Parte_due"
     },
     {
-     "articulo": "Bentornati al Sud",
+     "articulo": "Felicità (film 2023)",
      "proyecto": "it.wikipedia",
-     "vistas": 8400,
-     "url": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "vistas": 7800,
+     "url": "https://it.wikipedia.org/wiki/Felicit%C3%A0_%28film_2023%29"
     },
     {
      "articulo": "Fulgencio Batista",
      "proyecto": "it.wikipedia",
-     "vistas": 8200,
+     "vistas": 7700,
      "url": "https://it.wikipedia.org/wiki/Fulgencio_Batista"
     },
     {
-     "articulo": "Ultimo (cantautore)",
+     "articulo": "La leggendaria storia degli 883",
      "proyecto": "it.wikipedia",
-     "vistas": 8000,
-     "url": "https://it.wikipedia.org/wiki/Ultimo_%28cantautore%29"
+     "vistas": 7400,
+     "url": "https://it.wikipedia.org/wiki/La_leggendaria_storia_degli_883"
     },
     {
-     "articulo": "Marco Rubio",
+     "articulo": "Che - Guerriglia",
      "proyecto": "it.wikipedia",
-     "vistas": 7700,
-     "url": "https://it.wikipedia.org/wiki/Marco_Rubio"
+     "vistas": 6900,
+     "url": "https://it.wikipedia.org/wiki/Che_-_Guerriglia"
+    },
+    {
+     "articulo": "Giuseppina di Beauharnais",
+     "proyecto": "it.wikipedia",
+     "vistas": 6600,
+     "url": "https://it.wikipedia.org/wiki/Giuseppina_di_Beauharnais"
+    },
+    {
+     "articulo": "Giovanna d'Arco",
+     "proyecto": "it.wikipedia",
+     "vistas": 6500,
+     "url": "https://it.wikipedia.org/wiki/Giovanna_d%27Arco"
+    },
+    {
+     "articulo": "Dune (film 2021)",
+     "proyecto": "it.wikipedia",
+     "vistas": 6400,
+     "url": "https://it.wikipedia.org/wiki/Dune_%28film_2021%29"
+    },
+    {
+     "articulo": "Gerard Deulofeu",
+     "proyecto": "it.wikipedia",
+     "vistas": 6400,
+     "url": "https://it.wikipedia.org/wiki/Gerard_Deulofeu"
+    },
+    {
+     "articulo": "The Family Man",
+     "proyecto": "it.wikipedia",
+     "vistas": 6300,
+     "url": "https://it.wikipedia.org/wiki/The_Family_Man"
+    },
+    {
+     "articulo": "Elisabetta di Baviera",
+     "proyecto": "it.wikipedia",
+     "vistas": 6100,
+     "url": "https://it.wikipedia.org/wiki/Elisabetta_di_Baviera"
     },
     {
      "articulo": "Invasione della baia dei Porci",
      "proyecto": "it.wikipedia",
-     "vistas": 7700,
+     "vistas": 6000,
      "url": "https://it.wikipedia.org/wiki/Invasione_della_baia_dei_Porci"
-    },
-    {
-     "articulo": "Assassinio sull'Orient Express (film 2017)",
-     "proyecto": "it.wikipedia",
-     "vistas": 7400,
-     "url": "https://it.wikipedia.org/wiki/Assassinio_sull%27Orient_Express_%28film_2017%29"
-    },
-    {
-     "articulo": "Un crimine imperfetto",
-     "proyecto": "it.wikipedia",
-     "vistas": 7200,
-     "url": "https://it.wikipedia.org/wiki/Un_crimine_imperfetto"
     }
    ]
   },
   "DE": {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "articulos": [
-    {
-     "articulo": "Kuba",
-     "proyecto": "de.wikipedia",
-     "vistas": 67900,
-     "url": "https://de.wikipedia.org/wiki/Kuba"
-    },
-    {
-     "articulo": "کوبا",
-     "proyecto": "fa.wikipedia",
-     "vistas": 42300,
-     "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D8%A8%D8%A7"
-    },
     {
      "articulo": "PDC World Darts Championship 2027",
      "proyecto": "de.wikipedia",
-     "vistas": 33900,
+     "vistas": 33100,
      "url": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
     },
     {
      "articulo": "Liste der größten Auslegerbrücken",
      "proyecto": "de.wikipedia",
-     "vistas": 31900,
+     "vistas": 32100,
      "url": "https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Auslegerbr%C3%BCcken"
     },
     {
-     "articulo": "Per Mertesacker",
+     "articulo": "Margaret Rutherford",
      "proyecto": "de.wikipedia",
-     "vistas": 27200,
-     "url": "https://de.wikipedia.org/wiki/Per_Mertesacker"
+     "vistas": 30200,
+     "url": "https://de.wikipedia.org/wiki/Margaret_Rutherford"
     },
     {
-     "articulo": "Martin Schindler",
+     "articulo": "Rainer Maria Rilke",
      "proyecto": "de.wikipedia",
-     "vistas": 27100,
-     "url": "https://de.wikipedia.org/wiki/Martin_Schindler"
+     "vistas": 30200,
+     "url": "https://de.wikipedia.org/wiki/Rainer_Maria_Rilke"
     },
     {
-     "articulo": "Judith Lefeber",
+     "articulo": "Kuba",
      "proyecto": "de.wikipedia",
-     "vistas": 26300,
-     "url": "https://de.wikipedia.org/wiki/Judith_Lefeber"
+     "vistas": 28600,
+     "url": "https://de.wikipedia.org/wiki/Kuba"
     },
     {
-     "articulo": "Fabian Köster",
+     "articulo": "Harter Brocken",
      "proyecto": "de.wikipedia",
-     "vistas": 22700,
-     "url": "https://de.wikipedia.org/wiki/Fabian_K%C3%B6ster"
+     "vistas": 22100,
+     "url": "https://de.wikipedia.org/wiki/Harter_Brocken"
     },
     {
-     "articulo": "US-amerikanischer Angriff auf Kuba 2026",
+     "articulo": "Beau Greaves",
      "proyecto": "de.wikipedia",
-     "vistas": 21400,
-     "url": "https://de.wikipedia.org/wiki/US-amerikanischer_Angriff_auf_Kuba_2026"
+     "vistas": 21700,
+     "url": "https://de.wikipedia.org/wiki/Beau_Greaves"
+    },
+    {
+     "articulo": "Eve Brenner",
+     "proyecto": "de.wikipedia",
+     "vistas": 18100,
+     "url": "https://de.wikipedia.org/wiki/Eve_Brenner"
+    },
+    {
+     "articulo": "Aljoscha Stadelmann",
+     "proyecto": "de.wikipedia",
+     "vistas": 16600,
+     "url": "https://de.wikipedia.org/wiki/Aljoscha_Stadelmann"
+    },
+    {
+     "articulo": "16 Uhr 50 ab Paddington (Film)",
+     "proyecto": "de.wikipedia",
+     "vistas": 16300,
+     "url": "https://de.wikipedia.org/wiki/16_Uhr_50_ab_Paddington_%28Film%29"
+    },
+    {
+     "articulo": "Feinde – Hostiles",
+     "proyecto": "de.wikipedia",
+     "vistas": 16000,
+     "url": "https://de.wikipedia.org/wiki/Feinde_%E2%80%93_Hostiles"
     },
     {
      "articulo": "Lili Epply",
      "proyecto": "de.wikipedia",
-     "vistas": 20500,
+     "vistas": 15300,
      "url": "https://de.wikipedia.org/wiki/Lili_Epply"
     },
     {
-     "articulo": "Neundarter",
+     "articulo": "Flow (2024)",
      "proyecto": "de.wikipedia",
-     "vistas": 20500,
-     "url": "https://de.wikipedia.org/wiki/Neundarter"
+     "vistas": 15300,
+     "url": "https://de.wikipedia.org/wiki/Flow_%282024%29"
+    },
+    {
+     "articulo": "US-amerikanischer Angriff auf Kuba 2026",
+     "proyecto": "de.wikipedia",
+     "vistas": 14500,
+     "url": "https://de.wikipedia.org/wiki/US-amerikanischer_Angriff_auf_Kuba_2026"
+    },
+    {
+     "articulo": "Hera Lind",
+     "proyecto": "de.wikipedia",
+     "vistas": 14200,
+     "url": "https://de.wikipedia.org/wiki/Hera_Lind"
+    },
+    {
+     "articulo": "Silverado",
+     "proyecto": "de.wikipedia",
+     "vistas": 13800,
+     "url": "https://de.wikipedia.org/wiki/Silverado"
     },
     {
      "articulo": "Harry Potter (Fernsehserie)",
      "proyecto": "de.wikipedia",
-     "vistas": 18800,
+     "vistas": 13400,
      "url": "https://de.wikipedia.org/wiki/Harry_Potter_%28Fernsehserie%29"
-    },
-    {
-     "articulo": "Iris Berben",
-     "proyecto": "de.wikipedia",
-     "vistas": 18500,
-     "url": "https://de.wikipedia.org/wiki/Iris_Berben"
-    },
-    {
-     "articulo": "Récamière",
-     "proyecto": "de.wikipedia",
-     "vistas": 17100,
-     "url": "https://de.wikipedia.org/wiki/R%C3%A9cami%C3%A8re"
-    },
-    {
-     "articulo": "Miguel Díaz-Canel",
-     "proyecto": "de.wikipedia",
-     "vistas": 15000,
-     "url": "https://de.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
-    },
-    {
-     "articulo": "Guantanamo Bay Naval Base",
-     "proyecto": "de.wikipedia",
-     "vistas": 14700,
-     "url": "https://de.wikipedia.org/wiki/Guantanamo_Bay_Naval_Base"
-    },
-    {
-     "articulo": "Maria Furtwängler",
-     "proyecto": "de.wikipedia",
-     "vistas": 14000,
-     "url": "https://de.wikipedia.org/wiki/Maria_Furtw%C3%A4ngler"
-    },
-    {
-     "articulo": "Jessica Schwarz",
-     "proyecto": "de.wikipedia",
-     "vistas": 13700,
-     "url": "https://de.wikipedia.org/wiki/Jessica_Schwarz"
     },
     {
      "articulo": "Fidel Castro",
      "proyecto": "de.wikipedia",
-     "vistas": 13700,
+     "vistas": 13300,
      "url": "https://de.wikipedia.org/wiki/Fidel_Castro"
     },
     {
-     "articulo": "Kaspar Hauser",
+     "articulo": "Role Play",
      "proyecto": "de.wikipedia",
-     "vistas": 13600,
-     "url": "https://de.wikipedia.org/wiki/Kaspar_Hauser"
+     "vistas": 13200,
+     "url": "https://de.wikipedia.org/wiki/Role_Play"
     },
     {
-     "articulo": "Elisabeth von Österreich",
+     "articulo": "Harald Kujat",
      "proyecto": "de.wikipedia",
-     "vistas": 12800,
-     "url": "https://de.wikipedia.org/wiki/Elisabeth_von_%C3%96sterreich"
+     "vistas": 13200,
+     "url": "https://de.wikipedia.org/wiki/Harald_Kujat"
     },
     {
-     "articulo": "The Further Mis-Adventures of Cliff Booth",
+     "articulo": "Jens Weißflog",
      "proyecto": "de.wikipedia",
-     "vistas": 12100,
-     "url": "https://de.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
+     "vistas": 12400,
+     "url": "https://de.wikipedia.org/wiki/Jens_Wei%C3%9Fflog"
     },
     {
-     "articulo": "Franz Xaver Bogner",
+     "articulo": "Der Nachname",
      "proyecto": "de.wikipedia",
-     "vistas": 11900,
-     "url": "https://de.wikipedia.org/wiki/Franz_Xaver_Bogner"
+     "vistas": 12400,
+     "url": "https://de.wikipedia.org/wiki/Der_Nachname"
     },
     {
-     "articulo": "Das Geheimnis des gelben Zimmers (Film)",
-     "proyecto": "de.wikipedia",
-     "vistas": 11900,
-     "url": "https://de.wikipedia.org/wiki/Das_Geheimnis_des_gelben_Zimmers_%28Film%29"
-    },
-    {
-     "articulo": "ABBA",
-     "proyecto": "de.wikipedia",
-     "vistas": 11800,
-     "url": "https://de.wikipedia.org/wiki/ABBA"
-    },
-    {
-     "articulo": "Das Geisterschloss",
-     "proyecto": "de.wikipedia",
-     "vistas": 11500,
-     "url": "https://de.wikipedia.org/wiki/Das_Geisterschloss"
-    },
-    {
-     "articulo": "Einfach mal was Schönes",
-     "proyecto": "de.wikipedia",
-     "vistas": 11400,
-     "url": "https://de.wikipedia.org/wiki/Einfach_mal_was_Sch%C3%B6nes"
-    },
-    {
-     "articulo": "Clint Eastwood",
-     "proyecto": "de.wikipedia",
-     "vistas": 11400,
-     "url": "https://de.wikipedia.org/wiki/Clint_Eastwood"
-    },
-    {
-     "articulo": "Marco Rubio",
-     "proyecto": "de.wikipedia",
-     "vistas": 11100,
-     "url": "https://de.wikipedia.org/wiki/Marco_Rubio"
-    },
-    {
-     "articulo": "Romy Schneider",
+     "articulo": "Der seltsame Fall des Benjamin Button",
      "proyecto": "de.wikipedia",
      "vistas": 10900,
-     "url": "https://de.wikipedia.org/wiki/Romy_Schneider"
+     "url": "https://de.wikipedia.org/wiki/Der_seltsame_Fall_des_Benjamin_Button"
+    },
+    {
+     "articulo": "Stringer Davis",
+     "proyecto": "de.wikipedia",
+     "vistas": 10800,
+     "url": "https://de.wikipedia.org/wiki/Stringer_Davis"
+    },
+    {
+     "articulo": "Anna Fischer",
+     "proyecto": "de.wikipedia",
+     "vistas": 10800,
+     "url": "https://de.wikipedia.org/wiki/Anna_Fischer"
+    },
+    {
+     "articulo": "Nekrolog 2026",
+     "proyecto": "de.wikipedia",
+     "vistas": 10500,
+     "url": "https://de.wikipedia.org/wiki/Nekrolog_2026"
+    },
+    {
+     "articulo": "Eisenbahnunfall von Ashtabula",
+     "proyecto": "de.wikipedia",
+     "vistas": 10500,
+     "url": "https://de.wikipedia.org/wiki/Eisenbahnunfall_von_Ashtabula"
+    },
+    {
+     "articulo": "Der Wachsblumenstrauß (1963)",
+     "proyecto": "de.wikipedia",
+     "vistas": 10500,
+     "url": "https://de.wikipedia.org/wiki/Der_Wachsblumenstrau%C3%9F_%281963%29"
+    },
+    {
+     "articulo": "André Höhl",
+     "proyecto": "de.wikipedia",
+     "vistas": 10400,
+     "url": "https://de.wikipedia.org/wiki/Andr%C3%A9_H%C3%B6hl"
+    },
+    {
+     "articulo": "Luke Littler",
+     "proyecto": "de.wikipedia",
+     "vistas": 10400,
+     "url": "https://de.wikipedia.org/wiki/Luke_Littler"
     }
    ]
   },
   "NL": {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "articulos": [
     {
      "articulo": "Cuba (land)",
      "proyecto": "nl.wikipedia",
-     "vistas": 15700,
+     "vistas": 6000,
      "url": "https://nl.wikipedia.org/wiki/Cuba_%28land%29"
-    },
-    {
-     "articulo": "کوبا",
-     "proyecto": "fa.wikipedia",
-     "vistas": 14800,
-     "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D8%A8%D8%A7"
     },
     {
      "articulo": "Заглавная страница",
      "proyecto": "ru.wikipedia",
-     "vistas": 10500,
+     "vistas": 5900,
      "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0"
-    },
-    {
-     "articulo": ".xxx",
-     "proyecto": "en.wikipedia",
-     "vistas": 5400,
-     "url": "https://en.wikipedia.org/wiki/.xxx"
-    },
-    {
-     "articulo": "Тарасова, Татьяна Анатольевна",
-     "proyecto": "ru.wikipedia",
-     "vistas": 5400,
-     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D1%80%D0%B0%D1%81%D0%BE%D0%B2%D0%B0%2C_%D0%A2%D0%B0%D1%82%D1%8C%D1%8F%D0%BD%D0%B0_%D0%90%D0%BD%D0%B0%D1%82%D0%BE%D0%BB%D1%8C%D0%B5%D0%B2%D0%BD%D0%B0"
-    },
-    {
-     "articulo": "Nance Coolen",
-     "proyecto": "nl.wikipedia",
-     "vistas": 5100,
-     "url": "https://nl.wikipedia.org/wiki/Nance_Coolen"
-    },
-    {
-     "articulo": "Cuba",
-     "proyecto": "en.wikipedia",
-     "vistas": 4800,
-     "url": "https://en.wikipedia.org/wiki/Cuba"
     },
     {
      "articulo": "2027 PDC World Darts Championship",
      "proyecto": "en.wikipedia",
-     "vistas": 4800,
+     "vistas": 5400,
      "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
     },
     {
-     "articulo": "Gioya Lancee",
+     "articulo": "Vincent Croiset",
+     "proyecto": "nl.wikipedia",
+     "vistas": 5200,
+     "url": "https://nl.wikipedia.org/wiki/Vincent_Croiset"
+    },
+    {
+     "articulo": ".xxx",
+     "proyecto": "en.wikipedia",
+     "vistas": 4800,
+     "url": "https://en.wikipedia.org/wiki/.xxx"
+    },
+    {
+     "articulo": "Beau Greaves",
+     "proyecto": "nl.wikipedia",
+     "vistas": 4700,
+     "url": "https://nl.wikipedia.org/wiki/Beau_Greaves"
+    },
+    {
+     "articulo": "Ellemieke Vermolen",
      "proyecto": "nl.wikipedia",
      "vistas": 4400,
-     "url": "https://nl.wikipedia.org/wiki/Gioya_Lancee"
+     "url": "https://nl.wikipedia.org/wiki/Ellemieke_Vermolen"
+    },
+    {
+     "articulo": "Cor Dekker (darter)",
+     "proyecto": "nl.wikipedia",
+     "vistas": 4300,
+     "url": "https://nl.wikipedia.org/wiki/Cor_Dekker_%28darter%29"
     },
     {
      "articulo": "Ontvoering van Toos van der Valk",
      "proyecto": "nl.wikipedia",
-     "vistas": 4300,
+     "vistas": 3700,
      "url": "https://nl.wikipedia.org/wiki/Ontvoering_van_Toos_van_der_Valk"
     },
     {
      "articulo": "Emmely de Wilt",
      "proyecto": "nl.wikipedia",
-     "vistas": 4200,
+     "vistas": 3200,
      "url": "https://nl.wikipedia.org/wiki/Emmely_de_Wilt"
-    },
-    {
-     "articulo": "Hans van Breukelen",
-     "proyecto": "nl.wikipedia",
-     "vistas": 4100,
-     "url": "https://nl.wikipedia.org/wiki/Hans_van_Breukelen"
-    },
-    {
-     "articulo": "Angel Daleman",
-     "proyecto": "nl.wikipedia",
-     "vistas": 3900,
-     "url": "https://nl.wikipedia.org/wiki/Angel_Daleman"
-    },
-    {
-     "articulo": "2026 United States attack on Cuba",
-     "proyecto": "en.wikipedia",
-     "vistas": 3800,
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
-    },
-    {
-     "articulo": "Avicii",
-     "proyecto": "nl.wikipedia",
-     "vistas": 3700,
-     "url": "https://nl.wikipedia.org/wiki/Avicii"
-    },
-    {
-     "articulo": "Beau Greaves",
-     "proyecto": "nl.wikipedia",
-     "vistas": 3600,
-     "url": "https://nl.wikipedia.org/wiki/Beau_Greaves"
     },
     {
      "articulo": "Harry Potter (TV series)",
      "proyecto": "en.wikipedia",
-     "vistas": 3500,
+     "vistas": 2800,
      "url": "https://en.wikipedia.org/wiki/Harry_Potter_%28TV_series%29"
     },
     {
-     "articulo": "Miguel Díaz-Canel",
-     "proyecto": "nl.wikipedia",
-     "vistas": 3000,
-     "url": "https://nl.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
-    },
-    {
-     "articulo": "Kefah Allush",
-     "proyecto": "nl.wikipedia",
-     "vistas": 3000,
-     "url": "https://nl.wikipedia.org/wiki/Kefah_Allush"
-    },
-    {
-     "articulo": "Gian van Veen",
-     "proyecto": "nl.wikipedia",
-     "vistas": 3000,
-     "url": "https://nl.wikipedia.org/wiki/Gian_van_Veen"
-    },
-    {
-     "articulo": "Fidel Castro",
-     "proyecto": "nl.wikipedia",
-     "vistas": 2800,
-     "url": "https://nl.wikipedia.org/wiki/Fidel_Castro"
-    },
-    {
-     "articulo": "Beau Snellink",
+     "articulo": "Stephen Bunting",
      "proyecto": "nl.wikipedia",
      "vistas": 2700,
-     "url": "https://nl.wikipedia.org/wiki/Beau_Snellink"
+     "url": "https://nl.wikipedia.org/wiki/Stephen_Bunting"
     },
     {
-     "articulo": "Marcel Bosker",
+     "articulo": "Raymond van Barneveld",
      "proyecto": "nl.wikipedia",
-     "vistas": 2700,
-     "url": "https://nl.wikipedia.org/wiki/Marcel_Bosker"
-    },
-    {
-     "articulo": "Guantanamo Bay",
-     "proyecto": "nl.wikipedia",
-     "vistas": 2600,
-     "url": "https://nl.wikipedia.org/wiki/Guantanamo_Bay"
-    },
-    {
-     "articulo": "Adelheid Roosen",
-     "proyecto": "nl.wikipedia",
-     "vistas": 2600,
-     "url": "https://nl.wikipedia.org/wiki/Adelheid_Roosen"
+     "vistas": 2500,
+     "url": "https://nl.wikipedia.org/wiki/Raymond_van_Barneveld"
     },
     {
      "articulo": "PDC World Darts Championship 2027",
@@ -1929,28 +1791,100 @@
      "url": "https://nl.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
     },
     {
-     "articulo": "Froukje (zangeres)",
+     "articulo": "Morad El Ouakili",
      "proyecto": "nl.wikipedia",
      "vistas": 2500,
-     "url": "https://nl.wikipedia.org/wiki/Froukje_%28zangeres%29"
+     "url": "https://nl.wikipedia.org/wiki/Morad_El_Ouakili"
     },
     {
-     "articulo": "Pascal Jansen",
+     "articulo": "Fidel Castro",
      "proyecto": "nl.wikipedia",
-     "vistas": 2500,
-     "url": "https://nl.wikipedia.org/wiki/Pascal_Jansen"
+     "vistas": 2400,
+     "url": "https://nl.wikipedia.org/wiki/Fidel_Castro"
+    },
+    {
+     "articulo": "Cuba",
+     "proyecto": "en.wikipedia",
+     "vistas": 2400,
+     "url": "https://en.wikipedia.org/wiki/Cuba"
     },
     {
      "articulo": "Beau Greaves",
      "proyecto": "en.wikipedia",
-     "vistas": 2300,
+     "vistas": 2200,
      "url": "https://en.wikipedia.org/wiki/Beau_Greaves"
     },
     {
-     "articulo": "Marco Rubio",
+     "articulo": "2026 United States attack on Cuba",
+     "proyecto": "en.wikipedia",
+     "vistas": 2000,
+     "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+    },
+    {
+     "articulo": "Cock Robin",
      "proyecto": "nl.wikipedia",
-     "vistas": 2100,
-     "url": "https://nl.wikipedia.org/wiki/Marco_Rubio"
+     "vistas": 2000,
+     "url": "https://nl.wikipedia.org/wiki/Cock_Robin"
+    },
+    {
+     "articulo": "Rosalía (zangeres)",
+     "proyecto": "nl.wikipedia",
+     "vistas": 2000,
+     "url": "https://nl.wikipedia.org/wiki/Rosal%C3%ADa_%28zangeres%29"
+    },
+    {
+     "articulo": "Nance Coolen",
+     "proyecto": "nl.wikipedia",
+     "vistas": 2000,
+     "url": "https://nl.wikipedia.org/wiki/Nance_Coolen"
+    },
+    {
+     "articulo": "Christian Titz",
+     "proyecto": "nl.wikipedia",
+     "vistas": 1900,
+     "url": "https://nl.wikipedia.org/wiki/Christian_Titz"
+    },
+    {
+     "articulo": "Jeroen van Inkel",
+     "proyecto": "nl.wikipedia",
+     "vistas": 1900,
+     "url": "https://nl.wikipedia.org/wiki/Jeroen_van_Inkel"
+    },
+    {
+     "articulo": "Claudia de Breij",
+     "proyecto": "nl.wikipedia",
+     "vistas": 1900,
+     "url": "https://nl.wikipedia.org/wiki/Claudia_de_Breij"
+    },
+    {
+     "articulo": "Fidel Castro",
+     "proyecto": "en.wikipedia",
+     "vistas": 1800,
+     "url": "https://en.wikipedia.org/wiki/Fidel_Castro"
+    },
+    {
+     "articulo": "PDC World Darts Championship",
+     "proyecto": "nl.wikipedia",
+     "vistas": 1800,
+     "url": "https://nl.wikipedia.org/wiki/PDC_World_Darts_Championship"
+    },
+    {
+     "articulo": "XNXX",
+     "proyecto": "en.wikipedia",
+     "vistas": 1800,
+     "url": "https://en.wikipedia.org/wiki/XNXX"
+    },
+    {
+     "articulo": "Michael van Gerwen",
+     "proyecto": "nl.wikipedia",
+     "vistas": 1800,
+     "url": "https://nl.wikipedia.org/wiki/Michael_van_Gerwen"
+    },
+    {
+     "articulo": "کوبا",
+     "proyecto": "fa.wikipedia",
+     "vistas": 1800,
+     "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D8%A8%D8%A7"
     }
    ]
   }
